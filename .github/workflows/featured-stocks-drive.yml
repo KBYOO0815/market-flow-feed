@@ -1,17 +1,16 @@
 name: Featured stocks from Google Drive
 on:
   schedule:
-    # KST 09:40/45/50 and 14:50/55, 15:00. Calendar checked by publisher.
+    # KST 09:40/45/50 and 15:40/45/50. Calendar checked by publisher.
     - cron: '40,45,50 0 * * 1-5'
-    - cron: '50,55 5 * * 1-5'
-    - cron: '0 6 * * 1-5'
+    - cron: '40,45,50 6 * * 1-5'
     # Recovery checks use current KST date and all due editions.
     - cron: '29,49 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14 * * 1-5'
   workflow_dispatch:
     inputs:
       slot:
         type: choice
-        options: ['09:40', '14:50']
+        options: ['09:40', '15:40']
         default: '09:40'
       publish:
         description: 'Publish current eligible edition (unchecked = read-only Drive test)'
@@ -66,7 +65,7 @@ jobs:
         run: |
           set -euo pipefail
           if [[ "$EVENT" == schedule ]]; then
-            targets="09:40 14:50"
+            targets="09:40 15:40"
           else
             targets="$MANUAL_SLOT"
           fi

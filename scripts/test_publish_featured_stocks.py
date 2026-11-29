@@ -43,3 +43,14 @@ class Tests(unittest.TestCase):
         self.assertEqual(out["days"][str(DAY)]["editions"]["09:40"], e)
         self.assertEqual([r["state"] for r in out["navigation"]["today"]], ["published","scheduled"])
         self.assertEqual(merge(out, DAY, "09:40", NOW, e), out)
+
+    def test_afternoon_window(self):
+        now = dt.datetime(2026, 11, 30, 15, 40, tzinfo=KST)
+        d = dict(BASE, slot="15:40", asOf="2026-11-30T15:30:00+09:00")
+        self.assertEqual(edition(d, DAY, "15:40", now)["slot"], "15:40")
+        for observed in ("15:29", "15:41"):
+            with self.assertRaises(ValueError):
+                normalize(dict(d, asOf=f"2026-11-30T{observed}:00+09:00"), DAY, "15:40", now)
+        f = {"schemaVersion":1,"days":{},"navigation":{"previous":[],"today":[],"next":[]}}
+        out = merge(f, DAY, "15:40", now, edition(d, DAY, "15:40", now))
+        self.assertEqual([r["slot"] for r in out["navigation"]["today"]], ["09:40", "15:40"])
