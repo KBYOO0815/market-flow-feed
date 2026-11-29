@@ -1,245 +1,34 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T16:36:17+09:00",
+  "updatedAt": "2026-11-29T12:25:15+09:00",
   "navigation": {
     "previous": [
       {
-        "date": "2026-11-27",
+        "date": "2026-11-28",
         "slot": "08:00",
-        "state": "published",
-        "reason": "앱 표출 검증용 테스트 발행"
+        "state": "published"
       },
       {
-        "date": "2026-11-27",
+        "date": "2026-11-28",
         "slot": "15:20",
-        "state": "published",
-        "reason": "앱 표출 검증용 테스트 발행"
+        "state": "published"
       }
     ],
     "today": [
       {
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "slot": "08:00",
         "state": "published"
       },
       {
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "slot": "15:20",
-        "state": "published"
+        "state": "scheduled"
       }
     ],
     "next": []
   },
   "days": [
-    {
-      "date": "2026-11-27",
-      "displaySlots": [
-        "08:00",
-        "15:20"
-      ],
-      "sessions": [
-        {
-          "slot": "08:00",
-          "asOf": "2026-11-27T16:25:42+09:00",
-          "publishedAt": "2026-11-27T16:27:38+09:00",
-          "testOnly": true,
-          "foreignNews": [
-            {
-              "id": "20261127-0800-foreign-01",
-              "title": "[테스트·시간범위 외] 미국 USTR, 한국에 301조 관세 15% 제안",
-              "summary": "앱 표출 검증용 미검증 뉴스입니다. 투자 판단에 사용하지 마십시오. USTR이 과잉생산을 이유로 14개 경제권 관세를 제안. 한국 15%, 협의 결과에 따라 25%로 인상 가능. 일본 15%, 중국 20%. 최종 결정은 이르면 1월. 한국산 대미 수출품의 관세율에 영향.",
-              "publishedAt": "2026-11-26T11:28:25+09:00",
-              "sourceName": "Seoul Economic Daily",
-              "sourceUrl": "https://en.sedaily.com/world/2026/11/26/us-keeps-15-percent-tariff-on-korea-threatens-25-percent",
-              "relatedStocks": [],
-              "impactRank": 1,
-              "category": "통상"
-            },
-            {
-              "id": "20261127-0800-foreign-02",
-              "title": "[테스트] 엔비디아, 동남아 4개국 서버 선적 중단 지시 (WSJ 보도 인용)",
-              "summary": "앱 표출 검증용 미검증 뉴스입니다. 투자 판단에 사용하지 마십시오. 엔비디아가 델·슈퍼마이크로 등 제조 파트너에 말레이시아·싱가포르·태국·인도네시아행 서버 선적 중단을 지시. 기간 미정. 미국 수출규정 준수 여부 점검 목적. AI 서버 공급망에 영향.",
-              "publishedAt": "2026-11-27T05:03:00+09:00",
-              "sourceName": "TechCrunch",
-              "sourceUrl": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-              "relatedStocks": [
-                "NVIDIA",
-                "Dell",
-                "Super Micro Computer"
-              ],
-              "impactRank": 2,
-              "category": "반도체"
-            },
-            {
-              "id": "20261127-0800-foreign-03",
-              "title": "[테스트] 후티의 사우디 제다항 공격, 유가 상승",
-              "summary": "앱 표출 검증용 미검증 뉴스입니다. 투자 판단에 사용하지 마십시오. 후티가 사우디 홍해 제다항을 공격. 브렌트유 1.73%, WTI 1.53% 상승. 원유 수입 비용과 정유·화학 업종에 영향.",
-              "publishedAt": "2026-11-27T01:53:00+09:00",
-              "sourceName": "Hyperdash News",
-              "sourceUrl": "https://hyperdash.com/news/european-stocks-rally-as-us-markets-close-for-thanksgiving-oil-jumps-on-red-sea-strike",
-              "relatedStocks": [],
-              "impactRank": 3,
-              "category": "원자재"
-            }
-          ],
-          "domesticNews": [
-            {
-              "id": "20261127-0800-domestic-01",
-              "title": "[테스트·시간범위 외] 한은, 기준금리 3.25%로 0.25%p 인상",
-              "summary": "앱 표출 검증용 미검증 뉴스입니다. 투자 판단에 사용하지 마십시오. 금통위가 기준금리를 연 3.00%에서 3.25%로 인상. 찬성 5명, 동결 소수의견 2명. 미국(3.75~4.00%)과의 금리차는 상단 기준 0.75%p. 금리 민감 업종에 영향.",
-              "publishedAt": "2026-11-26T11:07:00+09:00",
-              "sourceName": "세계일보",
-              "sourceUrl": "https://www.segye.com/newsView/20261126507219",
-              "relatedStocks": [],
-              "impactRank": 1,
-              "category": "통화정책"
-            },
-            {
-              "id": "20261127-0800-domestic-02",
-              "title": "[테스트·시간범위 외] 금융위, 증안펀드 투자관리위원회 긴급 개최",
-              "summary": "앱 표출 검증용 미검증 뉴스입니다. 투자 판단에 사용하지 마십시오. 29일 증안펀드 투자관리위원회 개최. 30일 금융위원장 주재로 5대 금융지주 회장 등이 참석하는 점검회의. 2020년 약정 규모는 10조7600억원. 증시 수급과 출자 금융사에 영향.",
-              "publishedAt": "2026-11-26T14:59:00+09:00",
-              "sourceName": "한국경제",
-              "sourceUrl": "https://www.hankyung.com/article/202611262408i",
-              "relatedStocks": [
-                "KB금융",
-                "신한지주",
-                "하나금융지주",
-                "우리금융지주"
-              ],
-              "impactRank": 2,
-              "category": "증시정책"
-            },
-            {
-              "id": "20261127-0800-domestic-03",
-              "title": "[테스트] 에이피알, 닥터멜락신 운영사 3900억원에 인수",
-              "summary": "앱 표출 검증용 미검증 뉴스입니다. 투자 판단에 사용하지 마십시오. 브랜드501 지분 87.3%를 약 3900억원에 취득. 구주 74.35% 약 3200억원, 신주 12.95% 약 700억원. 취득 예정일 12월 31일. 연결 자회사 편입 예정.",
-              "publishedAt": "2026-11-26T17:07:00+09:00",
-              "sourceName": "아시아투데이",
-              "sourceUrl": "https://www.asiatoday.co.kr/kn/view.php?key=20261126010010549",
-              "relatedStocks": [
-                "에이피알"
-              ],
-              "impactRank": 3,
-              "category": "M&A"
-            }
-          ],
-          "researchStatus": "partial"
-        },
-        {
-          "slot": "15:20",
-          "asOf": "2026-11-27T16:25:42+09:00",
-          "publishedAt": "2026-11-27T16:27:38+09:00",
-          "testOnly": true,
-          "foreignNews": [
-            {
-              "id": "20261127-1520-foreign-01",
-              "title": "[테스트] 중국 국무원, 증시 지원 방침 발표",
-              "summary": "앱 표출 검증용 미검증 뉴스입니다. 투자 판단에 사용하지 마십시오. 국무원이 장중 이례적 성명으로 증시 지원을 재확인. 국가대표 자금 역할 확대, 장기자금 유입 정책 개선, 배당·자사주 매입 장려. 발표 후 중국 증시 상승.",
-              "publishedAt": "2026-11-27T14:00:00+09:00",
-              "sourceName": "Bloomberg",
-              "sourceUrl": "https://bloomberg.com/news/articles/2026-11-27/china-s-cabinet-stresses-market-support-in-midday-release",
-              "relatedStocks": [],
-              "impactRank": 1,
-              "category": "중국"
-            },
-            {
-              "id": "20261127-1520-foreign-02",
-              "title": "[테스트] 중국 10월 공업이익 20.1% 증가",
-              "summary": "앱 표출 검증용 미검증 뉴스입니다. 투자 판단에 사용하지 마십시오. 10월 공업기업 이익이 전년 대비 20.1% 증가, 5개월 내 최고 증가율. Bloomberg Economics 전망 15.5% 상회. 1~10월 16% 증가. AI 제품 수요와 원자재 가격이 요인.",
-              "publishedAt": "2026-11-27T11:18:00+09:00",
-              "sourceName": "Bloomberg",
-              "sourceUrl": "https://www.bloomberg.com/news/articles/2026-11-27/china-s-industrial-profits-jump-at-fastest-pace-in-five-months",
-              "relatedStocks": [],
-              "impactRank": 2,
-              "category": "중국 경제지표"
-            },
-            {
-              "id": "20261127-1520-foreign-03",
-              "title": "[테스트] 도쿄 11월 근원 CPI 2.9%",
-              "summary": "앱 표출 검증용 미검증 뉴스입니다. 투자 판단에 사용하지 마십시오. 전년 대비 2.9% 상승. 10월 2.6%, 시장 중간 전망 3.0%. 일본은행 목표 2% 상회. 12월 18일 종료 회의의 금리 결정과 엔화에 영향.",
-              "publishedAt": "2026-11-27T08:42:00+09:00",
-              "sourceName": "Reuters (Investing.com)",
-              "sourceUrl": "https://www.investing.com/news/economic-indicators/core-inflation-in-japans-capital-accelerates-in-november-5052767",
-              "relatedStocks": [],
-              "impactRank": 3,
-              "category": "일본 경제지표"
-            }
-          ],
-          "domesticNews": [
-            {
-              "id": "20261127-1520-domestic-01",
-              "title": "[테스트] 증안펀드 증액 전망에 증권주 상승·금융지주 하락",
-              "summary": "앱 표출 검증용 미검증 뉴스입니다. 투자 판단에 사용하지 마십시오. 증권주가 두 자릿수 상승, 4대 금융지주는 출자 부담 우려로 하락. 금융위는 30일 5대 금융지주와 증액을 논의.",
-              "publishedAt": "2026-11-27T14:24:21+09:00",
-              "sourceName": "뉴스1",
-              "sourceUrl": "https://www.news1.kr/finance/market-exr/6368418",
-              "relatedStocks": [
-                "KB금융",
-                "신한지주",
-                "하나금융지주",
-                "우리금융지주"
-              ],
-              "impactRank": 1,
-              "category": "증시정책"
-            },
-            {
-              "id": "20261127-1520-domestic-02",
-              "title": "[테스트] 한국가스공사, 코원에너지서비스와 19조8311억원 공급계약",
-              "summary": "앱 표출 검증용 미검증 뉴스입니다. 투자 판단에 사용하지 마십시오. 도시가스용 천연가스 공급계약. 최근 매출액 35조7273억원의 55.51%. 기간 2026년 12월 1일~2041년 12월 31일.",
-              "publishedAt": "2026-11-27T10:20:00+09:00",
-              "sourceName": "디지털투데이",
-              "sourceUrl": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=718679",
-              "relatedStocks": [
-                "한국가스공사"
-              ],
-              "impactRank": 2,
-              "category": "공급계약"
-            },
-            {
-              "id": "20261127-1520-domestic-03",
-              "title": "[테스트] 지엔씨에너지, 안산 AI데이터센터 발전기 336억원 계약",
-              "summary": "앱 표출 검증용 미검증 뉴스입니다. 투자 판단에 사용하지 마십시오. CJ대한통운과 안산 AIDC 가스터빈 발전기 계약. 336억3396만원, 최근 매출액의 12.8%. 기간 2026년 11월 30일~2029년 12월 15일.",
-              "publishedAt": "2026-11-27T11:07:00+09:00",
-              "sourceName": "스페셜타임스",
-              "sourceUrl": "https://www.specialtimes.co.kr/news/articleView.html?idxno=490989",
-              "relatedStocks": [
-                "지엔씨에너지"
-              ],
-              "impactRank": 3,
-              "category": "공급계약"
-            },
-            {
-              "id": "20261127-1520-domestic-04",
-              "title": "[테스트] 그린생명과학, AI반도체 소재 168억원 공급계약",
-              "summary": "앱 표출 검증용 미검증 뉴스입니다. 투자 판단에 사용하지 마십시오. 그린케미칼과 167억5000만원 계약. 2025년 매출액의 41.52%. 기간 2026년 11월 27일~2027년 4월 30일.",
-              "publishedAt": "2026-11-27T14:13:04+09:00",
-              "sourceName": "톱스타뉴스",
-              "sourceUrl": "https://www.topstarnews.net/news/articleView.html?idxno=16287834",
-              "relatedStocks": [
-                "그린생명과학"
-              ],
-              "impactRank": 4,
-              "category": "공급계약"
-            },
-            {
-              "id": "20261127-1520-domestic-05",
-              "title": "[테스트] 세보엠이씨, 아산 기계설비공사 724억원 수주",
-              "summary": "앱 표출 검증용 미검증 뉴스입니다. 투자 판단에 사용하지 마십시오. 삼성물산과 723억8400만원 계약. 최근 매출액의 10.11%.",
-              "publishedAt": "2026-11-27T14:27:00+09:00",
-              "sourceName": "톱스타뉴스",
-              "sourceUrl": "https://www.topstarnews.net/news/articleView.html?idxno=16287841",
-              "relatedStocks": [
-                "세보엠이씨"
-              ],
-              "impactRank": 5,
-              "category": "공급계약"
-            }
-          ],
-          "researchStatus": "partial"
-        }
-      ]
-    },
     {
       "date": "2026-11-28",
       "displaySlots": [
@@ -554,6 +343,94 @@
               "sourceUrl": "https://www.sankyungtoday.com/news/articleView.html?idxno=64478",
               "relatedStocks": [],
               "impactRank": 3,
+              "category": "예정 일정"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "displaySlots": [
+        "08:00",
+        "15:20"
+      ],
+      "sessions": [
+        {
+          "slot": "08:00",
+          "asOf": "2026-11-29T07:52:45+09:00",
+          "publishedAt": "2026-11-29T12:25:15+09:00",
+          "foreignNews": [
+            {
+              "id": "20261129-0800-foreign-01",
+              "title": "젠슨 황 엔비디아 CEO, 상원 청문회·하원 비공개 면담 예정",
+              "summary": "젠슨 황 CEO가 목요일(미국 현지) 상원 위원회에 출석하고, 다음 주 하원 3개 위원회와 비공개 면담을 할 예정. 중국으로의 칩 유출이 질의 대상으로 거론됨. 국내 반도체주에 영향 가능.",
+              "publishedAt": "2026-11-29T06:07:00+09:00",
+              "sourceName": "Spectrum News",
+              "sourceUrl": "https://spectrumlocalnews.com/tx/austin/politics/2026/11/28/nvidia-ceo-jensen-huang-testimony-congress",
+              "relatedStocks": [
+                "NVIDIA",
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "impactRank": 1,
+              "category": "반도체·AI"
+            },
+            {
+              "id": "20261129-0800-foreign-02",
+              "title": "사우디, 미사일 요격 발표…아덴만에서 화물선 한때 피탈",
+              "summary": "사우디 주도 연합군은 12시간 동안 탄도미사일 5발을 요격했다고 발표. 사우디는 리야드를 향한 순항미사일 격추도 발표. 영국 해사기구(UKMTO)는 아덴만 발하프 남서쪽 63해리에서 무장 인원이 화물선을 장악했다가 떠났다고 밝힘. 배후를 주장한 단체는 없음. 유가와 정유·해운·항공 업종에 영향 가능.",
+              "publishedAt": "2026-11-29T07:39:00+09:00",
+              "sourceName": "CBS News (실시간 기사, 최종 갱신 시각)",
+              "sourceUrl": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
+              "relatedStocks": [],
+              "impactRank": 2,
+              "category": "원자재·지정학"
+            },
+            {
+              "id": "20261129-0800-foreign-03",
+              "title": "러트닉 미 상무장관 청문회 12월 10일 예정",
+              "summary": "미 상원 청문회 일정으로 젠슨 황 CEO는 12월 3일, 러트닉 상무장관은 12월 10일(현지시간)이 보도됨. 대중 반도체 수출통제 관련 일정으로 반도체 업종에 영향 가능.",
+              "publishedAt": "2026-11-28T16:45:00+09:00",
+              "sourceName": "EBN",
+              "sourceUrl": "https://www.ebn.co.kr/news/articleView.html?idxno=1733322",
+              "relatedStocks": [
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "impactRank": 3,
+              "category": "예정 일정"
+            }
+          ],
+          "domesticNews": [
+            {
+              "id": "20261129-0800-domestic-01",
+              "title": "29일 증안펀드 투자관리위원회, 30일 금융위원장 회의",
+              "summary": "29일 증안펀드 투자관리위원회가 열리고 30일 금융위원장 주재 회의에서 추가 출자 여력을 점검할 예정. 금융권 일각에서는 실제 가동 시점에 신중한 전망. 증시 수급과 금융주에 영향.",
+              "publishedAt": "2026-11-29T06:00:00+09:00",
+              "sourceName": "뉴스1",
+              "sourceUrl": "https://www.news1.kr/finance/general-stock/6368892",
+              "relatedStocks": [
+                "KB금융",
+                "신한지주",
+                "하나금융지주",
+                "우리금융지주"
+              ],
+              "impactRank": 1,
+              "category": "증시정책"
+            },
+            {
+              "id": "20261129-0800-domestic-02",
+              "title": "12월 1일 11월 수출입동향 발표, 시장 예상 96.8% 증가",
+              "summary": "12월 1일 오전 9시 11월 수출입동향 발표 예정. 수출 시장 예상치는 전년 대비 96.8% 증가. 11월 1~20일 반도체 수출은 294.4% 증가. 반도체 업종과 지수에 영향.",
+              "publishedAt": "2026-11-28T23:40:00+09:00",
+              "sourceName": "마켓잉크",
+              "sourceUrl": "https://www.market-ink.co.kr/news/articleView.html?idxno=16094",
+              "relatedStocks": [
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "impactRank": 2,
               "category": "예정 일정"
             }
           ]
