@@ -1,354 +1,34 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T21:45:33+09:00",
+  "updatedAt": "2026-11-30T12:52:06+09:00",
   "navigation": {
     "previous": [
       {
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "slot": "08:00",
         "state": "published"
       },
       {
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "slot": "15:20",
         "state": "published"
       }
     ],
     "today": [
       {
-        "date": "2026-11-29",
+        "date": "2026-11-30",
         "slot": "08:00",
         "state": "published"
       },
       {
-        "date": "2026-11-29",
+        "date": "2026-11-30",
         "slot": "15:20",
-        "state": "published"
+        "state": "scheduled"
       }
     ],
     "next": []
   },
   "days": [
-    {
-      "date": "2026-11-28",
-      "displaySlots": [
-        "08:00",
-        "15:20"
-      ],
-      "sessions": [
-        {
-          "slot": "08:00",
-          "asOf": "2026-11-28T07:55:01+09:00",
-          "publishedAt": "2026-11-28T10:41:35+09:00",
-          "foreignNews": [
-            {
-              "id": "20261128-0800-foreign-01",
-              "title": "뉴욕증시 상승 마감, 필라델피아 반도체 4.69% 상승",
-              "summary": "11월 27일 단축 거래. 다우 50,774.94(+1.18%), S&P500 7,297.49(+1.60%), 나스닥 24,129.50(+2.31%), 필라델피아 반도체 9,186.71(+4.69%, 장 마감 후 게시값). 주간 나스닥 +6.68%. 30일 국내 반도체주와 투자심리에 영향.",
-              "publishedAt": "2026-11-28T03:29:52+09:00",
-              "sourceName": "JBizNews",
-              "sourceUrl": "https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/",
-              "relatedStocks": [
-                "삼성전자",
-                "SK하이닉스"
-              ],
-              "impactRank": 1,
-              "category": "해외 증시"
-            },
-            {
-              "id": "20261128-0800-foreign-02",
-              "title": "마이크론 7.60%, SK하이닉스 ADR 7.52% 상승",
-              "summary": "앤스로픽 10.98% 상승(91.88달러), 마이크론 7.60% 상승(646.95달러), SK하이닉스 ADR 7.52% 상승(119.50달러), 엔비디아 0.80% 상승(150.49달러), 테슬라 5.22% 상승. VIX 11.16% 하락(23.81). 국내 반도체주에 영향.",
-              "publishedAt": "2026-11-28T03:34:36+09:00",
-              "sourceName": "파이낸셜뉴스",
-              "sourceUrl": "https://www.fnnews.com/news/202611280329020279",
-              "relatedStocks": [
-                "SK하이닉스",
-                "삼성전자",
-                "Micron",
-                "NVIDIA",
-                "Anthropic"
-              ],
-              "impactRank": 2,
-              "category": "반도체·AI"
-            },
-            {
-              "id": "20261128-0800-foreign-03",
-              "title": "트렌드포스, 2027년 이후 DRAM 계약가 둔화·하락 전망",
-              "summary": "범용 DRAM 계약가 상승폭이 2027년까지 축소될 수 있다고 발표. 기본 시나리오는 2027년 하반기 보합 후 2028년 하락, 비관 시나리오는 2027년 4분기부터 하락. 메모리 업종 실적 전망에 영향.",
-              "publishedAt": "2026-11-27T22:58:40+09:00",
-              "sourceName": "24/7 Wall St.",
-              "sourceUrl": "https://247wallst.com/investing/2026/11/27/sandisk-jumps-10-as-investors-return-to-beaten-down-memory-stocks-micron-and-sk-hynix-rise-6-despite-trendforce-dram-warning/",
-              "relatedStocks": [
-                "삼성전자",
-                "SK하이닉스"
-              ],
-              "impactRank": 3,
-              "category": "반도체"
-            },
-            {
-              "id": "20261128-0800-foreign-04",
-              "title": "브렌트유 1.2% 하락한 95.44달러, 주간 상승",
-              "summary": "브렌트 1월물 95.44달러(-1.2%), WTI 83.08달러(-0.7%). 11월 26일 후티의 사우디 Jazan 정유소 공격 이후 중동 공급 위험이 남음. 정유·화학·항공 업종에 영향.",
-              "publishedAt": "2026-11-28T06:16:00+09:00",
-              "sourceName": "Rigzone (Bloomberg)",
-              "sourceUrl": "https://www.rigzone.com/news/oil_swings_with_rising_me_attacks_in_focus-27-nov-2026-185191-article",
-              "relatedStocks": [],
-              "impactRank": 4,
-              "category": "원자재"
-            },
-            {
-              "id": "20261128-0800-foreign-05",
-              "title": "OPEC+ 11월 29일 회의, 생산목표 유지 예상",
-              "summary": "OPEC+가 29일 회의에서 2027년 1분기 생산목표를 유지할 것으로 소식통 3명이 전망. 유가와 정유 업종에 영향.",
-              "publishedAt": "2026-11-28T06:09:25+09:00",
-              "sourceName": "Political.org",
-              "sourceUrl": "https://political.org/2026/11/27/oil-posts-first-weekly-gain-of-november-as-attacks-on-tankers-and-saudi-facilities-revive-supply-fears/",
-              "relatedStocks": [],
-              "impactRank": 5,
-              "category": "예정 일정"
-            }
-          ],
-          "domesticNews": [
-            {
-              "id": "20261128-0800-domestic-01",
-              "title": "코스피 4.34% 상승 4915.68, 코스닥 8.13% 상승",
-              "summary": "코스피 4,915.68(+204.47). 외국인 1조1257억원, 기관 2389억원 순매수, 개인 1조7751억원 순매도. 코스닥 708.99(+8.13%), 10시22분 매수 사이드카. 증안펀드 확대 기대가 배경으로 보도.",
-              "publishedAt": "2026-11-27T15:49:00+09:00",
-              "sourceName": "한국경제",
-              "sourceUrl": "https://www.hankyung.com/article/202611275045i",
-              "relatedStocks": [],
-              "impactRank": 1,
-              "category": "시장 전반"
-            },
-            {
-              "id": "20261128-0800-domestic-02",
-              "title": "금융위 30일 긴급 점검회의, 증안펀드 확대 거론",
-              "summary": "증안펀드 규모 10조7600억원, 2008년 이후 집행 이력 없음. 100조원 확대론이 거론되며 금융위는 30일 금융권 긴급 점검회의를 추진. 증시 수급과 출자 금융사에 영향.",
-              "publishedAt": "2026-11-28T06:00:00+09:00",
-              "sourceName": "파이낸셜뉴스",
-              "sourceUrl": "https://www.fnnews.com/news/202611271109069424",
-              "relatedStocks": [
-                "KB금융",
-                "신한지주",
-                "하나금융지주",
-                "우리금융지주"
-              ],
-              "impactRank": 2,
-              "category": "증시정책"
-            },
-            {
-              "id": "20261128-0800-domestic-03",
-              "title": "증권 업종 11.43% 상승",
-              "summary": "증안펀드 확대 기대에 증권 업종 11.43% 상승. 삼성전자 4.55%, SK하이닉스 5.41% 상승. 시장은 10조원 규모 증액을 기대하며 30일 회의 결과가 변수.",
-              "publishedAt": "2026-11-27T16:29:00+09:00",
-              "sourceName": "머니투데이",
-              "sourceUrl": "https://www.mt.co.kr/amp/stock/2026/11/27/2026112716085591513",
-              "relatedStocks": [
-                "삼성전자",
-                "SK하이닉스"
-              ],
-              "impactRank": 3,
-              "category": "테마·업종"
-            },
-            {
-              "id": "20261128-0800-domestic-04",
-              "title": "로봇주 상한가, 코스닥 12종목 상한가",
-              "summary": "삼성전자 로봇 사업 확대 기대와 AI 로봇 학습데이터 국가표준 추진 소식이 배경으로 보도. 코스모로보틱스·제닉스로보틱스·에스피시스템스·대성하이텍·클로봇 등이 상한가.",
-              "publishedAt": "2026-11-27T16:03:00+09:00",
-              "sourceName": "이투데이",
-              "sourceUrl": "https://www.etoday.co.kr/news/view/2654037",
-              "relatedStocks": [
-                "삼성전자",
-                "코스모로보틱스",
-                "제닉스로보틱스",
-                "에스피시스템스",
-                "대성하이텍",
-                "클로봇"
-              ],
-              "impactRank": 4,
-              "category": "테마·업종"
-            },
-            {
-              "id": "20261128-0800-domestic-05",
-              "title": "원·달러 환율 1337.9원, 4.8원 하락",
-              "summary": "27일 15시30분 주간 거래 종가 1337.9원. 외국인 수급과 수출 업종 채산성에 영향.",
-              "publishedAt": "2026-11-27T15:39:42+09:00",
-              "sourceName": "아시아경제",
-              "sourceUrl": "https://view.asiae.co.kr/article/2026112715394199343",
-              "relatedStocks": [],
-              "impactRank": 5,
-              "category": "환율"
-            },
-            {
-              "id": "20261128-0800-domestic-06",
-              "title": "SD바이오센서 990억원 배상 1심 판결",
-              "summary": "서울중앙지법이 래피젠 실용신안 소송 1심에서 SD바이오센서에 990억원, 바이오노트에 10억원 배상을 판결. 금지 청구는 기각. 바이오노트는 항소 예정.",
-              "publishedAt": "2026-11-27T18:22:00+09:00",
-              "sourceName": "히트뉴스",
-              "sourceUrl": "https://www.hitnews.co.kr/news/articleView.html?idxno=81190",
-              "relatedStocks": [
-                "SD바이오센서",
-                "바이오노트"
-              ],
-              "impactRank": 6,
-              "category": "개별 기업"
-            },
-            {
-              "id": "20261128-0800-domestic-07",
-              "title": "HLB, HLB생명과학 합병 증권신고서 제출",
-              "summary": "HLB생명과학 1주당 HLB 0.0857532주. 합병신주 867만4057주(약 2608억원). 합병기일 2027년 7월 1일.",
-              "publishedAt": "2026-11-27T18:22:00+09:00",
-              "sourceName": "히트뉴스",
-              "sourceUrl": "https://www.hitnews.co.kr/news/articleView.html?idxno=81190",
-              "relatedStocks": [
-                "HLB",
-                "HLB생명과학"
-              ],
-              "impactRank": 7,
-              "category": "M&A"
-            },
-            {
-              "id": "20261128-0800-domestic-08",
-              "title": "금호건설, LH와 2235억원 공급계약",
-              "summary": "평택고덕 A-72BL·A-73BL 공공주택 건설. 2234억9373만원, 최근 매출액의 11.07%. 기간 2026년 11월 27일~2030년 6월 30일.",
-              "publishedAt": "2026-11-27T18:06:00+09:00",
-              "sourceName": "스페셜타임스",
-              "sourceUrl": "https://www.specialtimes.co.kr/news/articleView.html?idxno=491181",
-              "relatedStocks": [
-                "금호건설"
-              ],
-              "impactRank": 8,
-              "category": "공급계약"
-            },
-            {
-              "id": "20261128-0800-domestic-09",
-              "title": "프리티, 35억원 제3자배정 유상증자·최대주주 변경 예정",
-              "summary": "보통주 140만주, 발행가 2500원. 납입일 12월 10일. 납입 시 최대주주가 프라임라이트 투자조합1호로 변경 예정.",
-              "publishedAt": "2026-11-27T20:14:00+09:00",
-              "sourceName": "디지털투데이",
-              "sourceUrl": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=718911",
-              "relatedStocks": [
-                "프리티"
-              ],
-              "impactRank": 9,
-              "category": "유상증자"
-            },
-            {
-              "id": "20261128-0800-domestic-10",
-              "title": "그린생명과학, AI반도체 소재 168억원 공급계약",
-              "summary": "특수관계사 그린케미칼과 167억5000만원 계약. 지난해 매출의 41.52%.",
-              "publishedAt": "2026-11-27T18:22:00+09:00",
-              "sourceName": "히트뉴스",
-              "sourceUrl": "https://www.hitnews.co.kr/news/articleView.html?idxno=81190",
-              "relatedStocks": [
-                "그린생명과학"
-              ],
-              "impactRank": 10,
-              "category": "공급계약"
-            },
-            {
-              "id": "20261128-0800-domestic-11",
-              "title": "경남제약, 40억원 유상증자·최대주주 변경 예정",
-              "summary": "316만4556주를 주당 1264원에 제3자배정. 12월 7일 납입 후 최대주주가 (주)엑스로 변경 예정.",
-              "publishedAt": "2026-11-27T18:22:00+09:00",
-              "sourceName": "히트뉴스",
-              "sourceUrl": "https://www.hitnews.co.kr/news/articleView.html?idxno=81190",
-              "relatedStocks": [
-                "경남제약"
-              ],
-              "impactRank": 11,
-              "category": "유상증자"
-            },
-            {
-              "id": "20261128-0800-domestic-12",
-              "title": "한신공영, LH와 657억원 공급계약",
-              "summary": "평택고덕 A-69BL·A-71BL 공공주택 건설. 657억2030만원, 최근 매출액의 5.7%.",
-              "publishedAt": "2026-11-27T11:36:00+09:00",
-              "sourceName": "스페셜타임스",
-              "sourceUrl": "https://www.specialtimes.co.kr/news/articleView.html?idxno=491009",
-              "relatedStocks": [
-                "한신공영"
-              ],
-              "impactRank": 12,
-              "category": "공급계약"
-            },
-            {
-              "id": "20261128-0800-domestic-13",
-              "title": "바이오에프디엔씨, 19억원 공급계약 해지",
-              "summary": "(주)에스테랩과의 계약 해지. 해지금액 19억1865만원, 최근 매출액의 10.00%. 상대방 경영 악화가 사유.",
-              "publishedAt": "2026-11-27T16:06:00+09:00",
-              "sourceName": "스페셜타임스",
-              "sourceUrl": "https://www.specialtimes.co.kr/news/articleView.html?idxno=491102",
-              "relatedStocks": [
-                "바이오에프디엔씨"
-              ],
-              "impactRank": 13,
-              "category": "계약 해지"
-            }
-          ]
-        },
-        {
-          "slot": "15:20",
-          "asOf": "2026-11-28T15:13:53+09:00",
-          "publishedAt": "2026-11-28T16:36:17+09:00",
-          "foreignNews": [
-            {
-              "id": "20261128-1520-foreign-01",
-              "title": "이란 혁명수비대 \"호르무즈에서 유조선 2척 기뢰 피격\" 주장",
-              "summary": "이란 혁명수비대 해군이 유조선 2척이 기뢰에 부딪혀 화재가 났다고 주장. 위치는 오만 카사브항 입구 부근과 해협 동쪽 항로. 선박명·국적·인명 피해는 밝히지 않았고 독립 확인 안 됨. 유가와 정유·해운·항공 업종에 영향 가능.",
-              "publishedAt": "2026-11-28T08:41:24+09:00",
-              "sourceName": "Khaama Press",
-              "sourceUrl": "https://www.khaama.com/iran-two-oil-tankers-naval-mines-strait-hormuz/",
-              "relatedStocks": [],
-              "impactRank": 1,
-              "category": "원자재·지정학"
-            }
-          ],
-          "domesticNews": [
-            {
-              "id": "20261128-1520-domestic-01",
-              "title": "30일 증시안정 긴급회의에 5대 금융지주 회장·산은 회장 참석",
-              "summary": "금융위가 30일 금감원, 5대 금융지주 회장, 산업은행 회장과 긴급 시장안정 회의를 열고 증안펀드(약정 10조7600억원) 가동을 논의. 산은은 회원사의 추가 출자 여력을 점검. 증시 수급과 금융주에 영향.",
-              "publishedAt": "2026-11-28T08:41:34+09:00",
-              "sourceName": "진일보(연합뉴스 인용)",
-              "sourceUrl": "https://www.jnilbo.com/news/articleView.html?idxno=90000087496",
-              "relatedStocks": [
-                "KB금융",
-                "신한지주",
-                "하나금융지주",
-                "우리금융지주",
-                "NH투자증권"
-              ],
-              "impactRank": 1,
-              "category": "증시정책"
-            },
-            {
-              "id": "20261128-1520-domestic-02",
-              "title": "씨티 \"증안펀드 약정 20조~40조원으로 확대 가능\"",
-              "summary": "씨티 김진욱 이코노미스트는 증안펀드 약정액이 10조7600억원에서 20조~40조원으로 늘 수 있고 12월 초 결정이 발표될 수 있다고 전망. 추가 약정은 내부 승인에 1~2개월이 필요해 기존 약정 1조~2조원이 이르면 다음 달 집행될 수 있다고 분석. 확정 사항 아님. 증시 수급에 영향.",
-              "publishedAt": "2026-11-28T15:00:00+09:00",
-              "sourceName": "뉴스웍스",
-              "sourceUrl": "https://www.newsworks.co.kr/news/articleView.html?idxno=904797",
-              "relatedStocks": [],
-              "impactRank": 2,
-              "category": "증시정책"
-            },
-            {
-              "id": "20261128-1520-domestic-03",
-              "title": "다음주 일정: 30일 10월 산업활동동향, 12월 2일 잠재성장률·예산안 시한",
-              "summary": "11월 30일 10월 산업활동동향 발표. 12월 2일 한국은행 잠재성장률 재추정치 발표, 2027년도 예산안(총지출 821조원) 법정 처리 시한. 금리 전망과 재정 관련 업종에 영향.",
-              "publishedAt": "2026-11-28T11:19:00+09:00",
-              "sourceName": "산경투데이",
-              "sourceUrl": "https://www.sankyungtoday.com/news/articleView.html?idxno=64478",
-              "relatedStocks": [],
-              "impactRank": 3,
-              "category": "예정 일정"
-            }
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-11-29",
       "displaySlots": [
@@ -548,6 +228,164 @@
               ],
               "impactRank": 6,
               "category": "수급"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "displaySlots": [
+        "08:00",
+        "15:20"
+      ],
+      "sessions": [
+        {
+          "slot": "08:00",
+          "asOf": "2026-11-30T08:42:59+09:00",
+          "publishedAt": "2026-11-30T12:52:06+09:00",
+          "foreignNews": [
+            {
+              "id": "20261130-0800-foreign-01",
+              "title": "해셋 \"최첨단 칩 중국 유입 확인 시 수출통제 강화\"",
+              "summary": "케빈 해셋 백악관 NEC 위원장이 CNN에서 최첨단 반도체가 중국에 넘어간 것으로 확인되면 대중 수출통제를 강화하고 차세대 첨단 칩 판매 절차를 엄격히 하겠다고 발언. 유입 사실은 확인하지 않음. 국내 반도체주에 영향 가능.",
+              "publishedAt": "2026-11-30T06:03:20+09:00",
+              "sourceName": "The Spokesman-Review (Bloomberg, 갱신 시각)",
+              "sourceUrl": "https://www.spokesman.com/stories/2026/nov/29/us-to-tighten-controls-if-chips-reached-china-hass/",
+              "relatedStocks": [
+                "NVIDIA",
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "impactRank": 1,
+              "category": "반도체·AI"
+            },
+            {
+              "id": "20261130-0800-foreign-02",
+              "title": "OPEC+, 산유량 목표 유지…2027년 쿼터 결정 2027년 6월 6일로 연기",
+              "summary": "11월 29일 OPEC+ 장관회의에서 산유량 목표를 유지하고 2027년 쿼터 결정을 2027년 6월 6일로 연기. 생산능력 추가 협의는 2027년 3월 말까지. 이라크는 생산능력 평가에 이의 제기. 유가와 정유·화학·항공 업종에 영향 가능.",
+              "publishedAt": "2026-11-30T06:07:47+09:00",
+              "sourceName": "Turkish Post",
+              "sourceUrl": "https://turkishpost.com.tr/en/2026/11/30/opec-oil-output-2027-quotas-june/",
+              "relatedStocks": [
+                "S-Oil",
+                "SK이노베이션",
+                "대한항공"
+              ],
+              "impactRank": 2,
+              "category": "원자재·유가"
+            },
+            {
+              "id": "20261130-0800-foreign-03",
+              "title": "이란 혁명수비대 \"호르무즈에서 유조선 3척 기뢰 접촉\"…아람코 자잔 정유시설 중단",
+              "summary": "이란 혁명수비대 해군은 29일 호르무즈 해협에서 유조선 3척이 기뢰에 부딪혔다고 발표(독립 확인 안 됨). 사우디 아람코는 공중 공격 후 자잔 정유시설 가동을 중단한 것으로 전해짐. 유가와 정유·해운·항공 업종에 영향 가능.",
+              "publishedAt": "2026-11-30T07:45:00+09:00",
+              "sourceName": "Newsquawk",
+              "sourceUrl": "https://www.newsquawk.com/headlines/newsquawk-daily-asia-pac-opening-news---30th-november-2026",
+              "relatedStocks": [
+                "S-Oil",
+                "SK이노베이션",
+                "대한항공"
+              ],
+              "impactRank": 3,
+              "category": "원자재·지정학"
+            },
+            {
+              "id": "20261130-0800-foreign-04",
+              "title": "30일 중국 11월 공식 PMI 발표·우에다 BOJ 총재 발언 예정",
+              "summary": "30일 아시아장에서 중국 11월 공식 PMI 발표와 우에다 일본은행 총재 발언 예정. 확인 시점에 PMI 수치는 확인 안 됨. 환율·지수에 영향 가능.",
+              "publishedAt": "2026-11-30T07:45:00+09:00",
+              "sourceName": "Newsquawk",
+              "sourceUrl": "https://www.newsquawk.com/headlines/newsquawk-daily-asia-pac-opening-news---30th-november-2026",
+              "relatedStocks": [],
+              "impactRank": 4,
+              "category": "예정 일정"
+            }
+          ],
+          "domesticNews": [
+            {
+              "id": "20261130-0800-domestic-01",
+              "title": "증안펀드 투자관리위, 기존 약정 10조7600억원 납입요청 결정 보도",
+              "summary": "29일 증안펀드 투자관리위원회가 기존 약정액 10조7600억원에 대한 캐피털콜을 결정한 것으로 알려짐. 30일 9시 금융위원장 주재 긴급점검회의에서 최종 논의·발표 예정. 발동 요건(코스피 1500선 하회) 상향도 안건. 지수 수급에 영향.",
+              "publishedAt": "2026-11-29T20:15:23+09:00",
+              "sourceName": "파이낸셜뉴스",
+              "sourceUrl": "https://www.fnnews.com/news/202611291956279906",
+              "relatedStocks": [
+                "KB금융",
+                "신한지주",
+                "하나금융지주",
+                "우리금융지주"
+              ],
+              "impactRank": 1,
+              "category": "증시정책"
+            },
+            {
+              "id": "20261130-0800-domestic-02",
+              "title": "10월 산업생산 -2.1%, 소매판매 -4.2%, 설비투자 -0.9%",
+              "summary": "국가데이터처 발표 10월 전산업생산은 전월 대비 2.1% 감소. 반도체 -7.4%, 자동차 -5.3%. 소매판매는 4.2% 감소해 6년3개월 만에 최대 감소폭. 설비투자 -0.9%, 건설기성 -5.6%. 반도체·자동차·유통·건설에 영향 가능.",
+              "publishedAt": "2026-11-30T08:13:25+09:00",
+              "sourceName": "아시아경제",
+              "sourceUrl": "https://view.asiae.co.kr/article/2026113008132463319",
+              "relatedStocks": [
+                "삼성전자",
+                "SK하이닉스",
+                "현대차",
+                "기아"
+              ],
+              "impactRank": 2,
+              "category": "경제지표"
+            },
+            {
+              "id": "20261130-0800-domestic-03",
+              "title": "금융위원장·5대 금융 회장 30일 회의…위험가중치 완화 건의",
+              "summary": "금융위원회가 30일 5대 금융지주 회장을 소집해 증안펀드 확대·가동 방안을 논의. 5대 금융은 각 최대 2조원 출자를 검토하며 위험가중치 완화를 건의. 다른 기관 참여 시 20조원 초과 가능. 확정 아님. 금융주와 증시 수급에 영향.",
+              "publishedAt": "2026-11-30T05:15:39+09:00",
+              "sourceName": "뉴스1",
+              "sourceUrl": "https://www.news1.kr/finance/bank/6369651",
+              "relatedStocks": [
+                "KB금융",
+                "신한지주",
+                "하나금융지주",
+                "우리금융지주"
+              ],
+              "impactRank": 3,
+              "category": "증시정책"
+            },
+            {
+              "id": "20261130-0800-domestic-04",
+              "title": "키움증권, 이번 주 코스피 예상 범위 4800~5300",
+              "summary": "키움증권은 이번 주 코스피 범위를 4800~5300으로 제시. 변수는 12월 3일 젠슨 황 청문회, 4일 미국 고용지표. 11월 수출 증가율 시장 전망치는 95.0%. 증안펀드 약정액의 시가총액 대비 비중은 2020년 0.94%, 현재 0.25%. 증권사 전망임.",
+              "publishedAt": "2026-11-30T08:06:36+09:00",
+              "sourceName": "이데일리",
+              "sourceUrl": "https://www.edaily.co.kr/News/Read?newsId=01344806645650968&mediaCodeNo=257",
+              "relatedStocks": [],
+              "impactRank": 4,
+              "category": "시장 전망"
+            },
+            {
+              "id": "20261130-0800-domestic-05",
+              "title": "하나증권 \"삼성전자·SK하이닉스 악재 과도 반영\"",
+              "summary": "하나증권은 2027년 예상 PBR을 삼성전자 1.0배, SK하이닉스 1.1배로 제시하고 악재가 과도하게 반영됐다고 분석. 과거 메모리 하강기 저점은 0.8~0.9배. 2027년 스마트폰·PC 출하는 각각 7%, 8% 감소 전망. 증권사 의견임.",
+              "publishedAt": "2026-11-30T07:57:00+09:00",
+              "sourceName": "이투데이",
+              "sourceUrl": "https://www.etoday.co.kr/news/view/2654405",
+              "relatedStocks": [
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "impactRank": 5,
+              "category": "반도체"
+            },
+            {
+              "id": "20261130-0800-domestic-06",
+              "title": "원·달러 환율 예상 범위 1328~1338원",
+              "summary": "30일 원·달러 환율 예상 범위는 1328~1338원. AI 투자심리 회복과 외국인 순매수, 수출업체 달러 매도 물량이 변수이며 1330원 하회 가능성 거론. 전망치임.",
+              "publishedAt": "2026-11-30T07:32:00+09:00",
+              "sourceName": "이투데이",
+              "sourceUrl": "https://www.etoday.co.kr/news/view/2654396",
+              "relatedStocks": [],
+              "impactRank": 6,
+              "category": "환율"
             }
           ]
         }
