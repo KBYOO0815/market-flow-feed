@@ -1,238 +1,35 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T12:52:06+09:00",
+  "updatedAt": "2026-12-01T20:24:17+09:00",
   "navigation": {
     "previous": [
       {
-        "date": "2026-11-29",
+        "date": "2026-11-30",
         "slot": "08:00",
         "state": "published"
       },
       {
-        "date": "2026-11-29",
+        "date": "2026-11-30",
         "slot": "15:20",
-        "state": "published"
+        "state": "missing"
       }
     ],
     "today": [
       {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "slot": "08:00",
         "state": "published"
       },
       {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "slot": "15:20",
-        "state": "scheduled"
+        "state": "failed",
+        "reason": "Drive 뉴스 입력 조회 또는 검증 실패 (FileNotFoundError)"
       }
     ],
     "next": []
   },
   "days": [
-    {
-      "date": "2026-11-29",
-      "displaySlots": [
-        "08:00",
-        "15:20"
-      ],
-      "sessions": [
-        {
-          "slot": "08:00",
-          "asOf": "2026-11-29T07:52:45+09:00",
-          "publishedAt": "2026-11-29T12:25:15+09:00",
-          "foreignNews": [
-            {
-              "id": "20261129-0800-foreign-01",
-              "title": "젠슨 황 엔비디아 CEO, 상원 청문회·하원 비공개 면담 예정",
-              "summary": "젠슨 황 CEO가 목요일(미국 현지) 상원 위원회에 출석하고, 다음 주 하원 3개 위원회와 비공개 면담을 할 예정. 중국으로의 칩 유출이 질의 대상으로 거론됨. 국내 반도체주에 영향 가능.",
-              "publishedAt": "2026-11-29T06:07:00+09:00",
-              "sourceName": "Spectrum News",
-              "sourceUrl": "https://spectrumlocalnews.com/tx/austin/politics/2026/11/28/nvidia-ceo-jensen-huang-testimony-congress",
-              "relatedStocks": [
-                "NVIDIA",
-                "삼성전자",
-                "SK하이닉스"
-              ],
-              "impactRank": 1,
-              "category": "반도체·AI"
-            },
-            {
-              "id": "20261129-0800-foreign-02",
-              "title": "사우디, 미사일 요격 발표…아덴만에서 화물선 한때 피탈",
-              "summary": "사우디 주도 연합군은 12시간 동안 탄도미사일 5발을 요격했다고 발표. 사우디는 리야드를 향한 순항미사일 격추도 발표. 영국 해사기구(UKMTO)는 아덴만 발하프 남서쪽 63해리에서 무장 인원이 화물선을 장악했다가 떠났다고 밝힘. 배후를 주장한 단체는 없음. 유가와 정유·해운·항공 업종에 영향 가능.",
-              "publishedAt": "2026-11-29T07:39:00+09:00",
-              "sourceName": "CBS News (실시간 기사, 최종 갱신 시각)",
-              "sourceUrl": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
-              "relatedStocks": [],
-              "impactRank": 2,
-              "category": "원자재·지정학"
-            },
-            {
-              "id": "20261129-0800-foreign-03",
-              "title": "러트닉 미 상무장관 청문회 12월 10일 예정",
-              "summary": "미 상원 청문회 일정으로 젠슨 황 CEO는 12월 3일, 러트닉 상무장관은 12월 10일(현지시간)이 보도됨. 대중 반도체 수출통제 관련 일정으로 반도체 업종에 영향 가능.",
-              "publishedAt": "2026-11-28T16:45:00+09:00",
-              "sourceName": "EBN",
-              "sourceUrl": "https://www.ebn.co.kr/news/articleView.html?idxno=1733322",
-              "relatedStocks": [
-                "삼성전자",
-                "SK하이닉스"
-              ],
-              "impactRank": 3,
-              "category": "예정 일정"
-            }
-          ],
-          "domesticNews": [
-            {
-              "id": "20261129-0800-domestic-01",
-              "title": "29일 증안펀드 투자관리위원회, 30일 금융위원장 회의",
-              "summary": "29일 증안펀드 투자관리위원회가 열리고 30일 금융위원장 주재 회의에서 추가 출자 여력을 점검할 예정. 금융권 일각에서는 실제 가동 시점에 신중한 전망. 증시 수급과 금융주에 영향.",
-              "publishedAt": "2026-11-29T06:00:00+09:00",
-              "sourceName": "뉴스1",
-              "sourceUrl": "https://www.news1.kr/finance/general-stock/6368892",
-              "relatedStocks": [
-                "KB금융",
-                "신한지주",
-                "하나금융지주",
-                "우리금융지주"
-              ],
-              "impactRank": 1,
-              "category": "증시정책"
-            },
-            {
-              "id": "20261129-0800-domestic-02",
-              "title": "12월 1일 11월 수출입동향 발표, 시장 예상 96.8% 증가",
-              "summary": "12월 1일 오전 9시 11월 수출입동향 발표 예정. 수출 시장 예상치는 전년 대비 96.8% 증가. 11월 1~20일 반도체 수출은 294.4% 증가. 반도체 업종과 지수에 영향.",
-              "publishedAt": "2026-11-28T23:40:00+09:00",
-              "sourceName": "마켓잉크",
-              "sourceUrl": "https://www.market-ink.co.kr/news/articleView.html?idxno=16094",
-              "relatedStocks": [
-                "삼성전자",
-                "SK하이닉스"
-              ],
-              "impactRank": 2,
-              "category": "예정 일정"
-            }
-          ]
-        },
-        {
-          "slot": "15:20",
-          "asOf": "2026-11-29T15:14:48+09:00",
-          "publishedAt": "2026-11-29T21:45:33+09:00",
-          "foreignNews": [
-            {
-              "id": "20261129-1520-foreign-01",
-              "title": "OPEC+ 29일 화상회의, 2027년 쿼터 논의…1월 동결 가능성 보도",
-              "summary": "OPEC+가 29일 온라인으로 2027년 생산 쿼터를 논의. 블룸버그는 대표 2명을 인용해 1월 쿼터를 현행 유지할 수 있다고 보도. 이라크는 평가된 생산능력(하루 500만 배럴 미만)에 이의를 제기하며 520만 배럴을 주장. 확인 시점에 회의 결과는 확인 안 됨. 유가와 정유·화학·항공 업종에 영향 가능.",
-              "publishedAt": "2026-11-29T12:13:17+09:00",
-              "sourceName": "Free Malaysia Today (AFP)",
-              "sourceUrl": "https://www.freemalaysiatoday.com/category/business/2026/11/29/opec-braces-for-difficult-2027-oil-output-talks",
-              "relatedStocks": [
-                "S-Oil",
-                "SK이노베이션",
-                "대한항공"
-              ],
-              "impactRank": 1,
-              "category": "원자재·유가"
-            },
-            {
-              "id": "20261129-1520-foreign-02",
-              "title": "미국 11월 고용보고서 12월 4일 밤(한국시간) 발표 예정",
-              "summary": "미국 11월 비농업 고용이 12월 4일 밤(한국시간) 발표 예정. 12월 8~9일 FOMC를 앞둔 지표로 금리·환율·지수에 영향 가능.",
-              "publishedAt": "2026-11-29T08:29:28+09:00",
-              "sourceName": "이데일리",
-              "sourceUrl": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01184086645650640",
-              "relatedStocks": [],
-              "impactRank": 2,
-              "category": "예정 일정"
-            }
-          ],
-          "domesticNews": [
-            {
-              "id": "20261129-1520-domestic-01",
-              "title": "증안펀드 20조원 이상 확대 검토…4대 금융 출자 1조→2조원",
-              "summary": "KB·신한·하나·우리금융이 증안펀드 출자 약정을 각 1조원에서 2조원으로, NH농협금융은 7000억원에서 1조4000억원으로 늘리는 방안을 검토. 증권·보험사 증액까지 더하면 20조원 이상 가능하다는 보도. 30일 금융위원장과 5대 금융지주 회장 긴급회의에서 논의 예정. 확정 아님. 지수 수급과 금융주에 영향.",
-              "publishedAt": "2026-11-29T13:41:33+09:00",
-              "sourceName": "서울경제",
-              "sourceUrl": "https://www.sedaily.com/article/20120243",
-              "relatedStocks": [
-                "KB금융",
-                "신한지주",
-                "하나금융지주",
-                "우리금융지주"
-              ],
-              "impactRank": 1,
-              "category": "증시정책"
-            },
-            {
-              "id": "20261129-1520-domestic-02",
-              "title": "증안펀드 투자관리위, 집행 발동지수 상향 논의",
-              "summary": "29일 오후 투자관리위원회에서 현행 코스피 1500~1800선인 집행 발동지수를 올리는 방안을 논의한다는 보도(코스피 4500~5000선 감안). 공매도는 금지하지 않고 불법 공매도 단속에 집중하는 방침. 11월 10일간 평균 공매도 거래대금은 1조5000억원으로 올해 평균 2조2000억원을 밑돎. 회의 결과는 확인 안 됨.",
-              "publishedAt": "2026-11-29T10:47:00+09:00",
-              "sourceName": "ER 이코노믹리뷰",
-              "sourceUrl": "https://www.econovill.com/news/articleView.html?idxno=758794",
-              "relatedStocks": [],
-              "impactRank": 2,
-              "category": "증시정책"
-            },
-            {
-              "id": "20261129-1520-domestic-03",
-              "title": "국내 생산 전기차 세액공제, 30일 상임위 심사 기한",
-              "summary": "국회 상임위 심사 기한은 11월 30일. 전기차 포함에 합의하지 못하면 전기차가 빠진 정부 원안이 12월 1일 본회의에 부의됨. 업계 요구는 대당 약 400만원, 정부 제시안은 약 250만원. 1~10월 국내 승용 전기차 판매 중 중국산 비중 43.2%. 완성차·2차전지에 영향 가능.",
-              "publishedAt": "2026-11-29T13:00:00+09:00",
-              "sourceName": "매일일보",
-              "sourceUrl": "https://www.m-i.kr/news/articleView.html?idxno=2024633",
-              "relatedStocks": [
-                "현대차",
-                "기아"
-              ],
-              "impactRank": 3,
-              "category": "예정 일정"
-            },
-            {
-              "id": "20261129-1520-domestic-04",
-              "title": "SK하이닉스, 이르면 12월 3일 임원인사·조직개편 전망",
-              "summary": "SK하이닉스가 이르면 12월 3일 2027년도 정기 임원인사와 조직개편을 발표할 것으로 전망. 회사 확정 발표 아님. 미등기임원은 2025년 말 183명에서 2026년 6월 말 273명.",
-              "publishedAt": "2026-11-29T13:32:10+09:00",
-              "sourceName": "서울파이낸스",
-              "sourceUrl": "https://www.seoulfn.com/news/articleView.html?idxno=644264",
-              "relatedStocks": [
-                "SK하이닉스"
-              ],
-              "impactRank": 4,
-              "category": "개별 기업"
-            },
-            {
-              "id": "20261129-1520-domestic-05",
-              "title": "삼성전자, CES 2027에서 자체 휴머노이드 공개 계획",
-              "summary": "삼성전자가 2027년 1월 라스베이거스 CES에서 자체 개발 휴머노이드를 처음 공개할 계획이라는 보도. 26일 이사회 대상 시연을 진행. 2030년까지 국내외 공장을 AI 자율공장으로 전환할 계획. 로봇 테마에 영향 가능.",
-              "publishedAt": "2026-11-29T14:00:27+09:00",
-              "sourceName": "MTN 머니투데이방송",
-              "sourceUrl": "https://news.mtn.co.kr/article/2026112913543329568",
-              "relatedStocks": [
-                "삼성전자"
-              ],
-              "impactRank": 5,
-              "category": "개별 기업·로봇"
-            },
-            {
-              "id": "20261129-1520-domestic-06",
-              "title": "11월 외국인 순매도 14조6568억원…삼성전자·SK하이닉스 71.3%",
-              "summary": "11월 1~27일 외국인 순매도 14조6568억원. SK하이닉스 7조5095억원, 삼성전자 2조9465억원으로 두 종목이 71.3%. 코스피는 11월 2일 5859.08에서 27일 4915.68로 16.1% 하락(기사 인용 한국거래소 자료).",
-              "publishedAt": "2026-11-29T10:02:55+09:00",
-              "sourceName": "서울신문",
-              "sourceUrl": "https://www.seoul.co.kr/news/economy/securities/2026/11/29/20261129500020",
-              "relatedStocks": [
-                "삼성전자",
-                "SK하이닉스"
-              ],
-              "impactRank": 6,
-              "category": "수급"
-            }
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-11-30",
       "displaySlots": [
@@ -386,6 +183,232 @@
               "relatedStocks": [],
               "impactRank": 6,
               "category": "환율"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "displaySlots": [
+        "08:00",
+        "15:20"
+      ],
+      "sessions": [
+        {
+          "slot": "08:00",
+          "asOf": "2026-12-01T08:43:38+09:00",
+          "publishedAt": "2026-12-01T20:24:17+09:00",
+          "foreignNews": [
+            {
+              "id": "20261201-0800-foreign-01",
+              "title": "미국 증시 상승 마감, 필라델피아 반도체 +2.74%",
+              "summary": "11월 30일(현지) 다우 50,823.73(+0.10%), S&P500 7,344.73(+0.65%), 나스닥 24,479.21(+1.45%). 필라델피아 반도체지수 9,438.71(+2.74%), VIX 21.81(-8.40%). 마이크론 +6.73%, SK하이닉스 ADR +6.66%, TSMC ADR +3.40%. 국내 반도체주에 영향 가능.",
+              "publishedAt": "2026-12-01T06:10:16+09:00",
+              "sourceName": "서울신문",
+              "sourceUrl": "https://www.seoul.co.kr/news/economy/2026/12/01/20261201500005",
+              "relatedStocks": [
+                "삼성전자",
+                "SK하이닉스",
+                "Micron"
+              ],
+              "impactRank": 1,
+              "category": "해외 증시"
+            },
+            {
+              "id": "20261201-0800-foreign-02",
+              "title": "S&P500·나스닥 11월 성적 2008년 이후 최저, 10년물 금리 4.94%",
+              "summary": "S&P500과 나스닥의 11월 월간 성적이 2008년 이후 가장 나빴음. 10년물 국채금리 4.94%로 상승. 12월 1일(현지) ISM 제조업지수와 10월 JOLTS, 12월 4일 11월 고용보고서 발표 예정. 금리와 외국인 수급에 영향 가능.",
+              "publishedAt": "2026-12-01T06:58:00+09:00",
+              "sourceName": "Yahoo Finance (Motley Fool)",
+              "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-30-215805349.html",
+              "relatedStocks": [],
+              "impactRank": 2,
+              "category": "금리·예정 일정"
+            },
+            {
+              "id": "20261201-0800-foreign-03",
+              "title": "젠슨 황, 12월 1~2일 하원 비공개 면담·3일 상원 공개 증언",
+              "summary": "젠슨 황 엔비디아 CEO가 12월 1~2일 하원 3개 위원회와 비공개 면담, 3일 상원 은행위원회에서 공개 증언 예정. 주제는 AI 수출통제이며 첨단 칩의 중국 유입 여부가 쟁점. 반도체·AI 업종에 영향 가능.",
+              "publishedAt": "2026-12-01T07:45:02+09:00",
+              "sourceName": "The Motley Fool",
+              "sourceUrl": "https://www.fool.com/investing/2026/11/30/nvidia-s-jensen-huang-is-about-to-testify-before-congress-here-s-what-investors-need-to-know/",
+              "relatedStocks": [
+                "NVIDIA",
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "impactRank": 3,
+              "category": "예정 일정"
+            },
+            {
+              "id": "20261201-0800-foreign-04",
+              "title": "WTI 82.40달러·브렌트 95.66달러 마감, WTI 11월 약 21% 하락",
+              "summary": "11월 30일 WTI 1월물 82.40달러(-0.68달러), 브렌트 1월물 95.66달러(+0.22달러). 11월 낙폭은 WTI 약 21%, 브렌트 18% 이상. WTI는 2020년 3월 이후 최대 월간 하락. 정유·화학·항공에 영향 가능.",
+              "publishedAt": "2026-12-01T06:34:11+09:00",
+              "sourceName": "The Circuitry (CNBC 인용)",
+              "sourceUrl": "https://thecircuitry.to/article/brent-settles-at-9566-and-wti-at-8240-after-a-21-november-drop-mx3sbt8z",
+              "relatedStocks": [
+                "S-Oil",
+                "SK이노베이션",
+                "대한항공"
+              ],
+              "impactRank": 4,
+              "category": "원자재·유가"
+            },
+            {
+              "id": "20261201-0800-foreign-05",
+              "title": "중국 11월 제조업 PMI 49.4",
+              "summary": "중국 11월 공식 제조업 PMI 49.4로 전월보다 0.1포인트 상승. 기준선 50 하회. 화학·철강 등 대중 수출 업종에 영향 가능.",
+              "publishedAt": "2026-11-30T10:39:45+09:00",
+              "sourceName": "신화통신",
+              "sourceUrl": "https://english.news.cn/20261130/1e10788f7b2c41d5b7074293f7ad66a1/c.html",
+              "relatedStocks": [],
+              "impactRank": 5,
+              "category": "중국 경제지표"
+            },
+            {
+              "id": "20261201-0800-foreign-06",
+              "title": "서밋 테라퓨틱스, 폐암 3상 PFS 개선…개장 전 70% 이상 급등",
+              "summary": "이보네시맙 폐암 임상 3상에서 무진행생존기간(PFS)이 통계적으로 유의하게 개선, 전체생존기간(OS)은 긍정적 추세. 개장 전 주가 70% 이상 상승. 정규장은 92% 상승으로 보도됨(Yahoo Finance). 바이오 업종 투자심리에 영향 가능.",
+              "publishedAt": "2026-11-30T22:58:00+09:00",
+              "sourceName": "뉴스핌",
+              "sourceUrl": "https://www.newspim.com/news/view/20261130001414",
+              "relatedStocks": [
+                "Summit Therapeutics"
+              ],
+              "impactRank": 6,
+              "category": "해외 기업"
+            },
+            {
+              "id": "20261201-0800-foreign-07",
+              "title": "WSJ 보도: 테슬라·스페이스X 합병 근접",
+              "summary": "WSJ 보도에 따르면 테슬라와 스페이스X가 전액 주식교환 방식 합병에 근접, 성사 시점은 올해 말 또는 내년 초 가능. 확정 발표 아님. 테슬라 개장 전 3% 이상 상승. 2차전지 등 테슬라 공급망에 영향 가능.",
+              "publishedAt": "2026-11-30T22:58:00+09:00",
+              "sourceName": "뉴스핌",
+              "sourceUrl": "https://www.newspim.com/news/view/20261130001414",
+              "relatedStocks": [
+                "Tesla"
+              ],
+              "impactRank": 7,
+              "category": "해외 기업"
+            }
+          ],
+          "domesticNews": [
+            {
+              "id": "20261201-0800-domestic-01",
+              "title": "코스피 5221.17(+6.21%) 마감, 코스닥 736.55(+3.89%)",
+              "summary": "11월 30일 코스피 305.49포인트 상승, 12시16분 매수 사이드카 발동. 외국인 순매수, 개인·기관 순매도. 외국인 순매수액은 매체별로 다름(뉴스핌 3조1736억원, 머니투데이 2조8791억원, 이투데이 1조7684억원). 삼성전자 +7.04%, SK하이닉스 +11.44%, SK스퀘어 +12.08%, 삼성전기 +11.45%. 배경은 미국 반도체주 강세와 증안펀드 기대.",
+              "publishedAt": "2026-11-30T16:13:00+09:00",
+              "sourceName": "뉴스핌",
+              "sourceUrl": "https://www.newspim.com/news/view/20261130001050",
+              "relatedStocks": [
+                "삼성전자",
+                "SK하이닉스",
+                "SK스퀘어",
+                "삼성전기"
+              ],
+              "impactRank": 1,
+              "category": "시장 전반"
+            },
+            {
+              "id": "20261201-0800-domestic-02",
+              "title": "증안펀드 확대 결정, 기존 10조7600억원 납입 시작",
+              "summary": "금융위원장 주재 긴급점검회의에서 증시안정펀드 규모 확대를 결정. 기존 약정 10조7600억원은 11월 30일부터 납입 시작. 이투데이 보도 기준 추가 확대의 최종 규모와 투입 시점은 미정. 지수 수급에 영향.",
+              "publishedAt": "2026-11-30T12:10:30+09:00",
+              "sourceName": "SBS",
+              "sourceUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869834",
+              "relatedStocks": [
+                "KB금융",
+                "신한지주",
+                "하나금융지주",
+                "우리금융지주"
+              ],
+              "impactRank": 2,
+              "category": "증시정책"
+            },
+            {
+              "id": "20261201-0800-domestic-03",
+              "title": "SK하이닉스, 일일 자사주 매입 수량 70만주로 2배 확대",
+              "summary": "SK하이닉스가 일일 자사주 매입 수량을 약 35만주에서 70만주로 확대. 11월 30일 주가 123만7000원(+11.44%). 해당 종목과 지수 수급에 영향.",
+              "publishedAt": "2026-11-30T17:00:00+09:00",
+              "sourceName": "이투데이",
+              "sourceUrl": "https://www.etoday.co.kr/news/view/2654847",
+              "relatedStocks": [
+                "SK하이닉스",
+                "SK스퀘어"
+              ],
+              "impactRank": 3,
+              "category": "개별 기업"
+            },
+            {
+              "id": "20261201-0800-domestic-04",
+              "title": "양자암호 관련주 급등: EU 양자법 초안",
+              "summary": "EU 집행위가 양자내성암호(PQC) 도입 의무화를 담은 양자법 초안 공개. 국정원은 PQC 적용 목표를 2035년에서 2031년으로 앞당기기로 함. 11월 30일 10시35분 기준 아이씨티케이·파인텍·한국첨단소재 상한가, 아톤 +21.31%, 엑스게이트 +20.46%. 장중 수치이며 종가는 확인 안 됨.",
+              "publishedAt": "2026-11-30T10:45:00+09:00",
+              "sourceName": "뉴스핌",
+              "sourceUrl": "https://www.newspim.com/news/view/20261130000474",
+              "relatedStocks": [
+                "아이씨티케이",
+                "파인텍",
+                "한국첨단소재",
+                "아톤",
+                "엑스게이트"
+              ],
+              "impactRank": 4,
+              "category": "테마·업종"
+            },
+            {
+              "id": "20261201-0800-domestic-05",
+              "title": "삼성중공업, 자사주 9703억원 전량 소각 공시",
+              "summary": "11월 30일 주요 공시로 삼성중공업의 자사주 9703억원 전량 소각이 보도됨. 원공시는 대조하지 않음. 주당 가치에 영향 가능.",
+              "publishedAt": "2026-12-01T06:40:26+09:00",
+              "sourceName": "핀포인트뉴스",
+              "sourceUrl": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509796",
+              "relatedStocks": [
+                "삼성중공업"
+              ],
+              "impactRank": 5,
+              "category": "공시"
+            },
+            {
+              "id": "20261201-0800-domestic-06",
+              "title": "삼성증권, 2030년 ROE 15% 이상·주주환원율 50% 목표",
+              "summary": "삼성증권이 2030년 지속가능 ROE 15% 이상, 주주환원율 50% 목표를 공시. 증권주에 영향 가능.",
+              "publishedAt": "2026-12-01T06:40:26+09:00",
+              "sourceName": "핀포인트뉴스",
+              "sourceUrl": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509796",
+              "relatedStocks": [
+                "삼성증권"
+              ],
+              "impactRank": 6,
+              "category": "공시"
+            },
+            {
+              "id": "20261201-0800-domestic-07",
+              "title": "서진시스템, 텍슨 주식 1200억원 추가 취득",
+              "summary": "서진시스템이 종속회사 텍슨 주식 1200억원어치를 추가 취득한다고 공시. 해당 종목에 영향 가능.",
+              "publishedAt": "2026-12-01T06:40:26+09:00",
+              "sourceName": "핀포인트뉴스",
+              "sourceUrl": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509796",
+              "relatedStocks": [
+                "서진시스템"
+              ],
+              "impactRank": 7,
+              "category": "공시"
+            },
+            {
+              "id": "20261201-0800-domestic-08",
+              "title": "태영건설, 380억원 제3자배정 유상증자",
+              "summary": "태영건설이 신한투자증권 등을 대상으로 380억원 제3자배정 유상증자를 공시. 지분 희석과 자본 확충 영향.",
+              "publishedAt": "2026-12-01T06:40:26+09:00",
+              "sourceName": "핀포인트뉴스",
+              "sourceUrl": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509796",
+              "relatedStocks": [
+                "태영건설"
+              ],
+              "impactRank": 8,
+              "category": "공시"
             }
           ]
         }
