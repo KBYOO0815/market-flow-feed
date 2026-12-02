@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T11:38:12+09:00",
+  "updatedAt": "2026-12-02T18:55:48+09:00",
   "navigation": {
     "previous": [
       {
@@ -24,7 +24,8 @@
       {
         "date": "2026-12-02",
         "slot": "15:20",
-        "state": "scheduled"
+        "state": "failed",
+        "reason": "Drive 뉴스 입력 조회 또는 검증 실패 (FileNotFoundError)"
       }
     ],
     "next": []
