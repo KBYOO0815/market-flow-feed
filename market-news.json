@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T18:55:48+09:00",
+  "updatedAt": "2026-12-03T16:28:14+09:00",
   "navigation": {
     "previous": [
       {
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "slot": "08:00",
         "state": "published"
       },
       {
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "slot": "15:20",
         "state": "failed",
         "reason": "Drive 뉴스 입력 조회 또는 검증 실패 (FileNotFoundError)"
@@ -17,12 +17,13 @@
     ],
     "today": [
       {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "slot": "08:00",
-        "state": "published"
+        "state": "failed",
+        "reason": "Drive 뉴스 입력 조회 또는 검증 실패 (FileNotFoundError)"
       },
       {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "slot": "15:20",
         "state": "failed",
         "reason": "Drive 뉴스 입력 조회 또는 검증 실패 (FileNotFoundError)"
@@ -31,232 +32,6 @@
     "next": []
   },
   "days": [
-    {
-      "date": "2026-12-01",
-      "displaySlots": [
-        "08:00",
-        "15:20"
-      ],
-      "sessions": [
-        {
-          "slot": "08:00",
-          "asOf": "2026-12-01T08:43:38+09:00",
-          "publishedAt": "2026-12-01T20:24:17+09:00",
-          "foreignNews": [
-            {
-              "id": "20261201-0800-foreign-01",
-              "title": "미국 증시 상승 마감, 필라델피아 반도체 +2.74%",
-              "summary": "11월 30일(현지) 다우 50,823.73(+0.10%), S&P500 7,344.73(+0.65%), 나스닥 24,479.21(+1.45%). 필라델피아 반도체지수 9,438.71(+2.74%), VIX 21.81(-8.40%). 마이크론 +6.73%, SK하이닉스 ADR +6.66%, TSMC ADR +3.40%. 국내 반도체주에 영향 가능.",
-              "publishedAt": "2026-12-01T06:10:16+09:00",
-              "sourceName": "서울신문",
-              "sourceUrl": "https://www.seoul.co.kr/news/economy/2026/12/01/20261201500005",
-              "relatedStocks": [
-                "삼성전자",
-                "SK하이닉스",
-                "Micron"
-              ],
-              "impactRank": 1,
-              "category": "해외 증시"
-            },
-            {
-              "id": "20261201-0800-foreign-02",
-              "title": "S&P500·나스닥 11월 성적 2008년 이후 최저, 10년물 금리 4.94%",
-              "summary": "S&P500과 나스닥의 11월 월간 성적이 2008년 이후 가장 나빴음. 10년물 국채금리 4.94%로 상승. 12월 1일(현지) ISM 제조업지수와 10월 JOLTS, 12월 4일 11월 고용보고서 발표 예정. 금리와 외국인 수급에 영향 가능.",
-              "publishedAt": "2026-12-01T06:58:00+09:00",
-              "sourceName": "Yahoo Finance (Motley Fool)",
-              "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-30-215805349.html",
-              "relatedStocks": [],
-              "impactRank": 2,
-              "category": "금리·예정 일정"
-            },
-            {
-              "id": "20261201-0800-foreign-03",
-              "title": "젠슨 황, 12월 1~2일 하원 비공개 면담·3일 상원 공개 증언",
-              "summary": "젠슨 황 엔비디아 CEO가 12월 1~2일 하원 3개 위원회와 비공개 면담, 3일 상원 은행위원회에서 공개 증언 예정. 주제는 AI 수출통제이며 첨단 칩의 중국 유입 여부가 쟁점. 반도체·AI 업종에 영향 가능.",
-              "publishedAt": "2026-12-01T07:45:02+09:00",
-              "sourceName": "The Motley Fool",
-              "sourceUrl": "https://www.fool.com/investing/2026/11/30/nvidia-s-jensen-huang-is-about-to-testify-before-congress-here-s-what-investors-need-to-know/",
-              "relatedStocks": [
-                "NVIDIA",
-                "삼성전자",
-                "SK하이닉스"
-              ],
-              "impactRank": 3,
-              "category": "예정 일정"
-            },
-            {
-              "id": "20261201-0800-foreign-04",
-              "title": "WTI 82.40달러·브렌트 95.66달러 마감, WTI 11월 약 21% 하락",
-              "summary": "11월 30일 WTI 1월물 82.40달러(-0.68달러), 브렌트 1월물 95.66달러(+0.22달러). 11월 낙폭은 WTI 약 21%, 브렌트 18% 이상. WTI는 2020년 3월 이후 최대 월간 하락. 정유·화학·항공에 영향 가능.",
-              "publishedAt": "2026-12-01T06:34:11+09:00",
-              "sourceName": "The Circuitry (CNBC 인용)",
-              "sourceUrl": "https://thecircuitry.to/article/brent-settles-at-9566-and-wti-at-8240-after-a-21-november-drop-mx3sbt8z",
-              "relatedStocks": [
-                "S-Oil",
-                "SK이노베이션",
-                "대한항공"
-              ],
-              "impactRank": 4,
-              "category": "원자재·유가"
-            },
-            {
-              "id": "20261201-0800-foreign-05",
-              "title": "중국 11월 제조업 PMI 49.4",
-              "summary": "중국 11월 공식 제조업 PMI 49.4로 전월보다 0.1포인트 상승. 기준선 50 하회. 화학·철강 등 대중 수출 업종에 영향 가능.",
-              "publishedAt": "2026-11-30T10:39:45+09:00",
-              "sourceName": "신화통신",
-              "sourceUrl": "https://english.news.cn/20261130/1e10788f7b2c41d5b7074293f7ad66a1/c.html",
-              "relatedStocks": [],
-              "impactRank": 5,
-              "category": "중국 경제지표"
-            },
-            {
-              "id": "20261201-0800-foreign-06",
-              "title": "서밋 테라퓨틱스, 폐암 3상 PFS 개선…개장 전 70% 이상 급등",
-              "summary": "이보네시맙 폐암 임상 3상에서 무진행생존기간(PFS)이 통계적으로 유의하게 개선, 전체생존기간(OS)은 긍정적 추세. 개장 전 주가 70% 이상 상승. 정규장은 92% 상승으로 보도됨(Yahoo Finance). 바이오 업종 투자심리에 영향 가능.",
-              "publishedAt": "2026-11-30T22:58:00+09:00",
-              "sourceName": "뉴스핌",
-              "sourceUrl": "https://www.newspim.com/news/view/20261130001414",
-              "relatedStocks": [
-                "Summit Therapeutics"
-              ],
-              "impactRank": 6,
-              "category": "해외 기업"
-            },
-            {
-              "id": "20261201-0800-foreign-07",
-              "title": "WSJ 보도: 테슬라·스페이스X 합병 근접",
-              "summary": "WSJ 보도에 따르면 테슬라와 스페이스X가 전액 주식교환 방식 합병에 근접, 성사 시점은 올해 말 또는 내년 초 가능. 확정 발표 아님. 테슬라 개장 전 3% 이상 상승. 2차전지 등 테슬라 공급망에 영향 가능.",
-              "publishedAt": "2026-11-30T22:58:00+09:00",
-              "sourceName": "뉴스핌",
-              "sourceUrl": "https://www.newspim.com/news/view/20261130001414",
-              "relatedStocks": [
-                "Tesla"
-              ],
-              "impactRank": 7,
-              "category": "해외 기업"
-            }
-          ],
-          "domesticNews": [
-            {
-              "id": "20261201-0800-domestic-01",
-              "title": "코스피 5221.17(+6.21%) 마감, 코스닥 736.55(+3.89%)",
-              "summary": "11월 30일 코스피 305.49포인트 상승, 12시16분 매수 사이드카 발동. 외국인 순매수, 개인·기관 순매도. 외국인 순매수액은 매체별로 다름(뉴스핌 3조1736억원, 머니투데이 2조8791억원, 이투데이 1조7684억원). 삼성전자 +7.04%, SK하이닉스 +11.44%, SK스퀘어 +12.08%, 삼성전기 +11.45%. 배경은 미국 반도체주 강세와 증안펀드 기대.",
-              "publishedAt": "2026-11-30T16:13:00+09:00",
-              "sourceName": "뉴스핌",
-              "sourceUrl": "https://www.newspim.com/news/view/20261130001050",
-              "relatedStocks": [
-                "삼성전자",
-                "SK하이닉스",
-                "SK스퀘어",
-                "삼성전기"
-              ],
-              "impactRank": 1,
-              "category": "시장 전반"
-            },
-            {
-              "id": "20261201-0800-domestic-02",
-              "title": "증안펀드 확대 결정, 기존 10조7600억원 납입 시작",
-              "summary": "금융위원장 주재 긴급점검회의에서 증시안정펀드 규모 확대를 결정. 기존 약정 10조7600억원은 11월 30일부터 납입 시작. 이투데이 보도 기준 추가 확대의 최종 규모와 투입 시점은 미정. 지수 수급에 영향.",
-              "publishedAt": "2026-11-30T12:10:30+09:00",
-              "sourceName": "SBS",
-              "sourceUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869834",
-              "relatedStocks": [
-                "KB금융",
-                "신한지주",
-                "하나금융지주",
-                "우리금융지주"
-              ],
-              "impactRank": 2,
-              "category": "증시정책"
-            },
-            {
-              "id": "20261201-0800-domestic-03",
-              "title": "SK하이닉스, 일일 자사주 매입 수량 70만주로 2배 확대",
-              "summary": "SK하이닉스가 일일 자사주 매입 수량을 약 35만주에서 70만주로 확대. 11월 30일 주가 123만7000원(+11.44%). 해당 종목과 지수 수급에 영향.",
-              "publishedAt": "2026-11-30T17:00:00+09:00",
-              "sourceName": "이투데이",
-              "sourceUrl": "https://www.etoday.co.kr/news/view/2654847",
-              "relatedStocks": [
-                "SK하이닉스",
-                "SK스퀘어"
-              ],
-              "impactRank": 3,
-              "category": "개별 기업"
-            },
-            {
-              "id": "20261201-0800-domestic-04",
-              "title": "양자암호 관련주 급등: EU 양자법 초안",
-              "summary": "EU 집행위가 양자내성암호(PQC) 도입 의무화를 담은 양자법 초안 공개. 국정원은 PQC 적용 목표를 2035년에서 2031년으로 앞당기기로 함. 11월 30일 10시35분 기준 아이씨티케이·파인텍·한국첨단소재 상한가, 아톤 +21.31%, 엑스게이트 +20.46%. 장중 수치이며 종가는 확인 안 됨.",
-              "publishedAt": "2026-11-30T10:45:00+09:00",
-              "sourceName": "뉴스핌",
-              "sourceUrl": "https://www.newspim.com/news/view/20261130000474",
-              "relatedStocks": [
-                "아이씨티케이",
-                "파인텍",
-                "한국첨단소재",
-                "아톤",
-                "엑스게이트"
-              ],
-              "impactRank": 4,
-              "category": "테마·업종"
-            },
-            {
-              "id": "20261201-0800-domestic-05",
-              "title": "삼성중공업, 자사주 9703억원 전량 소각 공시",
-              "summary": "11월 30일 주요 공시로 삼성중공업의 자사주 9703억원 전량 소각이 보도됨. 원공시는 대조하지 않음. 주당 가치에 영향 가능.",
-              "publishedAt": "2026-12-01T06:40:26+09:00",
-              "sourceName": "핀포인트뉴스",
-              "sourceUrl": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509796",
-              "relatedStocks": [
-                "삼성중공업"
-              ],
-              "impactRank": 5,
-              "category": "공시"
-            },
-            {
-              "id": "20261201-0800-domestic-06",
-              "title": "삼성증권, 2030년 ROE 15% 이상·주주환원율 50% 목표",
-              "summary": "삼성증권이 2030년 지속가능 ROE 15% 이상, 주주환원율 50% 목표를 공시. 증권주에 영향 가능.",
-              "publishedAt": "2026-12-01T06:40:26+09:00",
-              "sourceName": "핀포인트뉴스",
-              "sourceUrl": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509796",
-              "relatedStocks": [
-                "삼성증권"
-              ],
-              "impactRank": 6,
-              "category": "공시"
-            },
-            {
-              "id": "20261201-0800-domestic-07",
-              "title": "서진시스템, 텍슨 주식 1200억원 추가 취득",
-              "summary": "서진시스템이 종속회사 텍슨 주식 1200억원어치를 추가 취득한다고 공시. 해당 종목에 영향 가능.",
-              "publishedAt": "2026-12-01T06:40:26+09:00",
-              "sourceName": "핀포인트뉴스",
-              "sourceUrl": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509796",
-              "relatedStocks": [
-                "서진시스템"
-              ],
-              "impactRank": 7,
-              "category": "공시"
-            },
-            {
-              "id": "20261201-0800-domestic-08",
-              "title": "태영건설, 380억원 제3자배정 유상증자",
-              "summary": "태영건설이 신한투자증권 등을 대상으로 380억원 제3자배정 유상증자를 공시. 지분 희석과 자본 확충 영향.",
-              "publishedAt": "2026-12-01T06:40:26+09:00",
-              "sourceName": "핀포인트뉴스",
-              "sourceUrl": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509796",
-              "relatedStocks": [
-                "태영건설"
-              ],
-              "impactRank": 8,
-              "category": "공시"
-            }
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-12-02",
       "displaySlots": [
