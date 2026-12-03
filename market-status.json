@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T06:33:23+09:00",
+  "updatedAt": "2026-12-04T08:38:00+09:00",
   "navigation": {
     "previous": [
       {
@@ -20,7 +20,7 @@
       {
         "date": "2026-12-04",
         "slot": "07:11",
-        "state": "scheduled"
+        "state": "published"
       },
       {
         "date": "2026-12-04",
@@ -30,7 +30,132 @@
     ],
     "next": []
   },
-  "days": [],
+  "days": [
+    {
+      "date": "2026-12-04",
+      "editions": {
+        "07:11": {
+          "date": "2026-12-04",
+          "slot": "07:11",
+          "marketDate": "2026-12-03",
+          "asOf": "2026-12-04T06:00:00+09:00",
+          "publishedAt": "2026-12-04T08:38:00+09:00",
+          "content": [
+            {
+              "type": "text",
+              "title": "미국 마감 시황",
+              "value": "다우는 하락했으나 나스닥과 S&P 500은 상승했다. 사이버보안과 양자컴퓨팅 관련주가 강세를 보였다."
+            },
+            {
+              "type": "table",
+              "title": "주요 지수",
+              "columns": [
+                "지수",
+                "종가",
+                "등락률(%)"
+              ],
+              "rows": [
+                [
+                  "다우",
+                  51156.87,
+                  -0.2
+                ],
+                [
+                  "S&P 500",
+                  7405.98,
+                  0.06
+                ],
+                [
+                  "나스닥",
+                  24773.02,
+                  0.34
+                ],
+                [
+                  "러셀 2000",
+                  2778.7,
+                  -0.09
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "시장 재료",
+              "items": [
+                "미국 국가안보국의 AI 관련 암호화 보안 위협 경고로 사이버보안주 강세.",
+                "젠슨 황 상원 청문회 이후 엔비디아 하락.",
+                "암호화 보안 우려로 비트코인 급락."
+              ]
+            },
+            {
+              "type": "link",
+              "label": "AP 마감 지수",
+              "url": "https://apnews.com/article/0db2db40f8cd6c091c4a099bd5dea407"
+            },
+            {
+              "type": "link",
+              "label": "MarketWatch 마감 시황",
+              "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-nasdaq-s-p-500-cybersecruity-encryption-warning-jensen-huang-public-hearing"
+            },
+            {
+              "type": "link",
+              "label": "전일 종가 비교",
+              "url": "https://investrade.com/morning-preview-december-03-2026/"
+            }
+          ],
+          "display": {
+            "headline": "미국 시황",
+            "badges": [
+              "최근 미국 정규장: 2026-12-03"
+            ],
+            "observedAt": "2026-12-04T06:00:00+09:00",
+            "sections": [
+              {
+                "id": "content-0",
+                "title": "미국 마감 시황",
+                "kind": "text",
+                "text": "다우는 하락했으나 나스닥과 S&P 500은 상승했다. 사이버보안과 양자컴퓨팅 관련주가 강세를 보였다."
+              },
+              {
+                "id": "content-1",
+                "title": "주요 지수",
+                "kind": "bullets",
+                "items": [
+                  "지수: 다우 | 종가: 51156.87 | 등락률(%): -0.2",
+                  "지수: S&P 500 | 종가: 7405.98 | 등락률(%): 0.06",
+                  "지수: 나스닥 | 종가: 24773.02 | 등락률(%): 0.34",
+                  "지수: 러셀 2000 | 종가: 2778.7 | 등락률(%): -0.09"
+                ]
+              },
+              {
+                "id": "content-2",
+                "title": "시장 재료",
+                "kind": "bullets",
+                "items": [
+                  "미국 국가안보국의 AI 관련 암호화 보안 위협 경고로 사이버보안주 강세.",
+                  "젠슨 황 상원 청문회 이후 엔비디아 하락.",
+                  "암호화 보안 우려로 비트코인 급락."
+                ]
+              }
+            ]
+          },
+          "sources": [
+            {
+              "name": "AP 마감 지수",
+              "url": "https://apnews.com/article/0db2db40f8cd6c091c4a099bd5dea407"
+            },
+            {
+              "name": "MarketWatch 마감 시황",
+              "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-nasdaq-s-p-500-cybersecruity-encryption-warning-jensen-huang-public-hearing"
+            },
+            {
+              "name": "전일 종가 비교",
+              "url": "https://investrade.com/morning-preview-december-03-2026/"
+            }
+          ]
+        }
+      }
+    }
+  ],
   "schedule": {
     "timezone": "Asia/Seoul",
     "effectiveFrom": "2026-11-27",
