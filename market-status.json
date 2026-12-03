@@ -1,33 +1,31 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T17:14:27+09:00",
+  "updatedAt": "2026-12-04T06:33:23+09:00",
   "navigation": {
     "previous": [
       {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "slot": "07:11",
         "state": "failed",
         "reason": "입력 조회 또는 검증 실패"
       },
       {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "slot": "15:41",
-        "state": "missing",
-        "reason": "발행 데이터 없음"
+        "state": "failed",
+        "reason": "입력 조회 또는 검증 실패"
       }
     ],
     "today": [
       {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "slot": "07:11",
-        "state": "failed",
-        "reason": "입력 조회 또는 검증 실패"
+        "state": "scheduled"
       },
       {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "slot": "15:41",
-        "state": "failed",
-        "reason": "입력 조회 또는 검증 실패"
+        "state": "scheduled"
       }
     ],
     "next": []
