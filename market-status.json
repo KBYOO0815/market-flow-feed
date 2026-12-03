@@ -100,6 +100,77 @@
               "type": "link",
               "label": "전일 종가 비교",
               "url": "https://investrade.com/morning-preview-december-03-2026/"
+            },
+            {
+              "type": "table",
+              "title": "관련 한국 종목",
+              "columns": [
+                "종목",
+                "사업 연관성"
+              ],
+              "rows": [
+                [
+                  "아이씨티케이",
+                  "PQC·PUF 보안 반도체"
+                ],
+                [
+                  "엑스게이트",
+                  "양자내성암호 VPN"
+                ],
+                [
+                  "드림시큐리티",
+                  "암호·인증 솔루션"
+                ],
+                [
+                  "케이씨에스",
+                  "하드웨어 암호모듈"
+                ],
+                [
+                  "케이사인",
+                  "암호키 관리"
+                ],
+                [
+                  "라온시큐어",
+                  "디지털 인증"
+                ],
+                [
+                  "샌즈랩",
+                  "AI 위협 분석"
+                ],
+                [
+                  "안랩",
+                  "기업 정보보안"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "title": "국내 종목 해석",
+              "value": "사업 연관성에 따른 분류이며 신규 수주나 실적 효과는 확인되지 않았다."
+            },
+            {
+              "type": "text",
+              "title": "G7 정상 중요 발언",
+              "value": "마크롱 프랑스 대통령은 12월 2일 유럽 회원국에 대한 경제적 압박에 공동 대응할 필요성을 강조했다. 다른 G7 정상의 신규 중요 발언은 미확인."
+            },
+            {
+              "type": "list",
+              "title": "빅테크 수장 중요 발언",
+              "items": [
+                "젠슨 황: 12월 3일 상원 청문회에서 미국 AI 경쟁력과 반도체 수출 규제 관련 입장을 밝혔다.",
+                "무스타파 술레이만: 12월 2일 인터뷰에서 초지능 AI의 경제적 가능성과 통제 위험을 언급했다.",
+                "빅테크 8개사 공동성명: 양자내성암호 전환 지원. 개인 CEO 발언과 구분."
+              ]
+            },
+            {
+              "type": "link",
+              "label": "빅테크 공동성명",
+              "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+            },
+            {
+              "type": "link",
+              "label": "미국 정부 공동성명",
+              "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
             }
           ],
           "display": {
@@ -135,6 +206,43 @@
                   "젠슨 황 상원 청문회 이후 엔비디아 하락.",
                   "암호화 보안 우려로 비트코인 급락."
                 ]
+              },
+              {
+                "id": "expanded-0",
+                "title": "관련 한국 종목",
+                "kind": "bullets",
+                "items": [
+                  "아이씨티케이 | PQC·PUF 보안 반도체",
+                  "엑스게이트 | 양자내성암호 VPN",
+                  "드림시큐리티 | 암호·인증 솔루션",
+                  "케이씨에스 | 하드웨어 암호모듈",
+                  "케이사인 | 암호키 관리",
+                  "라온시큐어 | 디지털 인증",
+                  "샌즈랩 | AI 위협 분석",
+                  "안랩 | 기업 정보보안"
+                ]
+              },
+              {
+                "id": "expanded-1",
+                "title": "국내 종목 해석",
+                "kind": "text",
+                "text": "사업 연관성에 따른 분류이며 신규 수주나 실적 효과는 확인되지 않았다."
+              },
+              {
+                "id": "expanded-2",
+                "title": "G7 정상 중요 발언",
+                "kind": "text",
+                "text": "마크롱 프랑스 대통령은 12월 2일 유럽 회원국에 대한 경제적 압박에 공동 대응할 필요성을 강조했다. 다른 G7 정상의 신규 중요 발언은 미확인."
+              },
+              {
+                "id": "expanded-3",
+                "title": "빅테크 수장 중요 발언",
+                "kind": "bullets",
+                "items": [
+                  "젠슨 황: 12월 3일 상원 청문회에서 미국 AI 경쟁력과 반도체 수출 규제 관련 입장을 밝혔다.",
+                  "무스타파 술레이만: 12월 2일 인터뷰에서 초지능 AI의 경제적 가능성과 통제 위험을 언급했다.",
+                  "빅테크 8개사 공동성명: 양자내성암호 전환 지원. 개인 CEO 발언과 구분."
+                ]
               }
             ]
           },
@@ -150,6 +258,14 @@
             {
               "name": "전일 종가 비교",
               "url": "https://investrade.com/morning-preview-december-03-2026/"
+            },
+            {
+              "name": "빅테크 공동성명",
+              "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+            },
+            {
+              "name": "미국 정부 공동성명",
+              "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
             }
           ]
         }
