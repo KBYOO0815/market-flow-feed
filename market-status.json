@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T02:27:13+09:00",
+  "updatedAt": "2026-12-03T17:14:27+09:00",
   "navigation": {
     "previous": [
       {
@@ -20,12 +20,14 @@
       {
         "date": "2026-12-03",
         "slot": "07:11",
-        "state": "scheduled"
+        "state": "failed",
+        "reason": "입력 조회 또는 검증 실패"
       },
       {
         "date": "2026-12-03",
         "slot": "15:41",
-        "state": "scheduled"
+        "state": "failed",
+        "reason": "입력 조회 또는 검증 실패"
       }
     ],
     "next": []
