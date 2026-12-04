@@ -1,32 +1,32 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-03T17:12:20+09:00",
+  "updatedAt": "2026-12-04T10:22:39+09:00",
   "navigation": {
     "previous": [
       {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "slot": "09:40",
         "state": "failed",
         "reason": "Drive 특징주 입력 조회 또는 검증 실패 (FileNotFoundError)"
       },
       {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "slot": "15:40",
-        "state": "missing"
+        "state": "failed",
+        "reason": "Drive 특징주 입력 조회 또는 검증 실패 (FileNotFoundError)"
       }
     ],
     "today": [
       {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "slot": "09:40",
         "state": "failed",
         "reason": "Drive 특징주 입력 조회 또는 검증 실패 (FileNotFoundError)"
       },
       {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "slot": "15:40",
-        "state": "failed",
-        "reason": "Drive 특징주 입력 조회 또는 검증 실패 (FileNotFoundError)"
+        "state": "scheduled"
       }
     ],
     "next": []
