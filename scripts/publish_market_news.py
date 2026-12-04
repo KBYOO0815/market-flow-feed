@@ -13,7 +13,16 @@ from urllib.request import Request, urlopen
 KST = dt.timezone(dt.timedelta(hours=9))
 FOLDER = "1YBXHGxCZut2F1qLAqF7ryebg8EDyoXrQ"
 TEST_ID = "1lYqAij5KP1nxAvD5rJCXhgxwJsiFdKTE"
-SLOTS = {"08:00": "07:50", "15:20": "15:10"}
+SLOTS = {"08:00": "07:20", "15:20": "15:10"}
+MORNING_ONLY_FROM = dt.date(2026, 12, 5)
+
+def trading_day(day):
+    import exchange_calendars as xcals
+    return xcals.get_calendar("XKRX").is_session(day.isoformat())
+
+def release_at(day, slot):
+    return at(day, "07:50" if day >= MORNING_ONLY_FROM and slot == "08:00" else slot)
+
 LIVE_FROM = dt.date(2026, 11, 28)
 FEED = Path("market-news.json")
 FAIL = Path(".market-news-input-failed")
@@ -51,7 +60,7 @@ def validate(data, day, slot, now, test=False):
     observed = stamp(data.get("asOf"))
     if observed.date() != day or observed > now:
         raise ValueError("Invalid observation date")
-    if not test and observed < at(day, SLOTS[slot]):
+    if not test and observed < at(day, "07:50" if day < MORNING_ONLY_FROM and slot == "08:00" else SLOTS[slot]):
         raise ValueError("Stale observation")
     ids = set()
     facts = set()
@@ -95,21 +104,21 @@ def merge(feed, day, slot, now, edition=None, failure=None):
     if edition is not None and not session_for(out, day, slot):
         d = next((d for d in out["days"] if d["date"] == str(day)), None)
         if d is None:
-            d = {"date": str(day), "displaySlots": list(SLOTS), "sessions": []}
+            d = {"date": str(day), "displaySlots": ["08:00"] if day >= MORNING_ONLY_FROM else list(SLOTS), "sessions": []}
             out["days"].append(d)
-        d["displaySlots"] = list(SLOTS)
+        d["displaySlots"] = ["08:00"] if day >= MORNING_ONLY_FROM else list(SLOTS)
         d["sessions"].append(edition)
         d["sessions"].sort(key=lambda s: s["slot"])
     out["days"].sort(key=lambda d: d["date"])
     old_nav = {(n["date"], n["slot"]): n for group in feed["navigation"].values() for n in group}
     def nav(d):
-        slots = list(SLOTS) if d >= LIVE_FROM else sorted(s["slot"] for x in out["days"] if x["date"] == str(d) for s in x["sessions"])
+        slots = (["08:00"] if d >= MORNING_ONLY_FROM else list(SLOTS)) if d >= LIVE_FROM else sorted(s["slot"] for x in out["days"] if x["date"] == str(d) for s in x["sessions"])
         rows = []
         for sl in slots:
             row = {"date": str(d), "slot": sl}
             if session_for(out, d, sl):
                 row["state"] = "published"
-            elif at(d, sl) > now:
+            elif release_at(d, sl) > now:
                 row["state"] = "scheduled"
             elif d == day and sl == slot and failure:
                 row.update(state="failed", reason=failure)
@@ -238,7 +247,10 @@ def main():
         validate(data, dt.date(2026, 11, 27), "15:20", now, test=True)
         print("Public folder filename lookup and anonymous JSON download verified; no publication")
         return
-    if day < LIVE_FROM or now < at(day, args.slot):
+    if day >= MORNING_ONLY_FROM and (args.slot != "08:00" or not trading_day(day)):
+        print("No eligible KRX morning edition")
+        return
+    if day < LIVE_FROM or now < release_at(day, args.slot):
         print("Outside eligible publication date/time")
         return
     feed = json.loads(FEED.read_text(encoding="utf-8"))
