@@ -1,22 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T20:02:56+09:00",
+  "updatedAt": "2026-12-05T00:20:55+09:00",
   "navigation": {
     "previous": [
-      {
-        "date": "2026-12-03",
-        "slot": "07:11",
-        "state": "failed",
-        "reason": "입력 조회 또는 검증 실패"
-      },
-      {
-        "date": "2026-12-03",
-        "slot": "15:41",
-        "state": "failed",
-        "reason": "입력 조회 또는 검증 실패"
-      }
-    ],
-    "today": [
       {
         "date": "2026-12-04",
         "slot": "07:11",
@@ -27,6 +13,19 @@
         "slot": "15:41",
         "state": "failed",
         "reason": "입력 조회 또는 검증 실패"
+      }
+    ],
+    "today": [
+      {
+        "date": "2026-12-05",
+        "slot": "07:11",
+        "state": "scheduled"
+      },
+      {
+        "date": "2026-12-05",
+        "slot": "15:41",
+        "state": "skipped",
+        "reason": "해당 시장 정규장 휴장"
       }
     ],
     "next": []
