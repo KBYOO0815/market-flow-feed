@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T14:26:42+09:00",
+  "updatedAt": "2026-12-04T05:39:41.272Z",
   "navigation": {
     "previous": [
       {
@@ -20,16 +20,225 @@
       {
         "date": "2026-12-04",
         "slot": "08:00",
-        "state": "failed",
-        "reason": "Drive 뉴스 입력 조회 또는 검증 실패 (FileNotFoundError)"
-      },
-      {
-        "date": "2026-12-04",
-        "slot": "15:20",
-        "state": "scheduled"
+        "state": "published"
       }
     ],
     "next": []
   },
-  "days": []
+  "days": [
+    {
+      "date": "2026-12-04",
+      "displaySlots": [
+        "08:00"
+      ],
+      "sessions": [
+        {
+          "slot": "08:00",
+          "asOf": "2026-12-04T14:38:05+09:00",
+          "publishedAt": "2026-12-04T05:39:41.272Z",
+          "testOnly": true,
+          "manualRun": true,
+          "foreignNews": [
+            {
+              "id": "20261204-us-nfp-fomc",
+              "title": "[테스트] 미국 11월 고용보고서 22:30 KST 발표 예정, 12월 9일 FOMC 인상 확률 90%대",
+              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 고용보고서 컨센서스는 출처별 약 8만2천~9만5천명, 실업률 4.1~4.2%. 선물시장은 12월 9일 25bp 인상 확률을 약 92~95%로 반영. 신규 실업수당 청구는 1969년 이후 최저로 보도.",
+              "publishedAt": "2026-12-04",
+              "sourceName": "Admiral Markets",
+              "sourceUrl": "https://admiralmarkets.com/education/articles/fundamental-analysys/nonfarm-payrolls-preview-4-december-2026",
+              "relatedStocks": [],
+              "impactRank": 1,
+              "category": "예정 일정·금리"
+            },
+            {
+              "id": "20261204-pqc-statement",
+              "title": "[테스트] 미국 빅테크 8곳 양자내성암호(PQC) 도입 촉구 공동성명, NSA 등 전환 가속 권고",
+              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 오픈AI·앤트로픽·구글·MS·애플·아마존·오라클·클라우드플레어가 공동성명으로 PQC 도입 촉구(12/3). NSA·CISA·백악관 국가사이버국은 2일(현지) 공동성명으로 국가안보 시스템의 PQC 전환 가속 권고. 앤트로픽은 내부 Claude 모델이 PQC 관련 수학 난제의 해법을 찾았다고 밝혔으나 현재 시스템에 즉각 위협은 아니라고 설명. 퀀텀X랩스는 양자암호 관련 발표 후 미국 프리마켓 +271%(소형주, 12/3).",
+              "publishedAt": "2026-12-04",
+              "sourceName": "CNBC",
+              "sourceUrl": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+              "relatedStocks": [
+                "아이티센피엔에스",
+                "라닉스",
+                "엑스게이트",
+                "파수AI",
+                "케이사인",
+                "한컴위드",
+                "라온시큐어",
+                "샌즈랩"
+              ],
+              "impactRank": 2,
+              "category": "보안·양자"
+            },
+            {
+              "id": "20261204-trump-warsh",
+              "title": "[테스트] 트럼프 대통령, 워시 연준 의장과의 통화 발언 공개",
+              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 트럼프 대통령이 아침 통화에서 워시 의장이 고용 수치가 \"일어나지 않은 일을 전제로 한 것\"이라고 말했다고 주장. 시장은 강한 11월 고용보고서를 시사하는 것으로 해석해 달러가 올랐다고 보도. 연준 측 확인 내용은 찾지 못함.",
+              "publishedAt": "2026-12-04",
+              "sourceName": "Newsquawk(StockNow)",
+              "sourceUrl": "https://stocknow.ai/ko/breaking-news/y2we4rnr6v7dlq06b7uun3rx/newsquawk-%EC%95%84%EC%8B%9C%EC%95%84-%ED%83%9C%ED%8F%89%EC%96%91-%EA%B0%9C%EC%9E%A5-%EB%89%B4%EC%8A%A4-2026%EB%85%84-12%EC%9B%94-4%EC%9D%BC",
+              "relatedStocks": [],
+              "impactRank": 3,
+              "category": "금리·환율"
+            },
+            {
+              "id": "20261204-nvidia-hearing",
+              "title": "[테스트] 엔비디아 젠슨 황 CEO 상원 은행위원회 출석, 대중 AI칩 수출 쟁점",
+              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 황 CEO는 12/1 하원 3개 위원회 비공개 면담, 12/3 상원 은행위원회 출석. Newsquawk는 출석이 불확실한 법적 환경을 거의 완화하지 못했다고 평가.",
+              "publishedAt": "2026-12-04",
+              "sourceName": "Motley Fool",
+              "sourceUrl": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/",
+              "relatedStocks": [
+                "엔비디아",
+                "SK하이닉스",
+                "삼성전자"
+              ],
+              "impactRank": 5,
+              "category": "반도체·AI"
+            },
+            {
+              "id": "20261204-match-act",
+              "title": "[테스트] 미 의회 MATCH법 지지 확대, 중국 대상 DUV 노광장비 판매·정비 금지 추진",
+              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 법안은 4월 발의, 중국의 핵심 반도체 장비 수입과 현지 보수를 사실상 금지하며 핵심 표적은 DUV 노광장비. 이미 가동 중인 비중국계 소유 공장은 제외돼 삼성전자 등 한국 기업의 중국 공장 영향은 제한적이라는 전망. 전 상무부 차관보는 11/25 인터뷰에서 통과 유력, 한국에 까다로운 법안이라고 평가. 통과 여부 미정.",
+              "publishedAt": "2026-12-04",
+              "sourceName": "한국경제",
+              "sourceUrl": "https://www.hankyung.com/article/2026120382221",
+              "relatedStocks": [
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "impactRank": 6,
+              "category": "수출통제"
+            },
+            {
+              "id": "20261204-us-robotics",
+              "title": "[테스트] 미국 정부 로봇산업 지원 추진 보도(상무부·교통부)",
+              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 상무부 대변인이 폴리티코에 로봇·첨단 제조업에 전념한다고 밝혔고, 교통부는 연내 로봇 실무그룹 발표를 준비 중이라고 전해짐. 미국 로봇 업계는 세제 혜택·연방 자금과 중국 보조금 대응 무역정책을 요구. 폴리티코 원문은 확인하지 못함.",
+              "publishedAt": "2026-12-04",
+              "sourceName": "주달게시판(폴리티코 인용)",
+              "sourceUrl": "https://judal.co.kr/?category=stock&idx=2379&view=talkV",
+              "relatedStocks": [
+                "한라캐스트",
+                "우림피티에스",
+                "와이투솔루션",
+                "한국피아이엠",
+                "알에스오토메이션",
+                "피제이전자",
+                "레인보우로보틱스",
+                "케이엔알시스템",
+                "하이젠알앤엠"
+              ],
+              "impactRank": 7,
+              "category": "로봇"
+            },
+            {
+              "id": "20261204-nvidia-spacex",
+              "title": "[테스트] 엔비디아·스페이스X 궤도 컴퓨팅 플랫폼 Kyber Galaxy 발표",
+              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 방사선 내성 태양광 구동 Vera Rubin NVL72(GPU 72개, CPU 36개)를 저궤도용으로 발표, 첫 비행은 2027년 목표. 엔비디아 뉴스룸 보도자료 URL이 출처 글에 있으나 원문은 열어보지 못함.",
+              "publishedAt": "2026-12-04",
+              "sourceName": "Herve Cuviliez Market News",
+              "sourceUrl": "https://hervecuviliez.substack.com/p/market-news-thursday-3-december-2026",
+              "relatedStocks": [],
+              "impactRank": 9,
+              "category": "AI·우주"
+            },
+            {
+              "id": "20261204-moderna-fda",
+              "title": "[테스트] 모더나·MSD, 이달 개인맞춤 신생항원 치료제 FDA 승인 신청 계획",
+              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 업계 인용 보도. 승인 신청 시점은 이달 중. 한국 mRNA 전달 플랫폼 경쟁력 논의 기사 안에서 언급.",
+              "publishedAt": "2026-12-03",
+              "sourceName": "아시아경제(영문)",
+              "sourceUrl": "https://view.asiae.co.kr/en/article/2026120216220352945",
+              "relatedStocks": [],
+              "impactRank": 13,
+              "category": "바이오"
+            }
+          ],
+          "domesticNews": [
+            {
+              "id": "20261204-ansafund",
+              "title": "[테스트] 증안펀드 기존 약정 10조7600억원 출자금 납입 진행, 증액 추진",
+              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 금융권은 11/30부터 10조7600억원 출자금 납입을 시작했고 규모 추가 확대를 추진. 정부는 출자금에 적용되는 건전성·유동성 규제 완화를 검토. LS증권은 12/4 보고서에서 출자의 은행·증권·보험 재무 영향이 극히 제한적이라고 분석. 씨티 전망은 최대 40조원(확정 아님).",
+              "publishedAt": "2026-12-04",
+              "sourceName": "비즈워치",
+              "sourceUrl": "https://news.bizwatch.co.kr/article/market/2026/12/04/0003",
+              "relatedStocks": [],
+              "impactRank": 4,
+              "category": "정책·수급"
+            },
+            {
+              "id": "20261204-regional-currency",
+              "title": "[테스트] 2027년 예산 지역화폐 2조5600억원 편성",
+              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 지역화폐(지역사랑상품권) 예산이 정부안보다 1조1000억원 늘어난 2조5600억원으로 편성. 할인 발행 구조라 실제 거래 규모는 예산의 약 10배가 될 수 있다는 분석(할인율 10% 가정).",
+              "publishedAt": "2026-12-04",
+              "sourceName": "인포스탁데일리(인베스팅닷컴)",
+              "sourceUrl": "https://kr.investing.com/news/stock-market-news/article-2197467",
+              "relatedStocks": [
+                "코나아이"
+              ],
+              "impactRank": 8,
+              "category": "정책·예산"
+            },
+            {
+              "id": "20261204-samsung-humanoid",
+              "title": "[테스트] 삼성전자 CES 2027 휴머노이드 공개 기대 지속",
+              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 삼성전자가 내년 1월 CES 2027에서 자체 휴머노이드를 처음 공개할 것으로 알려짐. 구체적 모델과 사양은 미공개. 전문가는 기대가 주가에 상당 부분 반영돼 추격 매수에 주의가 필요하다고 언급.",
+              "publishedAt": "2026-12-02",
+              "sourceName": "이데일리",
+              "sourceUrl": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01666246645674584",
+              "relatedStocks": [
+                "삼성전자",
+                "레인보우로보틱스"
+              ],
+              "impactRank": 10,
+              "category": "로봇"
+            },
+            {
+              "id": "20261204-skbp-biohaven",
+              "title": "[테스트] SK바이오팜-바이오헤이븐 오파칼림 라이선스 계약 종결",
+              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 12/3 종결. 총액 최대 7억9500만 달러. 서울경제는 선급금 4억 달러 중 3억5000만 달러가 지급됐고 잔액은 1년 내라고 보도. FDA 부분 임상보류 관련 추가 비용은 양사가 분담. 구분 근거: 발표 주체가 한국 상장사(SK바이오팜)의 계약 종결.",
+              "publishedAt": "2026-12-04",
+              "sourceName": "Businesskorea",
+              "sourceUrl": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282951",
+              "relatedStocks": [
+                "SK바이오팜"
+              ],
+              "impactRank": 11,
+              "category": "바이오"
+            },
+            {
+              "id": "20261204-celltrion-songdo",
+              "title": "[테스트] 셀트리온, 얀센코리아 송도공장 인수 협상 중(단독 보도)",
+              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 관계자 발언 기반 단독 보도. 인수 가격을 협상 중이며 해당 공장은 다잘렉스 생산 FDA 인증 시설. 확정 아님.",
+              "publishedAt": "2026-12-03T08:11:02+09:00",
+              "sourceName": "이데일리(영문)",
+              "sourceUrl": "https://en.edaily.co.kr/news/eda202612035098/",
+              "relatedStocks": [
+                "셀트리온"
+              ],
+              "impactRank": 12,
+              "category": "바이오"
+            },
+            {
+              "id": "20261204-rights-offerings",
+              "title": "[테스트] 12/3 장 마감 후~12/4 유상증자 공시",
+              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 프롬바이오 일반공모 26.2억원(283만1000주, 예정발행가 927원, 할인율 30%). 한국전구체 켐코 306억원(612만주, 주당 5,000원, 지분율 51%) 유상증자 참여 공시. 씨티알모빌리티 일반공모 약 20억원(684,931주, 예정가 2,920원). 12/4 제3자배정 신주 추가상장: 에이팩트 3,835,826주, 리튬포어스 574,414주(의무보유 1년).",
+              "publishedAt": "2026-12-04",
+              "sourceName": "서울파이낸스",
+              "sourceUrl": "https://www.seoulfn.com/news/articleView.html?idxno=644903",
+              "relatedStocks": [
+                "프롬바이오",
+                "한국전구체",
+                "씨티알모빌리티",
+                "에이팩트",
+                "리튬포어스"
+              ],
+              "impactRank": 14,
+              "category": "개별 공시"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
