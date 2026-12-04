@@ -15,6 +15,10 @@ FOLDER = "1YBXHGxCZut2F1qLAqF7ryebg8EDyoXrQ"
 TEST_ID = "1lYqAij5KP1nxAvD5rJCXhgxwJsiFdKTE"
 SLOTS = {"08:00": "07:20", "15:20": "15:10"}
 MORNING_ONLY_FROM = dt.date(2026, 12, 5)
+SOURCE_0730_FROM = dt.date(2026, 12, 7)
+
+def source_slot(day, slot):
+    return '07:30' if day >= SOURCE_0730_FROM and slot == '08:00' else slot
 
 def trading_day(day):
     import exchange_calendars as xcals
@@ -51,10 +55,13 @@ def filename(day, slot):
     return f"market-news-{day}-{slot.replace(':', '')}.json"
 
 def validate(data, day, slot, now, test=False):
-    if not isinstance(data, dict) or data.get("date") != str(day) or data.get("slot") != slot:
+    if not isinstance(data, dict) or data.get("date") != str(day) or data.get("slot") != source_slot(day, slot):
         raise ValueError("Wrong date or slot")
-    if not test and (data.get("testOnly") is not None or day < LIVE_FROM):
+    modern = day >= SOURCE_0730_FROM and not test
+    if not test and (data.get("testOnly") is True or data.get("manualRun") is True or day < LIVE_FROM):
         raise ValueError("Test input excluded")
+    if modern and (data.get("testOnly") is not False or data.get("manualRun") is not False):
+        raise ValueError("Production flags required")
     if test and data.get("testOnly") is not True:
         raise ValueError("Expected test marker")
     observed = stamp(data.get("asOf"))
@@ -64,10 +71,12 @@ def validate(data, day, slot, now, test=False):
         raise ValueError("Stale observation")
     ids = set()
     facts = set()
+    ranks = set()
     for region in ("foreign", "domestic"):
         items = data.get(region + "News")
         if not isinstance(items, list):
             raise ValueError("Invalid news array")
+        previous_rank = 0
         for i, item in enumerate(items, 1):
             if not isinstance(item, dict):
                 raise ValueError("Invalid news item")
@@ -80,8 +89,16 @@ def validate(data, day, slot, now, test=False):
             published, checked = stamp(item.get("publishedAt")), stamp(item.get("checkedAt"))
             if published > checked or checked > now:
                 raise ValueError("Invalid source times")
-            if item.get("region") != region or type(item.get("impactRank")) is not int or item["impactRank"] != i:
+            if item.get("region") != region or type(item.get("impactRank")) is not int or (not modern and item["impactRank"] != i):
                 raise ValueError("Invalid region or impact rank")
+            if modern:
+                rank = item["impactRank"]
+                if rank <= previous_rank or rank in ranks:
+                    raise ValueError("Invalid global rank")
+                ranks.add(rank)
+                previous_rank = rank
+                if checked > observed:
+                    raise ValueError("Source checked after analysis cutoff")
             stocks = item.get("relatedStocks")
             if not isinstance(stocks, list) or not all(isinstance(s, str) for s in stocks):
                 raise ValueError("Invalid related stocks")
@@ -90,6 +107,10 @@ def validate(data, day, slot, now, test=False):
                 raise ValueError("Duplicate news")
             ids.add(item["id"])
             facts.add(fact)
+    if modern and ranks != set(range(1, len(ids) + 1)):
+        raise ValueError("Non-contiguous global ranks")
+    if modern and "itemCount" in data and data["itemCount"] != len(ids):
+        raise ValueError("Incorrect item count")
     return {"slot": slot, "asOf": observed.isoformat(), "publishedAt": now.isoformat(timespec="seconds"),
             "foreignNews": [app_news(n) for n in data["foreignNews"]],
             "domesticNews": [app_news(n) for n in data["domesticNews"]]}
@@ -214,14 +235,14 @@ def download(file_id):
 
 def load_edition(day, slot, now):
     candidates = []
-    name = filename(day, slot)
+    name = filename(day, source_slot(day, slot))
     print(f"Looking up Drive input: {name}", flush=True)
     ids = folder_ids(name)
     print(f"Drive matching files: {len(ids)}", flush=True)
     for fid in ids:
         data = download(fid)
         # Exclude explicit test inputs even when they use the production name.
-        if isinstance(data, dict) and data.get("testOnly") is True:
+        if isinstance(data, dict) and (data.get("testOnly") is True or data.get("manualRun") is True):
             continue
         edition = validate(data, day, slot, dt.datetime.now(KST))
         candidates.append((stamp(edition["asOf"]), edition))
