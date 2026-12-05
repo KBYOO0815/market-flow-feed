@@ -20,9 +20,8 @@ SOURCE_0730_FROM = dt.date(2026, 12, 7)
 def source_slot(day, slot):
     return '07:30' if day >= SOURCE_0730_FROM and slot == '08:00' else slot
 
-def trading_day(day):
-    import exchange_calendars as xcals
-    return xcals.get_calendar("XKRX").is_session(day.isoformat())
+def publication_day(day):
+    return day.weekday() < 6
 
 def release_at(day, slot):
     return at(day, "07:50" if day >= MORNING_ONLY_FROM and slot == "08:00" else slot)
@@ -133,6 +132,8 @@ def merge(feed, day, slot, now, edition=None, failure=None):
     out["days"].sort(key=lambda d: d["date"])
     old_nav = {(n["date"], n["slot"]): n for group in feed["navigation"].values() for n in group}
     def nav(d):
+        if d >= MORNING_ONLY_FROM and not publication_day(d):
+            return []
         slots = (["08:00"] if d >= MORNING_ONLY_FROM else list(SLOTS)) if d >= LIVE_FROM else sorted(s["slot"] for x in out["days"] if x["date"] == str(d) for s in x["sessions"])
         rows = []
         for sl in slots:
@@ -268,8 +269,8 @@ def main():
         validate(data, dt.date(2026, 11, 27), "15:20", now, test=True)
         print("Public folder filename lookup and anonymous JSON download verified; no publication")
         return
-    if day >= MORNING_ONLY_FROM and (args.slot != "08:00" or not trading_day(day)):
-        print("No eligible KRX morning edition")
+    if day >= MORNING_ONLY_FROM and (args.slot != "08:00" or not publication_day(day)):
+        print("No eligible Monday-Saturday morning edition")
         return
     if day < LIVE_FROM or now < release_at(day, args.slot):
         print("Outside eligible publication date/time")
