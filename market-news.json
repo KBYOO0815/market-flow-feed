@@ -1,24 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T05:39:41.272Z",
+  "updatedAt": "2026-12-05T03:28:19.797Z",
   "navigation": {
     "previous": [
       {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "slot": "08:00",
-        "state": "failed",
-        "reason": "Drive 뉴스 입력 조회 또는 검증 실패 (FileNotFoundError)"
-      },
-      {
-        "date": "2026-12-03",
-        "slot": "15:20",
-        "state": "failed",
-        "reason": "Drive 뉴스 입력 조회 또는 검증 실패 (FileNotFoundError)"
+        "state": "published"
       }
     ],
     "today": [
       {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "slot": "08:00",
         "state": "published"
       }
@@ -234,6 +227,250 @@
                 "리튬포어스"
               ],
               "impactRank": 14,
+              "category": "개별 공시"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "displaySlots": [
+        "08:00"
+      ],
+      "sessions": [
+        {
+          "slot": "08:00",
+          "asOf": "2026-12-05T12:25:14+09:00",
+          "publishedAt": "2026-12-05T03:28:19.797Z",
+          "manualRun": true,
+          "testOnly": false,
+          "foreignNews": [
+            {
+              "id": "20261204-openai-revenue",
+              "title": "WSJ, 오픈AI 11월 말 연환산 매출 약 500억달러로 2개월 전과 비슷, 내부 4분기 전망 대비 약 20% 낮다고 보도. 미국 반도체·AI주와 코스피·코스닥 급락",
+              "summary": "WSJ는 오픈AI의 11월 말 기준 연환산 매출이 약 500억달러로 9월 말과 비슷하고 내부 4분기 전망보다 약 20% 낮다고 보도(TheStreet Pro는 최신 모델의 부진한 출시를 원인으로 전함). WSJ 원문은 열람하지 못했고 2차 보도 기준. 한국장은 12/4 장중 보도가 전해진 뒤 상승분을 반납하고 급락, 미국장은 12/4 정규장 급락.",
+              "publishedAt": "2026-12-04T17:57:00-05:00",
+              "sourceName": "TheStreet Pro",
+              "sourceUrl": "https://pro.thestreet.com/market-commentary/openais-revenue-stall-sinks-the-ai-trade-wiping-out-the-sp-500s-weekly-gain",
+              "relatedStocks": [
+                "엔비디아",
+                "브로드컴",
+                "AMD",
+                "오라클",
+                "마이크로소프트",
+                "코어위브",
+                "삼성전자",
+                "SK하이닉스",
+                "SK스퀘어",
+                "삼성전기",
+                "두산에너빌리티",
+                "한미반도체",
+                "레인보우로보틱스"
+              ],
+              "impactRank": 1,
+              "category": "AI·반도체·시장 전체"
+            },
+            {
+              "id": "20261204-nfp-result",
+              "title": "미국 11월 비농업 고용 -6,000명(예상 +8.6만~9만명), 실업률 4.0%. 12/8~9 FOMC 25bp 인상 가격 반영 유지",
+              "summary": "11월 비농업 고용 -6,000명, 7월 이후 첫 감소. 민간 +6,000명, 정부 -12,000명. 9월 +3,000명(-57,000명 수정), 10월 144,000명(-21,000명 수정), 두 달 합계 -78,000명 수정. 실업률 4.0%(전월 4.1%), 경제활동인구 -178,000명, 참가율 61.8%. 시간당 임금 +0.2%(예상 +0.3%), 전년 대비 +3.0%. 예상치는 출처별로 8.6만명(HNGN)과 9만명(TheStreet Pro)으로 다름. 노동통계국 원문은 열람하지 못했고 2차 보도 기준.",
+              "publishedAt": "2026-12-04T13:49:00-05:00",
+              "sourceName": "HNGN",
+              "sourceUrl": "https://www.hngn.com/articles/274046/20261204/us-unexpectedly-loses-6000-jobs-fed-weighs-rate-hike.htm",
+              "relatedStocks": [],
+              "impactRank": 2,
+              "category": "미국 거시·통화정책"
+            },
+            {
+              "id": "2026-1209-fed-cpi-schedule",
+              "title": "예정: FOMC 12/9 결정(25bp 인상 전망), 브로드컴 실적 12/9 장 마감 후, 미국 11월 CPI 12/10",
+              "summary": "FOMC는 12/8~9 회의, 결정은 12/9 오후 2시(ET). 25bp 인상 시 기준금리 4.00~4.25%(TheStreet Pro). 11월 CPI는 12/10 발표이며 전망치는 전월비 보합·전년비 3.7%, 근원 전월비 +0.2%·전년비 2.9%(TheStreet Pro). 브로드컴 실적 발표 일정(12/9 장 마감 후)은 TheStreet Pro 단독 확인. CPI가 FOMC 결정 다음 날 나오는 점은 24/7 Wall St.도 전함.",
+              "publishedAt": "2026-12-04T17:57:00-05:00",
+              "sourceName": "TheStreet Pro",
+              "sourceUrl": "https://pro.thestreet.com/market-commentary/openais-revenue-stall-sinks-the-ai-trade-wiping-out-the-sp-500s-weekly-gain",
+              "relatedStocks": [
+                "브로드컴"
+              ],
+              "impactRank": 3,
+              "category": "예정 일정"
+            },
+            {
+              "id": "20261204-trump-warsh",
+              "title": "트럼프 대통령, 워시 연준 의장과의 통화 발언 공개",
+              "summary": "트럼프 대통령은 12/3 내무부 관련 법안 서명식에서 \"오늘 아침\" 워시 연준 의장에게서 전화를 받았다고 말했고, 워시가 \"이런 경제는 처음 본다\"고 했다고 전함(AP News 인용). 워시 의장은 확인하지 않았고 연준은 발언 금지 기간을 이유로 논평을 거절(The Inference, 24/7 Wall St. 인용). 기존 출처 Newsquawk 요약과 함께 확인.",
+              "publishedAt": "2026-12-04",
+              "sourceName": "Newsquawk(StockNow)",
+              "sourceUrl": "https://stocknow.ai/ko/breaking-news/y2we4rnr6v7dlq06b7uun3rx/newsquawk-%EC%95%84%EC%8B%9C%EC%95%84-%ED%83%9C%ED%8F%89%EC%96%91-%EA%B0%9C%EC%9E%A5-%EB%89%B4%EC%8A%A4-2026%EB%85%84-12%EC%9B%94-4%EC%9D%BC",
+              "relatedStocks": [],
+              "impactRank": 5,
+              "category": "금리·환율"
+            },
+            {
+              "id": "20261204-nvidia-hearing",
+              "title": "엔비디아 젠슨 황 CEO 상원 은행위원회 출석, 대중 AI칩 수출 쟁점",
+              "summary": "황 CEO는 12/1 하원 3개 위원회 비공개 면담, 12/3 상원 은행위원회 출석. Newsquawk는 출석이 불확실한 법적 환경을 거의 완화하지 못했다고 평가.",
+              "publishedAt": "2026-12-04",
+              "sourceName": "Motley Fool",
+              "sourceUrl": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/",
+              "relatedStocks": [
+                "엔비디아",
+                "SK하이닉스",
+                "삼성전자"
+              ],
+              "impactRank": 6,
+              "category": "반도체·AI"
+            },
+            {
+              "id": "20261204-match-act",
+              "title": "미 의회 MATCH법 지지 확대, 중국 대상 DUV 노광장비 판매·정비 금지 추진",
+              "summary": "법안은 4월 발의, 중국의 핵심 반도체 장비 수입과 현지 보수를 사실상 금지하며 핵심 표적은 DUV 노광장비. 이미 가동 중인 비중국계 소유 공장은 제외돼 삼성전자 등 한국 기업의 중국 공장 영향은 제한적이라는 전망. 전 상무부 차관보는 11/25 인터뷰에서 통과 유력, 한국에 까다로운 법안이라고 평가. 통과 여부 미정.",
+              "publishedAt": "2026-12-04",
+              "sourceName": "한국경제",
+              "sourceUrl": "https://www.hankyung.com/article/2026120382221",
+              "relatedStocks": [
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "impactRank": 7,
+              "category": "수출통제"
+            },
+            {
+              "id": "20261204-pqc-statement",
+              "title": "미국 빅테크 8곳 양자내성암호(PQC) 도입 촉구 공동성명, NSA 등 전환 가속 권고",
+              "summary": "오픈AI·앤트로픽·구글·MS·애플·아마존·오라클·클라우드플레어가 공동성명으로 PQC 도입 촉구(12/3). NSA·CISA·백악관 국가사이버국은 2일(현지) 공동성명으로 국가안보 시스템의 PQC 전환 가속 권고. 앤트로픽은 내부 Claude 모델이 PQC 관련 수학 난제의 해법을 찾았다고 밝혔으나 현재 시스템에 즉각 위협은 아니라고 설명. 퀀텀X랩스는 양자암호 관련 발표 후 미국 프리마켓 +271%(소형주, 12/3).",
+              "publishedAt": "2026-12-04",
+              "sourceName": "CNBC",
+              "sourceUrl": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+              "relatedStocks": [
+                "아이티센피엔에스",
+                "라닉스",
+                "엑스게이트",
+                "파수AI",
+                "케이사인",
+                "한컴위드",
+                "라온시큐어",
+                "샌즈랩"
+              ],
+              "impactRank": 8,
+              "category": "보안·양자"
+            },
+            {
+              "id": "20261204-bitcoin-below-50k",
+              "title": "비트코인 5만달러 하회(2024년 초 이후 처음), 코인베이스 -6.2%",
+              "summary": "TheStreet Pro는 12/4 비트코인이 2024년 초 이후 처음 5만달러 아래로 떨어졌고 선물이 -8.6%라고 전함. The Inference는 비트코인 상장지수상품에서 7억1,560만달러가 유출됐다고 전함(이 수치는 해당 매체 헤드라인 목록 기준).",
+              "publishedAt": "2026-12-04T17:57:00-05:00",
+              "sourceName": "TheStreet Pro",
+              "sourceUrl": "https://pro.thestreet.com/market-commentary/openais-revenue-stall-sinks-the-ai-trade-wiping-out-the-sp-500s-weekly-gain",
+              "relatedStocks": [
+                "코인베이스"
+              ],
+              "impactRank": 9,
+              "category": "가상자산"
+            },
+            {
+              "id": "20261204-nvidia-spacex",
+              "title": "엔비디아·스페이스X 궤도 컴퓨팅 플랫폼 Kyber Galaxy 발표",
+              "summary": "방사선 내성 태양광 구동 Vera Rubin NVL72(GPU 72개, CPU 36개)를 저궤도용으로 발표, 첫 비행은 2027년 목표. 엔비디아 뉴스룸 보도자료 URL이 출처 글에 있으나 원문은 열어보지 못함.",
+              "publishedAt": "2026-12-04",
+              "sourceName": "Herve Cuviliez Market News",
+              "sourceUrl": "https://hervecuviliez.substack.com/p/market-news-thursday-3-december-2026",
+              "relatedStocks": [],
+              "impactRank": 11,
+              "category": "AI·우주"
+            },
+            {
+              "id": "20261204-moderna-fda",
+              "title": "모더나·MSD, 이달 개인맞춤 신생항원 치료제 FDA 승인 신청 계획",
+              "summary": "업계 인용 보도. 승인 신청 시점은 이달 중. 한국 mRNA 전달 플랫폼 경쟁력 논의 기사 안에서 언급.",
+              "publishedAt": "2026-12-03",
+              "sourceName": "아시아경제(영문)",
+              "sourceUrl": "https://view.asiae.co.kr/en/article/2026120216220352945",
+              "relatedStocks": [],
+              "impactRank": 14,
+              "category": "바이오"
+            }
+          ],
+          "domesticNews": [
+            {
+              "id": "20261204-ansafund",
+              "title": "증안펀드 기존 약정 10조7600억원 출자금 납입 진행, 증액 추진",
+              "summary": "금융권은 11/30부터 10조7600억원 출자금 납입을 시작했고 규모 추가 확대를 추진. 정부는 출자금에 적용되는 건전성·유동성 규제 완화를 검토. LS증권은 12/4 보고서에서 출자의 은행·증권·보험 재무 영향이 극히 제한적이라고 분석. 씨티 전망은 최대 40조원(확정 아님).",
+              "publishedAt": "2026-12-04",
+              "sourceName": "비즈워치",
+              "sourceUrl": "https://news.bizwatch.co.kr/article/market/2026/12/04/0003",
+              "relatedStocks": [],
+              "impactRank": 4,
+              "category": "정책·수급"
+            },
+            {
+              "id": "20261204-regional-currency",
+              "title": "2027년 예산 지역화폐 2조5600억원 편성",
+              "summary": "지역화폐(지역사랑상품권) 예산이 정부안보다 1조1000억원 늘어난 2조5600억원으로 편성. 할인 발행 구조라 실제 거래 규모는 예산의 약 10배가 될 수 있다는 분석(할인율 10% 가정).",
+              "publishedAt": "2026-12-04",
+              "sourceName": "인포스탁데일리(인베스팅닷컴)",
+              "sourceUrl": "https://kr.investing.com/news/stock-market-news/article-2197467",
+              "relatedStocks": [
+                "코나아이"
+              ],
+              "impactRank": 10,
+              "category": "정책·예산"
+            },
+            {
+              "id": "20261204-samsung-humanoid",
+              "title": "삼성전자 CES 2027 휴머노이드 공개 기대 지속",
+              "summary": "삼성전자가 내년 1월 CES 2027에서 자체 휴머노이드를 처음 공개할 것으로 알려짐. 구체적 모델과 사양은 미공개. 전문가는 기대가 주가에 상당 부분 반영돼 추격 매수에 주의가 필요하다고 언급.",
+              "publishedAt": "2026-12-02",
+              "sourceName": "이데일리",
+              "sourceUrl": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01666246645674584",
+              "relatedStocks": [
+                "삼성전자",
+                "레인보우로보틱스"
+              ],
+              "impactRank": 12,
+              "category": "로봇"
+            },
+            {
+              "id": "20261204-skbp-biohaven",
+              "title": "SK바이오팜-바이오헤이븐 오파칼림 라이선스 계약 종결",
+              "summary": "12/3 종결. 총액 최대 7억9500만 달러. 서울경제는 선급금 4억 달러 중 3억5000만 달러가 지급됐고 잔액은 1년 내라고 보도. FDA 부분 임상보류 관련 추가 비용은 양사가 분담. 구분 근거: 발표 주체가 한국 상장사(SK바이오팜)의 계약 종결.",
+              "publishedAt": "2026-12-04",
+              "sourceName": "Businesskorea",
+              "sourceUrl": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282951",
+              "relatedStocks": [
+                "SK바이오팜"
+              ],
+              "impactRank": 13,
+              "category": "바이오"
+            },
+            {
+              "id": "20261204-celltrion-songdo",
+              "title": "셀트리온, 얀센코리아 송도공장 인수 협상 중(단독 보도)",
+              "summary": "관계자 발언 기반 단독 보도. 인수 가격을 협상 중이며 해당 공장은 다잘렉스 생산 FDA 인증 시설. 확정 아님.",
+              "publishedAt": "2026-12-03T08:11:02+09:00",
+              "sourceName": "이데일리(영문)",
+              "sourceUrl": "https://en.edaily.co.kr/news/eda202612035098/",
+              "relatedStocks": [
+                "셀트리온"
+              ],
+              "impactRank": 15,
+              "category": "바이오"
+            },
+            {
+              "id": "20261204-rights-offerings",
+              "title": "12/3 장 마감 후~12/4 유상증자 공시",
+              "summary": "프롬바이오 일반공모 26.2억원(283만1000주, 예정발행가 927원, 할인율 30%). 한국전구체 켐코 306억원(612만주, 주당 5,000원, 지분율 51%) 유상증자 참여 공시. 씨티알모빌리티 일반공모 약 20억원(684,931주, 예정가 2,920원). 12/4 제3자배정 신주 추가상장: 에이팩트 3,835,826주, 리튬포어스 574,414주(의무보유 1년).",
+              "publishedAt": "2026-12-04",
+              "sourceName": "서울파이낸스",
+              "sourceUrl": "https://www.seoulfn.com/news/articleView.html?idxno=644903",
+              "relatedStocks": [
+                "프롬바이오",
+                "한국전구체",
+                "씨티알모빌리티",
+                "에이팩트",
+                "리튬포어스"
+              ],
+              "impactRank": 16,
               "category": "개별 공시"
             }
           ]
