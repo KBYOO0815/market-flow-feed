@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T09:18:00+09:00",
+  "updatedAt": "2026-12-05T12:38:51+09:00",
   "navigation": {
     "previous": [
       {
@@ -31,6 +31,246 @@
     "next": []
   },
   "days": [
+    {
+      "date": "2026-12-04",
+      "editions": {
+        "07:11": {
+          "date": "2026-12-04",
+          "slot": "07:11",
+          "marketDate": "2026-12-03",
+          "asOf": "2026-12-04T06:00:00+09:00",
+          "publishedAt": "2026-12-04T08:38:00+09:00",
+          "content": [
+            {
+              "type": "text",
+              "title": "미국 마감 시황",
+              "value": "다우는 하락했으나 나스닥과 S&P 500은 상승했다. 사이버보안과 양자컴퓨팅 관련주가 강세를 보였다."
+            },
+            {
+              "type": "table",
+              "title": "주요 지수",
+              "columns": [
+                "지수",
+                "종가",
+                "등락률(%)"
+              ],
+              "rows": [
+                [
+                  "다우",
+                  51156.87,
+                  -0.2
+                ],
+                [
+                  "S&P 500",
+                  7405.98,
+                  0.06
+                ],
+                [
+                  "나스닥",
+                  24773.02,
+                  0.34
+                ],
+                [
+                  "러셀 2000",
+                  2778.7,
+                  -0.09
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "시장 재료",
+              "items": [
+                "미국 국가안보국의 AI 관련 암호화 보안 위협 경고로 사이버보안주 강세.",
+                "젠슨 황 상원 청문회 이후 엔비디아 하락.",
+                "암호화 보안 우려로 비트코인 급락."
+              ]
+            },
+            {
+              "type": "link",
+              "label": "AP 마감 지수",
+              "url": "https://apnews.com/article/0db2db40f8cd6c091c4a099bd5dea407"
+            },
+            {
+              "type": "link",
+              "label": "MarketWatch 마감 시황",
+              "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-nasdaq-s-p-500-cybersecruity-encryption-warning-jensen-huang-public-hearing"
+            },
+            {
+              "type": "link",
+              "label": "전일 종가 비교",
+              "url": "https://investrade.com/morning-preview-december-03-2026/"
+            },
+            {
+              "type": "table",
+              "title": "관련 한국 종목",
+              "columns": [
+                "종목",
+                "사업 연관성"
+              ],
+              "rows": [
+                [
+                  "아이씨티케이",
+                  "PQC·PUF 보안 반도체"
+                ],
+                [
+                  "엑스게이트",
+                  "양자내성암호 VPN"
+                ],
+                [
+                  "드림시큐리티",
+                  "암호·인증 솔루션"
+                ],
+                [
+                  "케이씨에스",
+                  "하드웨어 암호모듈"
+                ],
+                [
+                  "케이사인",
+                  "암호키 관리"
+                ],
+                [
+                  "라온시큐어",
+                  "디지털 인증"
+                ],
+                [
+                  "샌즈랩",
+                  "AI 위협 분석"
+                ],
+                [
+                  "안랩",
+                  "기업 정보보안"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "title": "국내 종목 해석",
+              "value": "사업 연관성에 따른 분류이며 신규 수주나 실적 효과는 확인되지 않았다."
+            },
+            {
+              "type": "text",
+              "title": "G7 정상 중요 발언",
+              "value": "마크롱 프랑스 대통령은 12월 2일 유럽 회원국에 대한 경제적 압박에 공동 대응할 필요성을 강조했다. 다른 G7 정상의 신규 중요 발언은 미확인."
+            },
+            {
+              "type": "list",
+              "title": "빅테크 수장 중요 발언",
+              "items": [
+                "젠슨 황: 12월 3일 상원 청문회에서 미국 AI 경쟁력과 반도체 수출 규제 관련 입장을 밝혔다.",
+                "무스타파 술레이만: 12월 2일 인터뷰에서 초지능 AI의 경제적 가능성과 통제 위험을 언급했다.",
+                "빅테크 8개사 공동성명: 양자내성암호 전환 지원. 개인 CEO 발언과 구분."
+              ]
+            },
+            {
+              "type": "link",
+              "label": "빅테크 공동성명",
+              "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+            },
+            {
+              "type": "link",
+              "label": "미국 정부 공동성명",
+              "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+            }
+          ],
+          "display": {
+            "headline": "미국 시황",
+            "badges": [
+              "최근 미국 정규장: 2026-12-03"
+            ],
+            "observedAt": "2026-12-04T06:00:00+09:00",
+            "sections": [
+              {
+                "id": "content-0",
+                "title": "미국 마감 시황",
+                "kind": "text",
+                "text": "다우는 하락했으나 나스닥과 S&P 500은 상승했다. 사이버보안과 양자컴퓨팅 관련주가 강세를 보였다."
+              },
+              {
+                "id": "content-1",
+                "title": "주요 지수",
+                "kind": "bullets",
+                "items": [
+                  "지수: 다우 | 종가: 51156.87 | 등락률(%): -0.2",
+                  "지수: S&P 500 | 종가: 7405.98 | 등락률(%): 0.06",
+                  "지수: 나스닥 | 종가: 24773.02 | 등락률(%): 0.34",
+                  "지수: 러셀 2000 | 종가: 2778.7 | 등락률(%): -0.09"
+                ]
+              },
+              {
+                "id": "content-2",
+                "title": "시장 재료",
+                "kind": "bullets",
+                "items": [
+                  "미국 국가안보국의 AI 관련 암호화 보안 위협 경고로 사이버보안주 강세.",
+                  "젠슨 황 상원 청문회 이후 엔비디아 하락.",
+                  "암호화 보안 우려로 비트코인 급락."
+                ]
+              },
+              {
+                "id": "expanded-0",
+                "title": "관련 한국 종목",
+                "kind": "bullets",
+                "items": [
+                  "아이씨티케이 | PQC·PUF 보안 반도체",
+                  "엑스게이트 | 양자내성암호 VPN",
+                  "드림시큐리티 | 암호·인증 솔루션",
+                  "케이씨에스 | 하드웨어 암호모듈",
+                  "케이사인 | 암호키 관리",
+                  "라온시큐어 | 디지털 인증",
+                  "샌즈랩 | AI 위협 분석",
+                  "안랩 | 기업 정보보안"
+                ]
+              },
+              {
+                "id": "expanded-1",
+                "title": "국내 종목 해석",
+                "kind": "text",
+                "text": "사업 연관성에 따른 분류이며 신규 수주나 실적 효과는 확인되지 않았다."
+              },
+              {
+                "id": "expanded-2",
+                "title": "G7 정상 중요 발언",
+                "kind": "text",
+                "text": "마크롱 프랑스 대통령은 12월 2일 유럽 회원국에 대한 경제적 압박에 공동 대응할 필요성을 강조했다. 다른 G7 정상의 신규 중요 발언은 미확인."
+              },
+              {
+                "id": "expanded-3",
+                "title": "빅테크 수장 중요 발언",
+                "kind": "bullets",
+                "items": [
+                  "젠슨 황: 12월 3일 상원 청문회에서 미국 AI 경쟁력과 반도체 수출 규제 관련 입장을 밝혔다.",
+                  "무스타파 술레이만: 12월 2일 인터뷰에서 초지능 AI의 경제적 가능성과 통제 위험을 언급했다.",
+                  "빅테크 8개사 공동성명: 양자내성암호 전환 지원. 개인 CEO 발언과 구분."
+                ]
+              }
+            ]
+          },
+          "sources": [
+            {
+              "name": "AP 마감 지수",
+              "url": "https://apnews.com/article/0db2db40f8cd6c091c4a099bd5dea407"
+            },
+            {
+              "name": "MarketWatch 마감 시황",
+              "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-nasdaq-s-p-500-cybersecruity-encryption-warning-jensen-huang-public-hearing"
+            },
+            {
+              "name": "전일 종가 비교",
+              "url": "https://investrade.com/morning-preview-december-03-2026/"
+            },
+            {
+              "name": "빅테크 공동성명",
+              "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+            },
+            {
+              "name": "미국 정부 공동성명",
+              "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-05",
       "editions": {
@@ -291,246 +531,6 @@
             {
               "name": "Techmeme 보도 목록",
               "url": "https://www.techmeme.com/river?trk=public_post_main-feed-card-text"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "editions": {
-        "07:11": {
-          "date": "2026-12-04",
-          "slot": "07:11",
-          "marketDate": "2026-12-03",
-          "asOf": "2026-12-04T06:00:00+09:00",
-          "publishedAt": "2026-12-04T08:38:00+09:00",
-          "content": [
-            {
-              "type": "text",
-              "title": "미국 마감 시황",
-              "value": "다우는 하락했으나 나스닥과 S&P 500은 상승했다. 사이버보안과 양자컴퓨팅 관련주가 강세를 보였다."
-            },
-            {
-              "type": "table",
-              "title": "주요 지수",
-              "columns": [
-                "지수",
-                "종가",
-                "등락률(%)"
-              ],
-              "rows": [
-                [
-                  "다우",
-                  51156.87,
-                  -0.2
-                ],
-                [
-                  "S&P 500",
-                  7405.98,
-                  0.06
-                ],
-                [
-                  "나스닥",
-                  24773.02,
-                  0.34
-                ],
-                [
-                  "러셀 2000",
-                  2778.7,
-                  -0.09
-                ]
-              ]
-            },
-            {
-              "type": "list",
-              "title": "시장 재료",
-              "items": [
-                "미국 국가안보국의 AI 관련 암호화 보안 위협 경고로 사이버보안주 강세.",
-                "젠슨 황 상원 청문회 이후 엔비디아 하락.",
-                "암호화 보안 우려로 비트코인 급락."
-              ]
-            },
-            {
-              "type": "link",
-              "label": "AP 마감 지수",
-              "url": "https://apnews.com/article/0db2db40f8cd6c091c4a099bd5dea407"
-            },
-            {
-              "type": "link",
-              "label": "MarketWatch 마감 시황",
-              "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-nasdaq-s-p-500-cybersecruity-encryption-warning-jensen-huang-public-hearing"
-            },
-            {
-              "type": "link",
-              "label": "전일 종가 비교",
-              "url": "https://investrade.com/morning-preview-december-03-2026/"
-            },
-            {
-              "type": "table",
-              "title": "관련 한국 종목",
-              "columns": [
-                "종목",
-                "사업 연관성"
-              ],
-              "rows": [
-                [
-                  "아이씨티케이",
-                  "PQC·PUF 보안 반도체"
-                ],
-                [
-                  "엑스게이트",
-                  "양자내성암호 VPN"
-                ],
-                [
-                  "드림시큐리티",
-                  "암호·인증 솔루션"
-                ],
-                [
-                  "케이씨에스",
-                  "하드웨어 암호모듈"
-                ],
-                [
-                  "케이사인",
-                  "암호키 관리"
-                ],
-                [
-                  "라온시큐어",
-                  "디지털 인증"
-                ],
-                [
-                  "샌즈랩",
-                  "AI 위협 분석"
-                ],
-                [
-                  "안랩",
-                  "기업 정보보안"
-                ]
-              ]
-            },
-            {
-              "type": "text",
-              "title": "국내 종목 해석",
-              "value": "사업 연관성에 따른 분류이며 신규 수주나 실적 효과는 확인되지 않았다."
-            },
-            {
-              "type": "text",
-              "title": "G7 정상 중요 발언",
-              "value": "마크롱 프랑스 대통령은 12월 2일 유럽 회원국에 대한 경제적 압박에 공동 대응할 필요성을 강조했다. 다른 G7 정상의 신규 중요 발언은 미확인."
-            },
-            {
-              "type": "list",
-              "title": "빅테크 수장 중요 발언",
-              "items": [
-                "젠슨 황: 12월 3일 상원 청문회에서 미국 AI 경쟁력과 반도체 수출 규제 관련 입장을 밝혔다.",
-                "무스타파 술레이만: 12월 2일 인터뷰에서 초지능 AI의 경제적 가능성과 통제 위험을 언급했다.",
-                "빅테크 8개사 공동성명: 양자내성암호 전환 지원. 개인 CEO 발언과 구분."
-              ]
-            },
-            {
-              "type": "link",
-              "label": "빅테크 공동성명",
-              "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
-            },
-            {
-              "type": "link",
-              "label": "미국 정부 공동성명",
-              "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
-            }
-          ],
-          "display": {
-            "headline": "미국 시황",
-            "badges": [
-              "최근 미국 정규장: 2026-12-03"
-            ],
-            "observedAt": "2026-12-04T06:00:00+09:00",
-            "sections": [
-              {
-                "id": "content-0",
-                "title": "미국 마감 시황",
-                "kind": "text",
-                "text": "다우는 하락했으나 나스닥과 S&P 500은 상승했다. 사이버보안과 양자컴퓨팅 관련주가 강세를 보였다."
-              },
-              {
-                "id": "content-1",
-                "title": "주요 지수",
-                "kind": "bullets",
-                "items": [
-                  "지수: 다우 | 종가: 51156.87 | 등락률(%): -0.2",
-                  "지수: S&P 500 | 종가: 7405.98 | 등락률(%): 0.06",
-                  "지수: 나스닥 | 종가: 24773.02 | 등락률(%): 0.34",
-                  "지수: 러셀 2000 | 종가: 2778.7 | 등락률(%): -0.09"
-                ]
-              },
-              {
-                "id": "content-2",
-                "title": "시장 재료",
-                "kind": "bullets",
-                "items": [
-                  "미국 국가안보국의 AI 관련 암호화 보안 위협 경고로 사이버보안주 강세.",
-                  "젠슨 황 상원 청문회 이후 엔비디아 하락.",
-                  "암호화 보안 우려로 비트코인 급락."
-                ]
-              },
-              {
-                "id": "expanded-0",
-                "title": "관련 한국 종목",
-                "kind": "bullets",
-                "items": [
-                  "아이씨티케이 | PQC·PUF 보안 반도체",
-                  "엑스게이트 | 양자내성암호 VPN",
-                  "드림시큐리티 | 암호·인증 솔루션",
-                  "케이씨에스 | 하드웨어 암호모듈",
-                  "케이사인 | 암호키 관리",
-                  "라온시큐어 | 디지털 인증",
-                  "샌즈랩 | AI 위협 분석",
-                  "안랩 | 기업 정보보안"
-                ]
-              },
-              {
-                "id": "expanded-1",
-                "title": "국내 종목 해석",
-                "kind": "text",
-                "text": "사업 연관성에 따른 분류이며 신규 수주나 실적 효과는 확인되지 않았다."
-              },
-              {
-                "id": "expanded-2",
-                "title": "G7 정상 중요 발언",
-                "kind": "text",
-                "text": "마크롱 프랑스 대통령은 12월 2일 유럽 회원국에 대한 경제적 압박에 공동 대응할 필요성을 강조했다. 다른 G7 정상의 신규 중요 발언은 미확인."
-              },
-              {
-                "id": "expanded-3",
-                "title": "빅테크 수장 중요 발언",
-                "kind": "bullets",
-                "items": [
-                  "젠슨 황: 12월 3일 상원 청문회에서 미국 AI 경쟁력과 반도체 수출 규제 관련 입장을 밝혔다.",
-                  "무스타파 술레이만: 12월 2일 인터뷰에서 초지능 AI의 경제적 가능성과 통제 위험을 언급했다.",
-                  "빅테크 8개사 공동성명: 양자내성암호 전환 지원. 개인 CEO 발언과 구분."
-                ]
-              }
-            ]
-          },
-          "sources": [
-            {
-              "name": "AP 마감 지수",
-              "url": "https://apnews.com/article/0db2db40f8cd6c091c4a099bd5dea407"
-            },
-            {
-              "name": "MarketWatch 마감 시황",
-              "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-nasdaq-s-p-500-cybersecruity-encryption-warning-jensen-huang-public-hearing"
-            },
-            {
-              "name": "전일 종가 비교",
-              "url": "https://investrade.com/morning-preview-december-03-2026/"
-            },
-            {
-              "name": "빅테크 공동성명",
-              "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
-            },
-            {
-              "name": "미국 정부 공동성명",
-              "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
             }
           ]
         }
