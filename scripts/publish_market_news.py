@@ -256,7 +256,7 @@ def load_edition(day, slot, now):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--slot", choices=list(SLOTS), default="08:00")
+    parser.add_argument("--slot", choices=["08:00"], default="08:00")
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     now = dt.datetime.now(KST)
@@ -269,7 +269,7 @@ def main():
         validate(data, dt.date(2026, 11, 27), "15:20", now, test=True)
         print("Public folder filename lookup and anonymous JSON download verified; no publication")
         return
-    if day >= MORNING_ONLY_FROM and (args.slot != "08:00" or not publication_day(day)):
+    if args.slot != "08:00" or not publication_day(day):
         print("No eligible Monday-Saturday morning edition")
         return
     if day < LIVE_FROM or now < release_at(day, args.slot):
