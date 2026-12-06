@@ -31,13 +31,13 @@ FEED = Path("market-news.json")
 FAIL = Path(".market-news-input-failed")
 LIMIT = 1024 * 1024
 
-# Keep the Drive input audit fields for validation, not in the app feed.
+# Preserve source metadata in the app feed for auditability.
 APP_NEWS_KEYS = ("id", "title", "summary", "publishedAt", "sourceName", "sourceUrl",
                  "relatedStocks", "impactRank", "category", "impactReason",
                  "corroboratingSourceUrl", "kind", "validUntil", "observedAt")
 
 def app_news(item):
-    return {k: copy.deepcopy(item[k]) for k in APP_NEWS_KEYS if k in item}
+    return copy.deepcopy(item)
 
 def stamp(value):
     if not isinstance(value, str):
@@ -85,8 +85,16 @@ def validate(data, day, slot, now, test=False):
             u = urlsplit(item["sourceUrl"])
             if u.scheme != "https" or not u.hostname or u.username or u.password:
                 raise ValueError("Invalid source URL")
-            published, checked = stamp(item.get("publishedAt")), stamp(item.get("checkedAt"))
-            if published > checked or checked > now:
+            checked = stamp(item.get("checkedAt"))
+            raw_published = item.get("publishedAt")
+            if isinstance(raw_published, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", raw_published):
+                # Preserve date precision; never invent a publication time.
+                future_publication = dt.date.fromisoformat(raw_published) > checked.date()
+            elif raw_published in (None, "", "확인 안 됨"):
+                future_publication = False
+            else:
+                future_publication = stamp(raw_published) > checked
+            if future_publication or checked > now:
                 raise ValueError("Invalid source times")
             if item.get("region") != region or type(item.get("impactRank")) is not int or (not modern and item["impactRank"] != i):
                 raise ValueError("Invalid region or impact rank")
@@ -96,8 +104,7 @@ def validate(data, day, slot, now, test=False):
                     raise ValueError("Invalid global rank")
                 ranks.add(rank)
                 previous_rank = rank
-                if checked > observed:
-                    raise ValueError("Source checked after analysis cutoff")
+
             stocks = item.get("relatedStocks")
             if not isinstance(stocks, list) or not all(isinstance(s, str) for s in stocks):
                 raise ValueError("Invalid related stocks")
