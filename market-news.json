@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T03:28:19.797Z",
+  "updatedAt": "2026-12-06T23:26:58.464Z",
   "navigation": {
     "previous": [
       {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "slot": "08:00",
         "state": "published"
       }
     ],
     "today": [
       {
-        "date": "2026-12-05",
+        "date": "2026-12-07",
         "slot": "08:00",
         "state": "published"
       }
@@ -19,220 +19,6 @@
     "next": []
   },
   "days": [
-    {
-      "date": "2026-12-04",
-      "displaySlots": [
-        "08:00"
-      ],
-      "sessions": [
-        {
-          "slot": "08:00",
-          "asOf": "2026-12-04T14:38:05+09:00",
-          "publishedAt": "2026-12-04T05:39:41.272Z",
-          "testOnly": true,
-          "manualRun": true,
-          "foreignNews": [
-            {
-              "id": "20261204-us-nfp-fomc",
-              "title": "[테스트] 미국 11월 고용보고서 22:30 KST 발표 예정, 12월 9일 FOMC 인상 확률 90%대",
-              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 고용보고서 컨센서스는 출처별 약 8만2천~9만5천명, 실업률 4.1~4.2%. 선물시장은 12월 9일 25bp 인상 확률을 약 92~95%로 반영. 신규 실업수당 청구는 1969년 이후 최저로 보도.",
-              "publishedAt": "2026-12-04",
-              "sourceName": "Admiral Markets",
-              "sourceUrl": "https://admiralmarkets.com/education/articles/fundamental-analysys/nonfarm-payrolls-preview-4-december-2026",
-              "relatedStocks": [],
-              "impactRank": 1,
-              "category": "예정 일정·금리"
-            },
-            {
-              "id": "20261204-pqc-statement",
-              "title": "[테스트] 미국 빅테크 8곳 양자내성암호(PQC) 도입 촉구 공동성명, NSA 등 전환 가속 권고",
-              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 오픈AI·앤트로픽·구글·MS·애플·아마존·오라클·클라우드플레어가 공동성명으로 PQC 도입 촉구(12/3). NSA·CISA·백악관 국가사이버국은 2일(현지) 공동성명으로 국가안보 시스템의 PQC 전환 가속 권고. 앤트로픽은 내부 Claude 모델이 PQC 관련 수학 난제의 해법을 찾았다고 밝혔으나 현재 시스템에 즉각 위협은 아니라고 설명. 퀀텀X랩스는 양자암호 관련 발표 후 미국 프리마켓 +271%(소형주, 12/3).",
-              "publishedAt": "2026-12-04",
-              "sourceName": "CNBC",
-              "sourceUrl": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
-              "relatedStocks": [
-                "아이티센피엔에스",
-                "라닉스",
-                "엑스게이트",
-                "파수AI",
-                "케이사인",
-                "한컴위드",
-                "라온시큐어",
-                "샌즈랩"
-              ],
-              "impactRank": 2,
-              "category": "보안·양자"
-            },
-            {
-              "id": "20261204-trump-warsh",
-              "title": "[테스트] 트럼프 대통령, 워시 연준 의장과의 통화 발언 공개",
-              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 트럼프 대통령이 아침 통화에서 워시 의장이 고용 수치가 \"일어나지 않은 일을 전제로 한 것\"이라고 말했다고 주장. 시장은 강한 11월 고용보고서를 시사하는 것으로 해석해 달러가 올랐다고 보도. 연준 측 확인 내용은 찾지 못함.",
-              "publishedAt": "2026-12-04",
-              "sourceName": "Newsquawk(StockNow)",
-              "sourceUrl": "https://stocknow.ai/ko/breaking-news/y2we4rnr6v7dlq06b7uun3rx/newsquawk-%EC%95%84%EC%8B%9C%EC%95%84-%ED%83%9C%ED%8F%89%EC%96%91-%EA%B0%9C%EC%9E%A5-%EB%89%B4%EC%8A%A4-2026%EB%85%84-12%EC%9B%94-4%EC%9D%BC",
-              "relatedStocks": [],
-              "impactRank": 3,
-              "category": "금리·환율"
-            },
-            {
-              "id": "20261204-nvidia-hearing",
-              "title": "[테스트] 엔비디아 젠슨 황 CEO 상원 은행위원회 출석, 대중 AI칩 수출 쟁점",
-              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 황 CEO는 12/1 하원 3개 위원회 비공개 면담, 12/3 상원 은행위원회 출석. Newsquawk는 출석이 불확실한 법적 환경을 거의 완화하지 못했다고 평가.",
-              "publishedAt": "2026-12-04",
-              "sourceName": "Motley Fool",
-              "sourceUrl": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/",
-              "relatedStocks": [
-                "엔비디아",
-                "SK하이닉스",
-                "삼성전자"
-              ],
-              "impactRank": 5,
-              "category": "반도체·AI"
-            },
-            {
-              "id": "20261204-match-act",
-              "title": "[테스트] 미 의회 MATCH법 지지 확대, 중국 대상 DUV 노광장비 판매·정비 금지 추진",
-              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 법안은 4월 발의, 중국의 핵심 반도체 장비 수입과 현지 보수를 사실상 금지하며 핵심 표적은 DUV 노광장비. 이미 가동 중인 비중국계 소유 공장은 제외돼 삼성전자 등 한국 기업의 중국 공장 영향은 제한적이라는 전망. 전 상무부 차관보는 11/25 인터뷰에서 통과 유력, 한국에 까다로운 법안이라고 평가. 통과 여부 미정.",
-              "publishedAt": "2026-12-04",
-              "sourceName": "한국경제",
-              "sourceUrl": "https://www.hankyung.com/article/2026120382221",
-              "relatedStocks": [
-                "삼성전자",
-                "SK하이닉스"
-              ],
-              "impactRank": 6,
-              "category": "수출통제"
-            },
-            {
-              "id": "20261204-us-robotics",
-              "title": "[테스트] 미국 정부 로봇산업 지원 추진 보도(상무부·교통부)",
-              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 상무부 대변인이 폴리티코에 로봇·첨단 제조업에 전념한다고 밝혔고, 교통부는 연내 로봇 실무그룹 발표를 준비 중이라고 전해짐. 미국 로봇 업계는 세제 혜택·연방 자금과 중국 보조금 대응 무역정책을 요구. 폴리티코 원문은 확인하지 못함.",
-              "publishedAt": "2026-12-04",
-              "sourceName": "주달게시판(폴리티코 인용)",
-              "sourceUrl": "https://judal.co.kr/?category=stock&idx=2379&view=talkV",
-              "relatedStocks": [
-                "한라캐스트",
-                "우림피티에스",
-                "와이투솔루션",
-                "한국피아이엠",
-                "알에스오토메이션",
-                "피제이전자",
-                "레인보우로보틱스",
-                "케이엔알시스템",
-                "하이젠알앤엠"
-              ],
-              "impactRank": 7,
-              "category": "로봇"
-            },
-            {
-              "id": "20261204-nvidia-spacex",
-              "title": "[테스트] 엔비디아·스페이스X 궤도 컴퓨팅 플랫폼 Kyber Galaxy 발표",
-              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 방사선 내성 태양광 구동 Vera Rubin NVL72(GPU 72개, CPU 36개)를 저궤도용으로 발표, 첫 비행은 2027년 목표. 엔비디아 뉴스룸 보도자료 URL이 출처 글에 있으나 원문은 열어보지 못함.",
-              "publishedAt": "2026-12-04",
-              "sourceName": "Herve Cuviliez Market News",
-              "sourceUrl": "https://hervecuviliez.substack.com/p/market-news-thursday-3-december-2026",
-              "relatedStocks": [],
-              "impactRank": 9,
-              "category": "AI·우주"
-            },
-            {
-              "id": "20261204-moderna-fda",
-              "title": "[테스트] 모더나·MSD, 이달 개인맞춤 신생항원 치료제 FDA 승인 신청 계획",
-              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 업계 인용 보도. 승인 신청 시점은 이달 중. 한국 mRNA 전달 플랫폼 경쟁력 논의 기사 안에서 언급.",
-              "publishedAt": "2026-12-03",
-              "sourceName": "아시아경제(영문)",
-              "sourceUrl": "https://view.asiae.co.kr/en/article/2026120216220352945",
-              "relatedStocks": [],
-              "impactRank": 13,
-              "category": "바이오"
-            }
-          ],
-          "domesticNews": [
-            {
-              "id": "20261204-ansafund",
-              "title": "[테스트] 증안펀드 기존 약정 10조7600억원 출자금 납입 진행, 증액 추진",
-              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 금융권은 11/30부터 10조7600억원 출자금 납입을 시작했고 규모 추가 확대를 추진. 정부는 출자금에 적용되는 건전성·유동성 규제 완화를 검토. LS증권은 12/4 보고서에서 출자의 은행·증권·보험 재무 영향이 극히 제한적이라고 분석. 씨티 전망은 최대 40조원(확정 아님).",
-              "publishedAt": "2026-12-04",
-              "sourceName": "비즈워치",
-              "sourceUrl": "https://news.bizwatch.co.kr/article/market/2026/12/04/0003",
-              "relatedStocks": [],
-              "impactRank": 4,
-              "category": "정책·수급"
-            },
-            {
-              "id": "20261204-regional-currency",
-              "title": "[테스트] 2027년 예산 지역화폐 2조5600억원 편성",
-              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 지역화폐(지역사랑상품권) 예산이 정부안보다 1조1000억원 늘어난 2조5600억원으로 편성. 할인 발행 구조라 실제 거래 규모는 예산의 약 10배가 될 수 있다는 분석(할인율 10% 가정).",
-              "publishedAt": "2026-12-04",
-              "sourceName": "인포스탁데일리(인베스팅닷컴)",
-              "sourceUrl": "https://kr.investing.com/news/stock-market-news/article-2197467",
-              "relatedStocks": [
-                "코나아이"
-              ],
-              "impactRank": 8,
-              "category": "정책·예산"
-            },
-            {
-              "id": "20261204-samsung-humanoid",
-              "title": "[테스트] 삼성전자 CES 2027 휴머노이드 공개 기대 지속",
-              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 삼성전자가 내년 1월 CES 2027에서 자체 휴머노이드를 처음 공개할 것으로 알려짐. 구체적 모델과 사양은 미공개. 전문가는 기대가 주가에 상당 부분 반영돼 추격 매수에 주의가 필요하다고 언급.",
-              "publishedAt": "2026-12-02",
-              "sourceName": "이데일리",
-              "sourceUrl": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01666246645674584",
-              "relatedStocks": [
-                "삼성전자",
-                "레인보우로보틱스"
-              ],
-              "impactRank": 10,
-              "category": "로봇"
-            },
-            {
-              "id": "20261204-skbp-biohaven",
-              "title": "[테스트] SK바이오팜-바이오헤이븐 오파칼림 라이선스 계약 종결",
-              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 12/3 종결. 총액 최대 7억9500만 달러. 서울경제는 선급금 4억 달러 중 3억5000만 달러가 지급됐고 잔액은 1년 내라고 보도. FDA 부분 임상보류 관련 추가 비용은 양사가 분담. 구분 근거: 발표 주체가 한국 상장사(SK바이오팜)의 계약 종결.",
-              "publishedAt": "2026-12-04",
-              "sourceName": "Businesskorea",
-              "sourceUrl": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282951",
-              "relatedStocks": [
-                "SK바이오팜"
-              ],
-              "impactRank": 11,
-              "category": "바이오"
-            },
-            {
-              "id": "20261204-celltrion-songdo",
-              "title": "[테스트] 셀트리온, 얀센코리아 송도공장 인수 협상 중(단독 보도)",
-              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 관계자 발언 기반 단독 보도. 인수 가격을 협상 중이며 해당 공장은 다잘렉스 생산 FDA 인증 시설. 확정 아님.",
-              "publishedAt": "2026-12-03T08:11:02+09:00",
-              "sourceName": "이데일리(영문)",
-              "sourceUrl": "https://en.edaily.co.kr/news/eda202612035098/",
-              "relatedStocks": [
-                "셀트리온"
-              ],
-              "impactRank": 12,
-              "category": "바이오"
-            },
-            {
-              "id": "20261204-rights-offerings",
-              "title": "[테스트] 12/3 장 마감 후~12/4 유상증자 공시",
-              "summary": "앱 표출 시험용 · 사실관계 독립 검증 전. 프롬바이오 일반공모 26.2억원(283만1000주, 예정발행가 927원, 할인율 30%). 한국전구체 켐코 306억원(612만주, 주당 5,000원, 지분율 51%) 유상증자 참여 공시. 씨티알모빌리티 일반공모 약 20억원(684,931주, 예정가 2,920원). 12/4 제3자배정 신주 추가상장: 에이팩트 3,835,826주, 리튬포어스 574,414주(의무보유 1년).",
-              "publishedAt": "2026-12-04",
-              "sourceName": "서울파이낸스",
-              "sourceUrl": "https://www.seoulfn.com/news/articleView.html?idxno=644903",
-              "relatedStocks": [
-                "프롬바이오",
-                "한국전구체",
-                "씨티알모빌리티",
-                "에이팩트",
-                "리튬포어스"
-              ],
-              "impactRank": 14,
-              "category": "개별 공시"
-            }
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-12-05",
       "displaySlots": [
@@ -472,6 +258,376 @@
               ],
               "impactRank": 16,
               "category": "개별 공시"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "displaySlots": [
+        "08:00"
+      ],
+      "sessions": [
+        {
+          "slot": "08:00",
+          "asOf": "2026-12-07T07:41:13+09:00",
+          "publishedAt": "2026-12-06T23:26:58.464Z",
+          "foreignNews": [
+            {
+              "id": "20261206-fomc-cpi-broadcom-week",
+              "impactRank": 2,
+              "title": "12/8~9 FOMC·12/10 CPI·12/9 브로드컴 실적 주간 일정, 25bp 인상 확률 92~97%",
+              "summary": "FOMC 12/8~9(결정·전망 12/9 14:00 ET, 한국 12/10 04:00), 워시 의장 기자회견 14:30 ET. 11월 CPI 12/10 08:30 ET. 브로드컴 12/9 장 마감 후, 어도비 12/9 장 마감 후, 코스트코 12/10. 25bp 인상(4.00~4.25%) 확률 92~97%(출처·시각별 상이, Regards), CME FedWatch 기준 거의 확실 + 소폭 50bp 가능성(Reuters). 선물은 2027년 25bp 인상 2회 반영(고용 지표 전 3회). 10월 근원PCE 전년비 3.3%(Reuters). 클리블랜드 연준 11월 CPI 나우캐스트 12/4 갱신분은 항목 구분 불명. 출처별 일정·확률 표기는 Regards가 단일 출처인 항목 포함.",
+              "issuer": "연준, 미 노동통계국, 브로드컴",
+              "region": "foreign",
+              "announcedAt": "2026-12-06",
+              "publishedAt": "2026-12-06",
+              "sourceName": "Business Day(로이터 전재)",
+              "sourceUrl": "https://www.businessday.co.za/world/americas/2026-12-06-wall-st-week-ahead-fed-rate-decision-puts-stock-markets-shaky-recovery-to-the-test/",
+              "additionalSources": [
+                {
+                  "name": "Regards of Wallstreet",
+                  "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"
+                },
+                {
+                  "name": "아시아경제",
+                  "url": "https://view.asiae.co.kr/article/2026120615470146682"
+                }
+              ],
+              "category": "통화정책·지표·실적 일정",
+              "market": "US,KR",
+              "relatedThemes": [
+                "금리",
+                "AI 반도체",
+                "CPI"
+              ],
+              "relatedStocks": [
+                "Broadcom",
+                "Adobe",
+                "Costco"
+              ],
+              "reaction": {
+                "us": "확인 안 됨(일정 재료). 12/4 종가 S&P500 7,297.07(-1.47%), 나스닥 24,186.78(-2.37%), 브로드컴 -7.82%, 암 -10.15%(Regards, 12/6 갱신)",
+                "kr": "확인 안 됨(12/7 개장 전). 12/4 코스피 -5.01% 5,241.55"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "2026-1209-fed-cpi-schedule",
+              "factKey": "2026-1206-fedwatch-92-97-dots-two-hikes-2027",
+              "checkedAt": "2026-12-07T07:41:13+09:00",
+              "sourceType": "secondary"
+            },
+            {
+              "id": "20261204-nvidia-nt10q",
+              "impactRank": 3,
+              "title": "엔비디아, 12/4 장 마감 후 10-Q 지연 공시(NT 10-Q), 내부통제 중대한 미비 확인, 제출 시한 12/9",
+              "summary": "StockAnalysis 보도: 엔비디아가 12/4 장 마감 후 NT 10-Q 제출. 이사회가 11/8부터 젠슨 황 CEO와 싱가포르 Megaspeed 전직 임원 관계, 수출통제 위반 가능성, 전직 영업총괄 Ajay Puri와 슈퍼마이크로 전직 영업 임원의 관계를 조사. 재무보고 내부통제 중대한 미비 확인, 기발표 재무제표 오류는 없다고 밝힘. 12/3 직전 연차보고서의 내부통제 유효 판단과 PwC 의견은 신뢰하지 말도록 결정. 10-Q 제출 시한 12/9. 대만 통제품목 출하 점검 중. 이 출처는 SEC 원문 링크를 인용하나 원문은 직접 확인 못함. CNBC 보도는 제목만 확인(본문 미확인).",
+              "issuer": "엔비디아",
+              "region": "foreign",
+              "announcedAt": "2026-12-04",
+              "publishedAt": "2026-12-04T17:48:00-05:00",
+              "sourceName": "StockAnalysis",
+              "sourceUrl": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/",
+              "additionalSources": [
+                {
+                  "name": "CNBC(제목만 확인)",
+                  "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+                }
+              ],
+              "category": "공시·내부통제·AI 반도체",
+              "market": "US,KR",
+              "relatedThemes": [
+                "AI 반도체",
+                "내부통제",
+                "수출통제"
+              ],
+              "relatedStocks": [
+                "NVDA",
+                "SMCI"
+              ],
+              "reaction": {
+                "us": "엔비디아 12/4 정규장 -7.8%(공시 전), 시간외 추가 -2.7%(17:44 ET 기준) (StockAnalysis). 필라델피아 반도체지수 -6.4%는 12/5자 별도 매체 제목 기준",
+                "kr": "확인 안 됨. 12/4 삼성전자 -6.07% 188,800원, SK하이닉스 -6.28% 1,253,000원은 장중 공시 이전이며 한국 매체는 10-Q 지연을 원인으로 언급하지 않음"
+              },
+              "causalityNote": "매체 해석",
+              "status": "단일출처",
+              "eventKey": "2026-1204-nvidia-nt10q",
+              "factKey": "nt10q-material-weakness-deadline-1209",
+              "checkedAt": "2026-12-07T07:41:13+09:00",
+              "sourceType": "secondary"
+            },
+            {
+              "id": "20261205-trump-fed-lower-rates",
+              "impactRank": 4,
+              "title": "트럼프 대통령, 12/4 연준은 사고방식을 바꿔야 하고 금리를 내려야 한다고 발언",
+              "summary": "로이터(Business Day 전재) 기사에 따르면 트럼프 대통령이 12/4(금) 연준이 사고방식을 바꿔야 하며 금리가 인하돼야 한다고 말함. 연준은 9월 3년 만에 인상, 10월 3.75~4% 동결, 12/9 25bp 인상이 널리 예상됨. 발언 원문·시각은 확인 못함.",
+              "issuer": "미국 대통령",
+              "region": "foreign",
+              "announcedAt": "2026-12-04",
+              "publishedAt": "2026-12-06",
+              "sourceName": "Business Day(로이터 전재)",
+              "sourceUrl": "https://www.businessday.co.za/world/americas/2026-12-06-wall-st-week-ahead-fed-rate-decision-puts-stock-markets-shaky-recovery-to-the-test/",
+              "additionalSources": [],
+              "category": "통화정책·정치",
+              "market": "US,KR",
+              "relatedThemes": [
+                "금리",
+                "연준 독립성"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "확인 안 됨"
+              },
+              "causalityNote": "매체 해석",
+              "status": "단일출처",
+              "eventKey": "2026-1204-trump-fed-rates",
+              "factKey": "trump-fed-change-thinking-1204",
+              "checkedAt": "2026-12-07T07:41:13+09:00",
+              "sourceType": "secondary"
+            },
+            {
+              "id": "20261211-us-funding-lapse",
+              "impactRank": 5,
+              "title": "미 정부 자금 12/11 종료, 셧다운 확률 약 16%, 중단 시 12/15 생산자물가부터 지표 지연",
+              "summary": "Regards of Wallstreet: 정부 자금이 12/11 종료되며 예측시장 셧다운 확률은 11월 중순 약 44%에서 약 16%로 하락. 상원 지도부가 3월까지 임시 예산안 논의. 자금 없는 부처는 12/12부터 업무 중단, 중단 시 12/15 생산자물가 등 지표 발표 지연. 단일 출처, AI 보조 작성 매체.",
+              "issuer": "미 의회·연방정부",
+              "region": "foreign",
+              "announcedAt": "2026-12-06",
+              "publishedAt": "2026-12-05T06:25:00-05:00",
+              "sourceName": "Regards of Wallstreet",
+              "sourceUrl": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026",
+              "additionalSources": [],
+              "category": "의회·예산",
+              "market": "US",
+              "relatedThemes": [
+                "셧다운",
+                "경제지표"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "확인 안 됨"
+              },
+              "causalityNote": "매체 해석",
+              "status": "단일출처",
+              "eventKey": "2026-1211-us-funding",
+              "factKey": "shutdown-odds-16pct-1206",
+              "checkedAt": "2026-12-07T07:41:13+09:00",
+              "sourceType": "secondary"
+            },
+            {
+              "id": "20261215-anthropic-lockup",
+              "impactRank": 7,
+              "title": "앤스로픽 1차 대규모 락업 해제 12/15, 최대 3억300만 주",
+              "summary": "Regards of Wallstreet(12/3 갱신): 12/15 06:00 ET부터 최대 3억300만 주(IPO 주식 11.27억 주의 약 27%) 매도 가능. 이후 2027/1/5 303M, 1/19 353M, 2/2 353M. 아시아경제는 12/15 3억300만 주 락업 해제를 부담 요인으로 언급. 11/27 종가 91.88달러(공모가 83달러, Regards 인용). 해제 규모의 SEC 원문은 확인 못함.",
+              "issuer": "앤스로픽",
+              "region": "foreign",
+              "announcedAt": "2026-12-15",
+              "publishedAt": "2026-11-30T08:20:00-05:00",
+              "sourceName": "Regards of Wallstreet",
+              "sourceUrl": "https://www.regardsofwallstreet.com/news/anthropic-ant-lock-up-expiration-december-15-303-million-shares",
+              "additionalSources": [
+                {
+                  "name": "아시아경제",
+                  "url": "https://view.asiae.co.kr/article/2026120615470146682"
+                }
+              ],
+              "category": "IPO 락업·AI",
+              "market": "US,KR",
+              "relatedThemes": [
+                "AI 투자 심리",
+                "락업 해제"
+              ],
+              "relatedStocks": [
+                "ANT"
+              ],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "확인 안 됨"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "2026-1215-anthropic-lockup",
+              "factKey": "303m-shares-1215",
+              "checkedAt": "2026-12-07T07:41:13+09:00",
+              "sourceType": "secondary"
+            },
+            {
+              "id": "20261208-spacex-lockup",
+              "impactRank": 8,
+              "title": "스페이스X 락업 해제 12/8, 약 7억9760만 주",
+              "summary": "Regards of Wallstreet 주간 일정: 12/8 스페이스X 락업 해제 약 797.6M 주. 단일 출처, 규모 교차 확인 못함.",
+              "issuer": "스페이스X",
+              "region": "foreign",
+              "announcedAt": "2026-12-08",
+              "publishedAt": "2026-12-05T06:25:00-05:00",
+              "sourceName": "Regards of Wallstreet",
+              "sourceUrl": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026",
+              "additionalSources": [],
+              "category": "IPO 락업",
+              "market": "US",
+              "relatedThemes": [
+                "락업 해제"
+              ],
+              "relatedStocks": [
+                "SPCX"
+              ],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "확인 안 됨"
+              },
+              "causalityNote": "매체 해석",
+              "status": "단일출처",
+              "eventKey": "2026-1208-spacex-lockup",
+              "factKey": "797m-shares-1208",
+              "checkedAt": "2026-12-07T07:41:13+09:00",
+              "sourceType": "secondary"
+            },
+            {
+              "id": "20261204-trump-huang-nyt",
+              "impactRank": 9,
+              "title": "트럼프 대통령, NYT 인터뷰에서 젠슨 황 CEO 입장 변경 가능성 시사(머니투데이 보도)",
+              "summary": "머니투데이: 트럼프 대통령이 NYT 인터뷰에서 황 CEO에 대한 입장이 '매우 쉽게' 바뀔 수 있다고 말했다고 보도. 같은 기사는 황 CEO의 상원 청문회 발언(중국 밀수 의혹, 2020 멜라녹스 인수 관련 중국 공산당과의 약정 시인)도 전함. 머니투데이 단독 인용이며 NYT 원문 미확인.",
+              "issuer": "미국 대통령, 엔비디아",
+              "region": "foreign",
+              "announcedAt": "2026-12-03",
+              "publishedAt": "2026-12-04T16:19:28+09:00",
+              "sourceName": "머니투데이",
+              "sourceUrl": "https://www.mt.co.kr/article/2026120415291220236",
+              "additionalSources": [],
+              "category": "정치·AI 반도체",
+              "market": "US,KR",
+              "relatedThemes": [
+                "AI 반도체",
+                "수출통제"
+              ],
+              "relatedStocks": [
+                "NVDA"
+              ],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "12/4 코스피 -5.01%, 머니투데이는 오픈AI 보도와 함께 원인으로 거론(매체 해석)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "단일출처",
+              "eventKey": "2026-1203-trump-huang-nyt",
+              "factKey": "stance-change-easily-1203",
+              "checkedAt": "2026-12-07T07:41:13+09:00",
+              "sourceType": "secondary"
+            },
+            {
+              "id": "20261204-coreweave-loan",
+              "impactRank": 10,
+              "title": "코어위브 43억달러 담보대출에 80억달러 넘는 주문",
+              "summary": "THE Biz가 LS증권을 인용해 코어위브 43억달러 규모 담보대출에 80억달러 넘는 주문이 몰렸다고 보도. 발표 시각·원문 미확인.",
+              "issuer": "코어위브",
+              "region": "foreign",
+              "announcedAt": "2026-12",
+              "publishedAt": "2026-12-06T17:00:00+09:00",
+              "sourceName": "THE Biz",
+              "sourceUrl": "https://www.the-biz.co.kr/news/articleView.html?idxno=732836",
+              "additionalSources": [],
+              "category": "자금조달·AI 인프라",
+              "market": "US",
+              "relatedThemes": [
+                "AI 인프라"
+              ],
+              "relatedStocks": [
+                "CRWV"
+              ],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "확인 안 됨"
+              },
+              "causalityNote": "매체 해석",
+              "status": "헤드라인만",
+              "eventKey": "2026-coreweave-loan",
+              "factKey": "4.3b-loan-8b-orders",
+              "checkedAt": "2026-12-07T07:41:13+09:00",
+              "sourceType": "secondary"
+            }
+          ],
+          "domesticNews": [
+            {
+              "id": "20261204-krx-sell-sidecar",
+              "impactRank": 1,
+              "title": "12/4 코스피 -5.01%(5,241.55)·코스닥 -5.92%(711.39) 급락, 매도 사이드카 발동",
+              "summary": "머니투데이: 코스피 276.72p(5.01%) 하락한 5,241.55, 코스닥 44.74p(5.92%) 하락한 711.39, 양 시장 매도 사이드카 발동(11/20 이후 처음). 장중 최고 5,682.55(+2.98%, 중앙데일리), 11:43경 하락 전환. 외국인 코스피 순매도 9,264억원(머니투데이)이나 MTN은 1조3,378억원으로 상이. MTN 본문 코스피 지수(5,067.44, +1.99%)는 자체 제목과도 모순되어 사용 안 함. 사이드카 시각: 중앙데일리 코스피 14:43, MTN은 코스닥 선행, 머니투데이는 동시. 원/달러 1,322.7원(+1.4원, 머니투데이·MTN), 중앙데일리는 원화 강세로 표기해 방향 상이. 삼성전자 188,800원(-6.07%), SK하이닉스 1,253,000원(-6.28%). 원인은 WSJ의 오픈AI 매출 보도 등 매체 해석. 이 사건은 12/5 파일 국외 재료(오픈AI 매출 보도)의 한국 시장 결과이며 한국 거래소 사건으로 별도 기록.",
+              "issuer": "한국거래소",
+              "region": "domestic",
+              "announcedAt": "2026-12-04",
+              "publishedAt": "2026-12-04T16:19:28+09:00",
+              "sourceName": "머니투데이",
+              "sourceUrl": "https://www.mt.co.kr/article/2026120415291220236",
+              "additionalSources": [
+                {
+                  "name": "코리아중앙데일리",
+                  "url": "https://www.koreajoongangdaily.com/business/kospi-tumbles-5-to-end-6day-winning-streak/13007200"
+                },
+                {
+                  "name": "MTN",
+                  "url": "https://news.mtn.co.kr/article/2026120416000154087"
+                }
+              ],
+              "category": "지수·사이드카",
+              "market": "KR",
+              "relatedThemes": [
+                "반도체",
+                "AI 투자 심리"
+              ],
+              "relatedStocks": [
+                "삼성전자",
+                "SK하이닉스",
+                "삼성전기",
+                "두산에너빌리티"
+              ],
+              "reaction": {
+                "us": "12/4 미국 S&P500 -1.47%, 나스닥 -2.37%(Regards, 12/6 갱신)",
+                "kr": "2026-12-04 마감 기준 위 수치(머니투데이 16:19 보도). 12/7 개장 반응 확인 안 됨"
+              },
+              "causalityNote": "매체 해석",
+              "status": "출처불일치",
+              "eventKey": "2026-1204-krx-sidecar",
+              "factKey": "kospi-5.01pct-kosdaq-5.92pct-sidecar",
+              "checkedAt": "2026-12-07T07:41:13+09:00",
+              "sourceType": "secondary"
+            },
+            {
+              "id": "20261208-kr-schedule",
+              "impactRank": 6,
+              "title": "이번 주 한국 일정: 12/8 국제수지, 12/9 3분기 국민소득 잠정, 12/10 코스피200 선물옵션 동시만기, 12/11 12월 1~10일 수출",
+              "summary": "THE Biz: 12/8 10월 국제수지, 12/9 3분기 국민소득 잠정치, 12/10 코스피200 선물·옵션 동시만기. 아시아경제: 12/11 한국 12월 1~10일 수출. 증권사 코스피 예상 밴드 NH투자 5,000~5,900, LS 5,000~5,800. 12/8 중국 11월 수출, 12/9 중국 PPI·CPI도 일정(아시아경제).",
+              "issuer": "한국은행, 관세청, 한국거래소",
+              "region": "domestic",
+              "announcedAt": "2026-12-06",
+              "publishedAt": "2026-12-06T17:00:00+09:00",
+              "sourceName": "THE Biz",
+              "sourceUrl": "https://www.the-biz.co.kr/news/articleView.html?idxno=732836",
+              "additionalSources": [
+                {
+                  "name": "아시아경제",
+                  "url": "https://view.asiae.co.kr/article/2026120615470146682"
+                }
+              ],
+              "category": "경제지표·만기 일정",
+              "market": "KR",
+              "relatedThemes": [
+                "수출",
+                "파생만기"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "확인 안 됨(일정 재료)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "2026-1208-kr-schedule",
+              "factKey": "kr-week-schedule-1206",
+              "checkedAt": "2026-12-07T07:41:13+09:00",
+              "sourceType": "secondary"
             }
           ]
         }
