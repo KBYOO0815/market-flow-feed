@@ -12,6 +12,9 @@ FOLDER = "14eWlknJsA0JvTGe7gwJ_GI0SVwrjnKsf"
 TEST_DAY = dt.date(2026, 11, 27)
 TEST_IDS = {"09:40": "1HtmN74L5qKOy4oG0enm8wrYgl-eZQj54", "14:50": "1NSq1khBGzVZ1F6-CV1JHW6kWgsha4nOv"}
 SLOTS = {"09:40": "09:30", "15:40": "15:30"}
+# Afternoon analysis begins at 15:41; app-facing edition remains 15:40.
+INPUT_SLOTS = {"09:40": "09:40", "15:40": "15:41"}
+PUBLISH_AFTER = {"09:40": "09:40", "15:40": "15:55"}
 LIVE_FROM = dt.date(2026, 11, 30)
 # Live publication explicitly enabled by owner; public-write input risk remains until sharing is restricted.
 LIVE_ENABLED = True
@@ -47,12 +50,12 @@ def stock(s):
     return {"name": text(s.get("name")), "changeRate": text(s.get("changeRate", s.get("change")))}
 
 def normalize(d, day, slot, now, test=False):
-    if not isinstance(d, dict) or d.get("date") != str(day) or d.get("slot") != slot:
+    if not isinstance(d, dict) or d.get("date") != str(day) or d.get("slot") not in (slot, INPUT_SLOTS[slot]):
         raise ValueError("Wrong date or slot")
     if not test and (day < LIVE_FROM or d.get("testOnly") is not None):
         raise ValueError("Test excluded")
     observed = stamp(d.get("asOf"))
-    if observed.date() != day or observed > now or (not test and not at(day, SLOTS[slot]) <= observed <= at(day, slot)):
+    if observed.date() != day or observed > now or (not test and not at(day, SLOTS[slot]) <= observed <= at(day, PUBLISH_AFTER[slot])):
         raise ValueError("Invalid observation time")
     themes = []
     for t in array(d.get("themes")):
@@ -139,7 +142,7 @@ def folder_ids(name):
 
 def load(day, slot, now):
     candidates = []
-    for fid in folder_ids(filename(day, slot)):
+    for fid in folder_ids(filename(day, INPUT_SLOTS[slot])):
         d = download(fid)
         if isinstance(d, dict) and d.get("testOnly") is True:
             continue
@@ -168,7 +171,7 @@ def main():
         print("Live featured publication disabled pending read-only folder verification")
         return
     day = now.date()
-    if day < LIVE_FROM or now < at(day, args.slot):
+    if day < LIVE_FROM or now < at(day, PUBLISH_AFTER[args.slot]):
         print("Outside eligible publication window")
         return
     feed = json.loads(FEED.read_text(encoding="utf-8"))
