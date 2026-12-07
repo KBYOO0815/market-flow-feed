@@ -16,15 +16,11 @@ TEST_ID = "1lYqAij5KP1nxAvD5rJCXhgxwJsiFdKTE"
 SLOTS = {"08:00": "07:20", "15:20": "15:10"}
 MORNING_ONLY_FROM = dt.date(2026, 12, 5)
 SOURCE_0730_FROM = dt.date(2026, 12, 7)
-AFTERNOON_FROM = dt.date(2026, 12, 8)
-SLOTS["15:55"] = "15:41"
 
 def active_slots(day):
-    return ["08:00", "15:55"] if day >= AFTERNOON_FROM else ["08:00"] if day >= MORNING_ONLY_FROM else ["08:00", "15:20"]
+    return ["08:00"] if day >= MORNING_ONLY_FROM else ["08:00", "15:20"]
 
 def source_slot(day, slot):
-    if day >= AFTERNOON_FROM and slot == '15:55':
-        return '15:41'
     return '07:30' if day >= SOURCE_0730_FROM and slot == '08:00' else slot
 
 def publication_day(day):
@@ -73,7 +69,7 @@ def validate(data, day, slot, now, test=False):
     observed = stamp(data.get("asOf"))
     if observed.date() != day or observed > now:
         raise ValueError("Invalid observation date")
-    if not test and observed < at(day, "07:50" if day < MORNING_ONLY_FROM and slot == "08:00" else SLOTS[slot]):
+    if not test and observed < at(day, "07:50" if day < MORNING_ONLY_FROM and slot == "08:00" else source_slot(day, slot) if modern else SLOTS[slot]):
         raise ValueError("Stale observation")
     ids = set()
     facts = set()
@@ -134,6 +130,8 @@ def session_for(feed, day, slot):
 def merge(feed, day, slot, now, edition=None, failure=None):
     out = copy.deepcopy(feed)
     yesterday = day - dt.timedelta(days=1)
+    if day >= MORNING_ONLY_FROM and yesterday.weekday() == 6:
+        yesterday -= dt.timedelta(days=1)
     out["days"] = [d for d in out["days"] if d["date"] in (str(yesterday), str(day))]
     if edition is not None and not session_for(out, day, slot):
         d = next((d for d in out["days"] if d["date"] == str(day)), None)
@@ -255,11 +253,19 @@ def load_edition(day, slot, now):
     ids = folder_ids(name)
     print(f"Drive matching files: {len(ids)}", flush=True)
     for fid in ids:
-        data = download(fid)
+        try:
+            data = download(fid)
+        except Exception as exc:
+            print("Candidate download failed:", type(exc).__name__, flush=True)
+            continue
         # Exclude explicit test inputs even when they use the production name.
         if isinstance(data, dict) and (data.get("testOnly") is True or data.get("manualRun") is True):
             continue
-        edition = validate(data, day, slot, dt.datetime.now(KST))
+        try:
+            edition = validate(data, day, slot, dt.datetime.now(KST))
+        except ValueError as exc:
+            print("Candidate validation failed:", str(exc), flush=True)
+            continue
         candidates.append((stamp(edition["asOf"]), edition))
     if not candidates:
         raise ValueError("No eligible production file")
@@ -270,7 +276,7 @@ def load_edition(day, slot, now):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--slot", choices=["08:00", "15:55"], default="08:00")
+    parser.add_argument("--slot", choices=["08:00"], default="08:00")
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     now = dt.datetime.now(KST)
