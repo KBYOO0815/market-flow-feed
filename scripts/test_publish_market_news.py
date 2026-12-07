@@ -62,7 +62,7 @@ class NewsTests(unittest.TestCase):
         out = merge(f, DAY, "08:00", NOW, failure="missing")
         self.assertEqual([d["date"] for d in out["days"]], ["2026-11-27"])
         self.assertEqual(out["navigation"]["today"][0]["state"], "failed")
-        self.assertEqual(out["navigation"]["previous"][0]["state"], "missing")
+        self.assertEqual(out["navigation"]["previous"][0]["state"], "published")
 
     def test_modern_morning(self):
         day = dt.date(2026, 12, 8)
