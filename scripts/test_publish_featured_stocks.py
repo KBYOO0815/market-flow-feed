@@ -45,15 +45,12 @@ class Tests(unittest.TestCase):
         self.assertEqual(merge(out, DAY, "09:40", NOW, e), out)
 
     def test_afternoon_window(self):
-        now = dt.datetime(2026, 11, 30, 15, 40, tzinfo=KST)
-        d = dict(BASE, slot="15:40", asOf="2026-11-30T15:30:00+09:00")
-        self.assertEqual(edition(d, DAY, "15:40", now)["slot"], "15:40")
+        now = dt.datetime(2026, 11, 30, 15, 55, tzinfo=KST)
+        d = dict(BASE, slot="15:41", asOf="2026-11-30T15:42:00+09:00")
+        self.assertEqual(edition(d, DAY, "15:55", now)["slot"], "15:55")
         for observed in ("15:29", "15:56"):
             with self.assertRaises(ValueError):
-                normalize(dict(d, asOf=f"2026-11-30T{observed}:00+09:00"), DAY, "15:40", now)
-        f = {"schemaVersion":1,"days":{},"navigation":{"previous":[],"today":[],"next":[]}}
-        out = merge(f, DAY, "15:40", now, edition(d, DAY, "15:40", now))
-        self.assertEqual([r["slot"] for r in out["navigation"]["today"]], ["09:40", "15:40"])
-        d_1541 = dict(d, slot="15:41", asOf="2026-11-30T15:42:00+09:00")
-        at_publish = dt.datetime(2026, 11, 30, 15, 55, tzinfo=KST)
-        self.assertEqual(edition(d_1541, DAY, "15:40", at_publish)["slot"], "15:40")
+                normalize(dict(d, asOf=f"2026-11-30T{observed}:00+09:00"), DAY, "15:55", now)
+        f = {"schemaVersion": 3, "days": {}, "navigation": {"previous": [], "today": [], "next": []}}
+        out = merge(f, DAY, "15:55", now, edition(d, DAY, "15:55", now))
+        self.assertEqual([r["slot"] for r in out["navigation"]["today"]], ["09:40", "15:55"])
