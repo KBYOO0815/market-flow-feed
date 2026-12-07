@@ -1,30 +1,30 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-04T22:35:48+09:00",
+  "updatedAt": "2026-12-07T17:45:22+09:00",
   "navigation": {
     "previous": [
       {
-        "date": "2026-12-03",
+        "date": "2026-12-06",
         "slot": "09:40",
-        "state": "failed",
-        "reason": "Drive 특징주 입력 조회 또는 검증 실패 (FileNotFoundError)"
+        "state": "skipped",
+        "reason": "KRX 휴장일"
       },
       {
-        "date": "2026-12-03",
+        "date": "2026-12-06",
         "slot": "15:40",
-        "state": "failed",
-        "reason": "Drive 특징주 입력 조회 또는 검증 실패 (FileNotFoundError)"
+        "state": "skipped",
+        "reason": "KRX 휴장일"
       }
     ],
     "today": [
       {
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "slot": "09:40",
         "state": "failed",
         "reason": "Drive 특징주 입력 조회 또는 검증 실패 (FileNotFoundError)"
       },
       {
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "slot": "15:40",
         "state": "failed",
         "reason": "Drive 특징주 입력 조회 또는 검증 실패 (FileNotFoundError)"
