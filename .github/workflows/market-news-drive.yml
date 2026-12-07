@@ -4,19 +4,19 @@ on:
     # UTC Sun-Fri 22:50/55 and 23:00 = KST Mon-Sat 07:50/55 and 08:00.
     - cron: '50,55 22 * * 0-5'
     - cron: '0 23 * * 0-5'
-    # KST Mon-Sat 15:55, retries 16:00/05.
-    - cron: '55 6 * * 1-6'
-    - cron: '0,5 7 * * 1-6'
+    # Recovery checks KST 08:15, 08:30, 09:15.
+    - cron: '15,30 23 * * 0-5'
+    - cron: '15 0 * * 1-6'
   workflow_dispatch:
     inputs:
       slot:
         type: choice
-        options: ['08:00', '15:55']
+        options: ['08:00']
         default: '08:00'
       publish:
         description: 'Publish current eligible edition (unchecked = read-only Drive test)'
         type: boolean
-        default: false
+        default: true
   push:
     branches: [main]
     paths:
@@ -65,14 +65,7 @@ jobs:
           MANUAL_SLOT: ${{ inputs.slot }}
         run: |
           set -euo pipefail
-          if [[ "$EVENT" == schedule || "$EVENT" == push ]]; then
-            case "$CRON" in
-              *" 6 "*|*" 7 "*) targets="15:55" ;;
-              *) targets="08:00" ;;
-            esac
-          else
-            targets="$MANUAL_SLOT"
-          fi
+          targets="08:00"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           for attempt in 1 2 3; do
