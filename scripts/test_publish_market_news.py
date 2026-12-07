@@ -64,18 +64,20 @@ class NewsTests(unittest.TestCase):
         self.assertEqual(out["navigation"]["today"][0]["state"], "failed")
         self.assertEqual(out["navigation"]["previous"][0]["state"], "missing")
 
-    def test_new_afternoon(self):
+    def test_modern_morning(self):
         day = dt.date(2026, 12, 8)
-        now = dt.datetime(2026, 12, 8, 15, 55, tzinfo=KST)
-        data = dict(BASE, date=str(day), slot="15:41", asOf="2026-12-08T15:41:00+09:00", testOnly=False, manualRun=False)
-        e = validate(data, day, "15:55", now)
-        self.assertEqual(e["slot"], "15:55")
-        f = merge(FEED, day, "15:55", now, e)
-        self.assertEqual(f["days"][0]["displaySlots"], ["08:00", "15:55"])
-        self.assertEqual(f["navigation"]["today"][1]["state"], "published")
-        self.assertEqual(merge(f, day, "15:55", now, e), f)
+        now = dt.datetime(2026, 12, 8, 8, 10, tzinfo=KST)
+        item = dict(ITEM, publishedAt="2026-12-07", checkedAt="2026-12-08T07:37:00+09:00", status="단일출처")
+        data = dict(BASE, date=str(day), slot="07:30", asOf="2026-12-08T07:39:57+09:00", testOnly=False, manualRun=False, itemCount=1, foreignNews=[item])
+        e = validate(data, day, "08:00", now)
+        self.assertEqual(e["foreignNews"], [item])
+        f = merge(FEED, day, "08:00", now, e)
+        self.assertEqual(f["days"][0]["displaySlots"], ["08:00"])
+        self.assertEqual(len(f["navigation"]["today"]), 1)
+        self.assertEqual(f["navigation"]["today"][0]["state"], "published")
         with self.assertRaises(ValueError):
-            validate(dict(data, asOf="2026-12-08T15:40:00+09:00"), day, "15:55", now)
+            validate(data, day, "15:55", now)
+
 
 if __name__ == "__main__":
     unittest.main()
