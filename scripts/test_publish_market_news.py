@@ -41,7 +41,7 @@ class NewsTests(unittest.TestCase):
             validate(BASE, DAY, "15:20", NOW)
     def test_item(self):
         e = validate(dict(BASE, foreignNews=[ITEM]), DAY, "08:00", NOW)
-        self.assertEqual(e["foreignNews"], [{k:v for k,v in ITEM.items() if k not in ("checkedAt","region","eventKey","factKey")}])
+        self.assertEqual(e["foreignNews"], [ITEM])
         self.assertNotIn("usThemes", e)
         self.assertNotIn("researchStatus", e)
     def test_invalid_item(self):
@@ -62,7 +62,20 @@ class NewsTests(unittest.TestCase):
         out = merge(f, DAY, "08:00", NOW, failure="missing")
         self.assertEqual([d["date"] for d in out["days"]], ["2026-11-27"])
         self.assertEqual(out["navigation"]["today"][0]["state"], "failed")
-        self.assertEqual(out["navigation"]["previous"][0]["state"], "published")
+        self.assertEqual(out["navigation"]["previous"][0]["state"], "missing")
+
+    def test_new_afternoon(self):
+        day = dt.date(2026, 12, 8)
+        now = dt.datetime(2026, 12, 8, 15, 55, tzinfo=KST)
+        data = dict(BASE, date=str(day), slot="15:41", asOf="2026-12-08T15:41:00+09:00", testOnly=False, manualRun=False)
+        e = validate(data, day, "15:55", now)
+        self.assertEqual(e["slot"], "15:55")
+        f = merge(FEED, day, "15:55", now, e)
+        self.assertEqual(f["days"][0]["displaySlots"], ["08:00", "15:55"])
+        self.assertEqual(f["navigation"]["today"][1]["state"], "published")
+        self.assertEqual(merge(f, day, "15:55", now, e), f)
+        with self.assertRaises(ValueError):
+            validate(dict(data, asOf="2026-12-08T15:40:00+09:00"), day, "15:55", now)
 
 if __name__ == "__main__":
     unittest.main()

@@ -16,8 +16,15 @@ TEST_ID = "1lYqAij5KP1nxAvD5rJCXhgxwJsiFdKTE"
 SLOTS = {"08:00": "07:20", "15:20": "15:10"}
 MORNING_ONLY_FROM = dt.date(2026, 12, 5)
 SOURCE_0730_FROM = dt.date(2026, 12, 7)
+AFTERNOON_FROM = dt.date(2026, 12, 8)
+SLOTS["15:55"] = "15:41"
+
+def active_slots(day):
+    return ["08:00", "15:55"] if day >= AFTERNOON_FROM else ["08:00"] if day >= MORNING_ONLY_FROM else ["08:00", "15:20"]
 
 def source_slot(day, slot):
+    if day >= AFTERNOON_FROM and slot == '15:55':
+        return '15:41'
     return '07:30' if day >= SOURCE_0730_FROM and slot == '08:00' else slot
 
 def publication_day(day):
@@ -131,9 +138,9 @@ def merge(feed, day, slot, now, edition=None, failure=None):
     if edition is not None and not session_for(out, day, slot):
         d = next((d for d in out["days"] if d["date"] == str(day)), None)
         if d is None:
-            d = {"date": str(day), "displaySlots": ["08:00"] if day >= MORNING_ONLY_FROM else list(SLOTS), "sessions": []}
+            d = {"date": str(day), "displaySlots": active_slots(day), "sessions": []}
             out["days"].append(d)
-        d["displaySlots"] = ["08:00"] if day >= MORNING_ONLY_FROM else list(SLOTS)
+        d["displaySlots"] = active_slots(day)
         d["sessions"].append(edition)
         d["sessions"].sort(key=lambda s: s["slot"])
     out["days"].sort(key=lambda d: d["date"])
@@ -141,7 +148,7 @@ def merge(feed, day, slot, now, edition=None, failure=None):
     def nav(d):
         if d >= MORNING_ONLY_FROM and not publication_day(d):
             return []
-        slots = (["08:00"] if d >= MORNING_ONLY_FROM else list(SLOTS)) if d >= LIVE_FROM else sorted(s["slot"] for x in out["days"] if x["date"] == str(d) for s in x["sessions"])
+        slots = active_slots(d) if d >= LIVE_FROM else sorted(s["slot"] for x in out["days"] if x["date"] == str(d) for s in x["sessions"])
         rows = []
         for sl in slots:
             row = {"date": str(d), "slot": sl}
@@ -263,7 +270,7 @@ def load_edition(day, slot, now):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--slot", choices=["08:00"], default="08:00")
+    parser.add_argument("--slot", choices=["08:00", "15:55"], default="08:00")
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     now = dt.datetime.now(KST)
@@ -276,8 +283,8 @@ def main():
         validate(data, dt.date(2026, 11, 27), "15:20", now, test=True)
         print("Public folder filename lookup and anonymous JSON download verified; no publication")
         return
-    if args.slot != "08:00" or not publication_day(day):
-        print("No eligible Monday-Saturday morning edition")
+    if args.slot not in active_slots(day) or not publication_day(day):
+        print("No eligible news edition")
         return
     if day < LIVE_FROM or now < release_at(day, args.slot):
         print("Outside eligible publication date/time")
