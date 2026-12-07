@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-07T08:49:34.619Z",
+  "updatedAt": "2026-12-07T17:54:37+09:00",
   "navigation": {
     "previous": [
       {
@@ -11,7 +11,7 @@
       },
       {
         "date": "2026-12-06",
-        "slot": "15:40",
+        "slot": "15:55",
         "state": "skipped",
         "reason": "KRX 휴장일"
       }
