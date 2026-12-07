@@ -55,17 +55,14 @@ def timestamp(value):
 
 
 def market_session(day, region):
-    # A US morning edition is scheduled Mon-Sat KST, even on US holidays.
-    # marketDate is the latest completed US regular session, not the report date.
-    if region == "us" and day.weekday() == 6:
-        return None, None
+    # Publish only a new US session from the previous local date.
     target = day - timedelta(days=1) if region == "us" else day
     cal = xc.get_calendar("XNYS" if region == "us" else "XKRX",
                           start=str(target - timedelta(days=31)),
                           end=str(target + timedelta(days=14)))
-    if region == "kr" and not cal.is_session(str(target)):
+    if not cal.is_session(str(target)):
         return None, None
-    market = cal.date_to_session(str(target), direction="previous") if region == "us" else str(target)
+    market = str(target)
     close = cal.session_close(market).to_pydatetime().astimezone(KST)
     return date.fromisoformat(str(market)[:10]), close
 
@@ -214,7 +211,7 @@ def rebuild(feed, now, effective, region=None, state=None, reason=None):
             if slot in existing.get(str(day), {}):
                 entry["state"] = "published"
             elif session(day, r) is None:
-                entry.update(state="skipped", reason="일요일 미국 시황 미발행" if r == "us" else "해당 시장 정규장 휴장")
+                entry.update(state="skipped", reason="신규 미국 정규장 마감 없음" if r == "us" else "해당 시장 정규장 휴장")
             elif day == today and now < datetime.combine(day, time.fromisoformat(slot), KST):
                 entry["state"] = "scheduled"
             elif day == today and r == region and state:

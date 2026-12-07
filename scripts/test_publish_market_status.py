@@ -21,9 +21,9 @@ def feed():
 
 class TestPublisher(unittest.TestCase):
     def test_holiday_and_early_close(self):
-        self.assertEqual(market_day(date(2026,11,27),"us"),date(2026,11,25))
+        self.assertIsNone(market_day(date(2026,11,27),"us"))
         self.assertIsNone(session(date(2026,11,29),"us"))
-        self.assertEqual(market_day(date(2026,11,30),"us"),date(2026,11,27))
+        self.assertIsNone(market_day(date(2026,11,30),"us"))
         self.assertEqual(session(date(2026,11,28),"us").hour,3)
         self.assertIsNotNone(session(date(2026,11,27),"kr"))
         self.assertIsNone(session(date(2026,11,28),"kr"))
@@ -102,30 +102,20 @@ class TestPublisher(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"stale"):
             eligible(p,"kr",datetime(2026,11,30,15,41,tzinfo=KST))
 
-    def test_us_monday_and_holiday_publish(self):
-        for day, market in (("2026-11-30","2026-11-27"), ("2026-12-26","2026-12-24")):
-            with self.subTest(day=day):
-                p = payload(day,market)
-                now = datetime.fromisoformat(day+"T07:11:00+09:00")
-                f = feed()
-                process(f,"us",now,DRIVE_IDS["us"],lambda _: p)
-                e = f["days"][0]["editions"]["07:11"]
-                self.assertEqual(e["marketDate"],market)
-                self.assertEqual(e["content"],p["content"])
-                self.assertEqual(f["navigation"]["today"][0]["state"],"published")
-                self.assertIn(market,e["display"]["badges"][0])
-                stale = copy.deepcopy(p)
-                stale["asOf"] = market+"T23:59:00+09:00"
-                with self.assertRaises(ValueError):
-                    eligible(stale,"us",now)
+    def test_us_monday_and_holiday_skip(self):
+        for day in ("2026-11-30", "2026-12-26", "2026-12-07"):
+            f = feed()
+            process(f,"us",datetime.fromisoformat(day+"T07:11:00+09:00"),"fixture",
+                    lambda _: self.fail("No new US session must not download"))
+            self.assertEqual(f["navigation"]["today"][0]["state"],"skipped")
+            self.assertEqual(f["days"],[])
 
     def test_us_wrong_market_date_and_stale_report(self):
-        now = datetime(2026,11,30,7,11,tzinfo=KST)
+        now = datetime(2026,12,1,7,11,tzinfo=KST)
         with self.assertRaisesRegex(ValueError,"marketDate"):
-            eligible(payload("2026-11-30","2026-11-29"),"us",now)
+            eligible(payload("2026-12-01","2026-11-29"),"us",now)
         with self.assertRaisesRegex(ValueError,"stale"):
             eligible(payload(),"us",now)
-
 
     def test_dated_lookup(self):
         now = datetime(2026,11,28,7,11,tzinfo=KST)
