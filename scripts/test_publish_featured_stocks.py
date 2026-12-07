@@ -48,9 +48,12 @@ class Tests(unittest.TestCase):
         now = dt.datetime(2026, 11, 30, 15, 40, tzinfo=KST)
         d = dict(BASE, slot="15:40", asOf="2026-11-30T15:30:00+09:00")
         self.assertEqual(edition(d, DAY, "15:40", now)["slot"], "15:40")
-        for observed in ("15:29", "15:41"):
+        for observed in ("15:29", "15:56"):
             with self.assertRaises(ValueError):
                 normalize(dict(d, asOf=f"2026-11-30T{observed}:00+09:00"), DAY, "15:40", now)
         f = {"schemaVersion":1,"days":{},"navigation":{"previous":[],"today":[],"next":[]}}
         out = merge(f, DAY, "15:40", now, edition(d, DAY, "15:40", now))
         self.assertEqual([r["slot"] for r in out["navigation"]["today"]], ["09:40", "15:40"])
+        d_1541 = dict(d, slot="15:41", asOf="2026-11-30T15:42:00+09:00")
+        at_publish = dt.datetime(2026, 11, 30, 15, 55, tzinfo=KST)
+        self.assertEqual(edition(d_1541, DAY, "15:40", at_publish)["slot"], "15:40")
