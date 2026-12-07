@@ -1,32 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T17:35:25+09:00",
+  "updatedAt": "2026-12-08T07:53:36+09:00",
   "navigation": {
     "previous": [
       {
-        "date": "2026-12-06",
-        "slot": "07:11",
-        "state": "skipped",
-        "reason": "일요일 미국 시황 미발행"
-      },
-      {
-        "date": "2026-12-06",
-        "slot": "15:41",
-        "state": "skipped",
-        "reason": "해당 시장 정규장 휴장"
-      }
-    ],
-    "today": [
-      {
         "date": "2026-12-07",
         "slot": "07:11",
-        "state": "failed",
-        "reason": "입력 조회 또는 검증 실패"
+        "state": "skipped",
+        "reason": "신규 미국 정규장 마감 없음"
       },
       {
         "date": "2026-12-07",
         "slot": "15:41",
         "state": "published"
+      }
+    ],
+    "today": [
+      {
+        "date": "2026-12-08",
+        "slot": "07:11",
+        "state": "published"
+      },
+      {
+        "date": "2026-12-08",
+        "slot": "15:41",
+        "state": "scheduled"
       }
     ],
     "next": []
@@ -235,6 +233,205 @@
             {
               "name": "연합인포맥스 마감 및 주요 일정",
               "url": "https://en.infomaxai.com/news/articleView.html?idxno=151918"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "editions": {
+        "07:11": {
+          "date": "2026-12-08",
+          "slot": "07:11",
+          "marketDate": "2026-12-07",
+          "asOf": "2026-12-08T06:51:17+09:00",
+          "publishedAt": "2026-12-08T07:53:32+09:00",
+          "content": [
+            {
+              "type": "text",
+              "title": "미국 마감 시황",
+              "value": "미국 12월 7일 정규장은 한국시간 12월 8일 06:00 종료. AP 마감 보도 기준 기술주 중심 하락과 소형주 약세가 나타났다. 거래소 원시 종가 및 업종별 확정 등락률은 별도 검증하지 못했다."
+            },
+            {
+              "type": "table",
+              "title": "주요 지수 종가 (AP 보도)",
+              "columns": [
+                "지수",
+                "종가",
+                "등락률(%)"
+              ],
+              "rows": [
+                [
+                  "S&P 500",
+                  7222.54,
+                  -1.0
+                ],
+                [
+                  "다우",
+                  50420.61,
+                  -0.7
+                ],
+                [
+                  "나스닥 종합",
+                  23826.04,
+                  -1.5
+                ],
+                [
+                  "러셀 2000",
+                  2725.26,
+                  -1.7
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "title": "시장 재료",
+              "value": "AP는 엔비디아의 분기 보고서 제출 지연과 테슬라·스페이스X 합병 논의 종료를 주요 하락 재료로 보도했다. Financial Express 보도에서는 엔비디아 -5.89%, 테슬라 -11.92%, 코어위브 약 -6%가 관측됐으나 확정 종가 등락률로 검증되지 않아 장중 참고치로만 분류한다. 코어위브 증권 발행 관련 보도도 확인됐다. 개별 기업 공시 원문은 미검증."
+            },
+            {
+              "type": "table",
+              "title": "한국 관련 종목 및 사업 연관성",
+              "columns": [
+                "종목",
+                "연관성",
+                "영향 경로"
+              ],
+              "rows": [
+                [
+                  "SK하이닉스",
+                  "직접 사업 연관",
+                  "AI 가속기용 HBM 공급 사업; 엔비디아 보고서 지연 자체가 주문 감소를 의미하지 않음"
+                ],
+                [
+                  "삼성전자",
+                  "간접",
+                  "HBM 및 서버 메모리 업황과 AI 투자 심리"
+                ],
+                [
+                  "한미반도체",
+                  "간접",
+                  "HBM 적층용 본딩 장비 수요"
+                ],
+                [
+                  "LG에너지솔루션",
+                  "간접",
+                  "전기차 배터리 사업 및 테슬라 투자심리; 합병 논의 종료에 따른 수주 변화 미확인"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "value": "한국 종목의 신규 수주·실적 변화는 확인되지 않았다."
+            },
+            {
+              "type": "text",
+              "title": "G7 정상 중요 발언",
+              "value": "이번 조회에서 당일 시장에 영향을 준 신규 정상 발언을 확인하지 못했다. 발언 부재를 의미하지 않는다."
+            },
+            {
+              "type": "text",
+              "title": "빅테크 수장 중요 발언",
+              "value": "이번 조회에서 당일 신규 개인 발언을 확인하지 못했다. 기업 관련 보도를 경영진 개인 발언으로 간주하지 않았다."
+            },
+            {
+              "type": "link",
+              "label": "AP 12월 7일 미국 지수 마감",
+              "url": "https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b"
+            },
+            {
+              "type": "link",
+              "label": "NYSE 거래시간 및 휴장일",
+              "url": "https://www.nyse.com/trade/hours-calendars"
+            },
+            {
+              "type": "link",
+              "label": "Financial Express 시장 동향",
+              "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-nikkei-kospi-nasdaq-us-markets-asia-gold-silver-rate-crude-oil-dow-rupee-dollar-stock-market-updates-3-4403043/"
+            },
+            {
+              "type": "link",
+              "label": "STL News 장중 코어위브 보도",
+              "url": "https://www.stl.news/stock-market-today-update-december-7-2026-1230-pm-et/"
+            }
+          ],
+          "display": {
+            "headline": "미국 시황",
+            "badges": [
+              "최근 미국 정규장: 2026-12-07"
+            ],
+            "observedAt": "2026-12-08T06:51:17+09:00",
+            "sections": [
+              {
+                "id": "content-0",
+                "title": "미국 마감 시황",
+                "kind": "text",
+                "text": "미국 12월 7일 정규장은 한국시간 12월 8일 06:00 종료. AP 마감 보도 기준 기술주 중심 하락과 소형주 약세가 나타났다. 거래소 원시 종가 및 업종별 확정 등락률은 별도 검증하지 못했다."
+              },
+              {
+                "id": "content-1",
+                "title": "주요 지수 종가 (AP 보도)",
+                "kind": "bullets",
+                "items": [
+                  "지수: S&P 500 | 종가: 7222.54 | 등락률(%): -1.0",
+                  "지수: 다우 | 종가: 50420.61 | 등락률(%): -0.7",
+                  "지수: 나스닥 종합 | 종가: 23826.04 | 등락률(%): -1.5",
+                  "지수: 러셀 2000 | 종가: 2725.26 | 등락률(%): -1.7"
+                ]
+              },
+              {
+                "id": "content-2",
+                "title": "시장 재료",
+                "kind": "text",
+                "text": "AP는 엔비디아의 분기 보고서 제출 지연과 테슬라·스페이스X 합병 논의 종료를 주요 하락 재료로 보도했다. Financial Express 보도에서는 엔비디아 -5.89%, 테슬라 -11.92%, 코어위브 약 -6%가 관측됐으나 확정 종가 등락률로 검증되지 않아 장중 참고치로만 분류한다. 코어위브 증권 발행 관련 보도도 확인됐다. 개별 기업 공시 원문은 미검증."
+              },
+              {
+                "id": "content-3",
+                "title": "한국 관련 종목 및 사업 연관성",
+                "kind": "bullets",
+                "items": [
+                  "종목: SK하이닉스 | 연관성: 직접 사업 연관 | 영향 경로: AI 가속기용 HBM 공급 사업; 엔비디아 보고서 지연 자체가 주문 감소를 의미하지 않음",
+                  "종목: 삼성전자 | 연관성: 간접 | 영향 경로: HBM 및 서버 메모리 업황과 AI 투자 심리",
+                  "종목: 한미반도체 | 연관성: 간접 | 영향 경로: HBM 적층용 본딩 장비 수요",
+                  "종목: LG에너지솔루션 | 연관성: 간접 | 영향 경로: 전기차 배터리 사업 및 테슬라 투자심리; 합병 논의 종료에 따른 수주 변화 미확인"
+                ]
+              },
+              {
+                "id": "content-4",
+                "title": "",
+                "kind": "text",
+                "text": "한국 종목의 신규 수주·실적 변화는 확인되지 않았다."
+              },
+              {
+                "id": "content-5",
+                "title": "G7 정상 중요 발언",
+                "kind": "text",
+                "text": "이번 조회에서 당일 시장에 영향을 준 신규 정상 발언을 확인하지 못했다. 발언 부재를 의미하지 않는다."
+              },
+              {
+                "id": "content-6",
+                "title": "빅테크 수장 중요 발언",
+                "kind": "text",
+                "text": "이번 조회에서 당일 신규 개인 발언을 확인하지 못했다. 기업 관련 보도를 경영진 개인 발언으로 간주하지 않았다."
+              }
+            ]
+          },
+          "sources": [
+            {
+              "name": "AP 12월 7일 미국 지수 마감",
+              "url": "https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b"
+            },
+            {
+              "name": "NYSE 거래시간 및 휴장일",
+              "url": "https://www.nyse.com/trade/hours-calendars"
+            },
+            {
+              "name": "Financial Express 시장 동향",
+              "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-nikkei-kospi-nasdaq-us-markets-asia-gold-silver-rate-crude-oil-dow-rupee-dollar-stock-market-updates-3-4403043/"
+            },
+            {
+              "name": "STL News 장중 코어위브 보도",
+              "url": "https://www.stl.news/stock-market-today-update-december-7-2026-1230-pm-et/"
             }
           ]
         }
