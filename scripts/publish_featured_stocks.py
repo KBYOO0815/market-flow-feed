@@ -11,10 +11,10 @@ from publish_market_news import KST, LIMIT, stamp, at, public_read, matching_ids
 FOLDER = "14eWlknJsA0JvTGe7gwJ_GI0SVwrjnKsf"
 TEST_DAY = dt.date(2026, 11, 27)
 TEST_IDS = {"09:40": "1HtmN74L5qKOy4oG0enm8wrYgl-eZQj54", "14:50": "1NSq1khBGzVZ1F6-CV1JHW6kWgsha4nOv"}
-SLOTS = {"09:40": "09:30", "15:40": "15:30"}
-# Afternoon analysis begins at 15:41; app-facing edition remains 15:40.
-INPUT_SLOTS = {"09:40": "09:40", "15:40": "15:41"}
-PUBLISH_AFTER = {"09:40": "09:40", "15:40": "15:55"}
+SLOTS = {"09:40": "09:30", "15:55": "15:30"}
+# Afternoon analysis begins at 15:41; app-facing edition is 15:55.
+INPUT_SLOTS = {"09:40": "09:40", "15:55": "15:41"}
+PUBLISH_AFTER = {"09:40": "09:40", "15:55": "15:55"}
 LIVE_FROM = dt.date(2026, 11, 30)
 # Live publication explicitly enabled by owner; public-write input risk remains until sharing is restricted.
 LIVE_ENABLED = True
