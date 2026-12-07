@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-07T17:45:22+09:00",
+  "updatedAt": "2026-12-07T08:49:34.619Z",
   "navigation": {
     "previous": [
       {
@@ -26,11 +26,282 @@
       {
         "date": "2026-12-07",
         "slot": "15:40",
-        "state": "failed",
-        "reason": "Drive 특징주 입력 조회 또는 검증 실패 (FileNotFoundError)"
+        "state": "published"
       }
     ],
     "next": []
   },
-  "days": {}
+  "days": {
+    "2026-12-07": {
+      "date": "2026-12-07",
+      "editions": {
+        "15:40": {
+          "schemaVersion": 3,
+          "date": "2026-12-07",
+          "slot": "15:40",
+          "asOf": "2026-12-07T15:30:00+09:00",
+          "publishedAt": "2026-12-07T08:49:34.618Z",
+          "analysis": {
+            "marketSummary": "2026-12-07 한국 정규장 마감: 사이버보안·전자서명·양자암호 관련주 강세. 2차 자료 기준 수치이며 거래대금은 억원 단위 반올림. 개별 수치 및 재료는 추가 교차검증 필요.",
+            "themes": [
+              {
+                "name": "사이버보안·네트워크보안",
+                "reason": "국내 기업·금융권 해킹 및 개인정보 유출 사고에 따른 보안 투자 확대 기대",
+                "stocks": [
+                  {
+                    "name": "파이오링크",
+                    "changeRate": "30.00%",
+                    "tradingValueEokKRW": 258
+                  },
+                  {
+                    "name": "지니언스",
+                    "changeRate": "29.96%",
+                    "tradingValueEokKRW": 3760
+                  },
+                  {
+                    "name": "이글루",
+                    "changeRate": "29.93%",
+                    "tradingValueEokKRW": 351
+                  },
+                  {
+                    "name": "윈스테크넷",
+                    "changeRate": "27.97%",
+                    "tradingValueEokKRW": 493
+                  },
+                  {
+                    "name": "안랩",
+                    "changeRate": "15.81%",
+                    "tradingValueEokKRW": 2639
+                  },
+                  {
+                    "name": "샌즈랩",
+                    "changeRate": "12.48%",
+                    "tradingValueEokKRW": 329
+                  },
+                  {
+                    "name": "엑스게이트",
+                    "changeRate": "7.26%",
+                    "tradingValueEokKRW": 3907
+                  }
+                ],
+                "sources": [
+                  "https://kostock.taif.kr/brief/2026-12-07",
+                  "https://www.stocksquare.co.kr/blog/2026-12-07",
+                  "https://biz.chosun.com/stock/stock_general/2026/12/07/XLUP5WOWJVGIDICOFIEULPNVTI/",
+                  "https://alphasquare.co.kr/home/market-summary?code=226320"
+                ]
+              },
+              {
+                "name": "전자서명·인증·양자암호",
+                "reason": "인증·암호 체계 강화 및 양자내성암호 전환 기대. 신규 수주 확정은 확인되지 않음",
+                "stocks": [
+                  {
+                    "name": "한국정보인증",
+                    "changeRate": "29.93%",
+                    "tradingValueEokKRW": 2856
+                  },
+                  {
+                    "name": "아톤",
+                    "changeRate": "29.89%",
+                    "tradingValueEokKRW": 2369
+                  },
+                  {
+                    "name": "한국전자인증",
+                    "changeRate": "27.97%",
+                    "tradingValueEokKRW": 1050
+                  },
+                  {
+                    "name": "한컴위드",
+                    "changeRate": "24.24%",
+                    "tradingValueEokKRW": 2416
+                  },
+                  {
+                    "name": "라온시큐어",
+                    "changeRate": "19.38%",
+                    "tradingValueEokKRW": 799
+                  },
+                  {
+                    "name": "케이씨에스",
+                    "changeRate": "19.10%",
+                    "tradingValueEokKRW": 1090
+                  },
+                  {
+                    "name": "케이사인",
+                    "changeRate": "16.95%",
+                    "tradingValueEokKRW": 219
+                  },
+                  {
+                    "name": "드림시큐리티",
+                    "changeRate": "5.42%",
+                    "tradingValueEokKRW": 814
+                  }
+                ],
+                "sources": [
+                  "https://kostock.taif.kr/brief/2026-12-07",
+                  "https://www.stocksquare.co.kr/blog/2026-12-07",
+                  "https://biz.chosun.com/stock/stock_general/2026/12/07/XLUP5WOWJVGIDICOFIEULPNVTI/",
+                  "https://alphasquare.co.kr/home/market-summary?code=226320"
+                ]
+              },
+              {
+                "name": "지주·기타금융",
+                "reason": "업종 동반 상승 확인. 공통 당일 상승 재료는 미확인",
+                "stocks": [
+                  {
+                    "name": "하림지주",
+                    "changeRate": "14.49%",
+                    "tradingValueEokKRW": 302
+                  },
+                  {
+                    "name": "롯데지주",
+                    "changeRate": "13.45%",
+                    "tradingValueEokKRW": 184
+                  },
+                  {
+                    "name": "HD현대",
+                    "changeRate": "11.77%",
+                    "tradingValueEokKRW": 628
+                  },
+                  {
+                    "name": "GS",
+                    "changeRate": "11.25%",
+                    "tradingValueEokKRW": 790
+                  },
+                  {
+                    "name": "CJ",
+                    "changeRate": "9.38%",
+                    "tradingValueEokKRW": 364
+                  }
+                ],
+                "sources": [
+                  "https://kostock.taif.kr/brief/2026-12-07",
+                  "https://www.stocksquare.co.kr/blog/2026-12-07",
+                  "https://biz.chosun.com/stock/stock_general/2026/12/07/XLUP5WOWJVGIDICOFIEULPNVTI/",
+                  "https://alphasquare.co.kr/home/market-summary?code=226320"
+                ]
+              },
+              {
+                "name": "광통신·통신장비",
+                "reason": "통신장비 관련 종목 동반 상승. 동일 신규 재료 미확인",
+                "stocks": [
+                  {
+                    "name": "코위버",
+                    "changeRate": "12.79%",
+                    "tradingValueEokKRW": 442
+                  },
+                  {
+                    "name": "대한광통신",
+                    "changeRate": "8.01%",
+                    "tradingValueEokKRW": 935
+                  },
+                  {
+                    "name": "한국첨단소재",
+                    "changeRate": "6.49%",
+                    "tradingValueEokKRW": 165
+                  },
+                  {
+                    "name": "우리넷",
+                    "changeRate": "6.24%",
+                    "tradingValueEokKRW": 424
+                  }
+                ],
+                "sources": [
+                  "https://kostock.taif.kr/brief/2026-12-07",
+                  "https://www.stocksquare.co.kr/blog/2026-12-07",
+                  "https://biz.chosun.com/stock/stock_general/2026/12/07/XLUP5WOWJVGIDICOFIEULPNVTI/",
+                  "https://alphasquare.co.kr/home/market-summary?code=226320"
+                ]
+              }
+            ],
+            "individualStocks": [
+              {
+                "name": "덱스터",
+                "changeRate": "미확인",
+                "reason": "신과함께 극장용 애니메이션 중국 리메이크 추진 보도. 정확한 종가 등락률·거래대금 미확인",
+                "sources": [
+                  "https://www.stocksquare.co.kr/blog/2026-12-07"
+                ]
+              }
+            ],
+            "outlook": "보안 테마의 후속 공시와 거래대금 유지 여부 관찰. 공통 재료 미확인 테마는 단순 동반 상승으로 분류."
+          },
+          "stocks": [],
+          "themes": [
+            {
+              "id": "summary",
+              "name": "시장 핵심 요약",
+              "stockCodes": [],
+              "reason": {
+                "summary": "2026-12-07 한국 정규장 마감: 사이버보안·전자서명·양자암호 관련주 강세. 2차 자료 기준 수치이며 거래대금은 억원 단위 반올림. 개별 수치 및 재료는 추가 교차검증 필요.",
+                "causality": "source_attributed"
+              }
+            },
+            {
+              "id": "theme-1",
+              "name": "사이버보안·네트워크보안",
+              "stockCodes": [],
+              "reason": {
+                "summary": "국내 기업·금융권 해킹 및 개인정보 유출 사고에 따른 보안 투자 확대 기대\n\n파이오링크 +30.00% · 258억원\n지니언스 +29.96% · 3760억원\n이글루 +29.93% · 351억원\n윈스테크넷 +27.97% · 493억원\n안랩 +15.81% · 2639억원\n샌즈랩 +12.48% · 329억원\n엑스게이트 +7.26% · 3907억원",
+                "causality": "source_attributed",
+                "sourceUrl": "https://kostock.taif.kr/brief/2026-12-07"
+              }
+            },
+            {
+              "id": "theme-2",
+              "name": "전자서명·인증·양자암호",
+              "stockCodes": [],
+              "reason": {
+                "summary": "인증·암호 체계 강화 및 양자내성암호 전환 기대. 신규 수주 확정은 확인되지 않음\n\n한국정보인증 +29.93% · 2856억원\n아톤 +29.89% · 2369억원\n한국전자인증 +27.97% · 1050억원\n한컴위드 +24.24% · 2416억원\n라온시큐어 +19.38% · 799억원\n케이씨에스 +19.10% · 1090억원\n케이사인 +16.95% · 219억원\n드림시큐리티 +5.42% · 814억원",
+                "causality": "source_attributed",
+                "sourceUrl": "https://kostock.taif.kr/brief/2026-12-07"
+              }
+            },
+            {
+              "id": "theme-3",
+              "name": "지주·기타금융",
+              "stockCodes": [],
+              "reason": {
+                "summary": "업종 동반 상승 확인. 공통 당일 상승 재료는 미확인\n\n하림지주 +14.49% · 302억원\n롯데지주 +13.45% · 184억원\nHD현대 +11.77% · 628억원\nGS +11.25% · 790억원\nCJ +9.38% · 364억원",
+                "causality": "source_attributed",
+                "sourceUrl": "https://kostock.taif.kr/brief/2026-12-07"
+              }
+            },
+            {
+              "id": "theme-4",
+              "name": "광통신·통신장비",
+              "stockCodes": [],
+              "reason": {
+                "summary": "통신장비 관련 종목 동반 상승. 동일 신규 재료 미확인\n\n코위버 +12.79% · 442억원\n대한광통신 +8.01% · 935억원\n한국첨단소재 +6.49% · 165억원\n우리넷 +6.24% · 424억원",
+                "causality": "source_attributed",
+                "sourceUrl": "https://kostock.taif.kr/brief/2026-12-07"
+              }
+            },
+            {
+              "id": "individual-1",
+              "name": "개별 특징주 · 덱스터",
+              "stockCodes": [],
+              "reason": {
+                "summary": "신과함께 극장용 애니메이션 중국 리메이크 추진 보도. 정확한 종가 등락률·거래대금 미확인",
+                "causality": "source_attributed",
+                "sourceUrl": "https://www.stocksquare.co.kr/blog/2026-12-07"
+              }
+            },
+            {
+              "id": "outlook",
+              "name": "시장 핵심 관전 포인트",
+              "stockCodes": [],
+              "reason": {
+                "summary": "보안 테마의 후속 공시와 거래대금 유지 여부 관찰. 공통 재료 미확인 테마는 단순 동반 상승으로 분류.",
+                "causality": "source_attributed"
+              }
+            }
+          ],
+          "individualStocks": [],
+          "sourceAnalysisSlot": "15:41",
+          "publicationMethod": "manual",
+          "verificationNote": "입력 자료 기반 수동 발행. 원본 웹 출처별 종목 수치는 추가 교차검증 필요."
+        }
+      }
+    }
+  }
 }
