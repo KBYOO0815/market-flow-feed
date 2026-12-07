@@ -8,7 +8,7 @@ on:
     inputs:
       slot:
         type: choice
-        options: ['09:40', '15:40']
+        options: ['09:40', '15:55']
         default: '09:40'
       publish:
         description: 'Publish current eligible edition (unchecked = read-only Drive test)'
@@ -64,7 +64,7 @@ jobs:
           set -euo pipefail
           if [[ "$EVENT" == schedule ]]; then
             if [[ "$CRON" == "55 6 * * 1-5" ]]; then
-              targets="15:40"
+              targets="15:55"
             else
               targets="09:40"
             fi
