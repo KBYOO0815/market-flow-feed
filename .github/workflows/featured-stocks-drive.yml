@@ -1,15 +1,14 @@
 name: Featured stocks from Google Drive
 on:
   schedule:
-    # KST 09:40/45/50 morning; afternoon publish attempt at 15:55 (06:55 UTC).
-    - cron: '40,45,50 0 * * 1-5'
+    # Afternoon only: 15:55 KST (06:55 UTC).
     - cron: '55 6 * * 1-5'
   workflow_dispatch:
     inputs:
       slot:
         type: choice
-        options: ['09:40', '15:55']
-        default: '09:40'
+        options: ['15:55']
+        default: '15:55'
       publish:
         description: 'Publish current eligible edition (unchecked = unit tests only)'
         type: boolean
@@ -59,15 +58,7 @@ jobs:
           MANUAL_SLOT: ${{ inputs.slot }}
         run: |
           set -euo pipefail
-          if [[ "$EVENT" == schedule ]]; then
-            if [[ "$CRON" == "55 6 * * 1-5" ]]; then
-              targets="15:55"
-            else
-              targets="09:40"
-            fi
-          else
-            targets="$MANUAL_SLOT"
-          fi
+          targets="15:55"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           for attempt in 1 2 3; do
