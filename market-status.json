@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T05:22:05+09:00",
+  "updatedAt": "2026-12-09T07:31:00+09:00",
   "navigation": {
     "previous": [
       {
@@ -18,7 +18,7 @@
       {
         "date": "2026-12-09",
         "slot": "07:11",
-        "state": "scheduled"
+        "state": "published"
       },
       {
         "date": "2026-12-09",
@@ -341,6 +341,194 @@
             {
               "name": "하나증권 12월 8일 장전 자료",
               "url": "https://file.hanaw.com/download/research/FileServer/WEB/info/daily/2026/12/08/HGE1208.pdf#page=1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "editions": {
+        "07:11": {
+          "date": "2026-12-09",
+          "slot": "07:11",
+          "marketDate": "2026-12-08",
+          "asOf": "2026-12-09T06:51:17+09:00",
+          "content": [
+            {
+              "type": "text",
+              "title": "미국 마감 시황",
+              "value": "12월 8일 미국 정규장은 한국시간 9일 06:00 종료. 기술주 반등으로 주요 지수 상승. Reuters와 AP의 마감 수치가 소폭 달라 아래는 Reuters 보도 기준이며 거래소 확정치는 미검증."
+            },
+            {
+              "type": "table",
+              "title": "주요 지수 마감 보도",
+              "columns": [
+                "지수",
+                "Reuters 종가",
+                "등락률(%)",
+                "AP 종가"
+              ],
+              "rows": [
+                [
+                  "S&P 500",
+                  7255.63,
+                  0.47,
+                  7257.08
+                ],
+                [
+                  "다우",
+                  50734.02,
+                  0.62,
+                  50738.8
+                ],
+                [
+                  "나스닥 종합",
+                  24028.19,
+                  0.85,
+                  24026.1
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "title": "시장 재료",
+              "value": "마이크로소프트·애플 등 대형 기술주 반등. AP는 AMD·마이크론·엔비디아 약세를 보도했다. 테슬라는 합병 논의 종료와 투자의견 하향 부담. 개별 종목 확정 등락률 및 업종별 수치는 미확인. 12월 9일 FOMC에서 25bp 인상 전망이 보도됐으나 결정 전이다. 10일 소비자물가 발표도 예정돼 있다."
+            },
+            {
+              "type": "table",
+              "title": "관련 한국 종목",
+              "columns": [
+                "종목",
+                "연관성",
+                "사업 영향 경로"
+              ],
+              "rows": [
+                [
+                  "SK하이닉스",
+                  "직접 사업 연관",
+                  "AI 가속기용 HBM 및 서버 메모리"
+                ],
+                [
+                  "삼성전자",
+                  "간접",
+                  "메모리 업황 및 데이터센터 투자"
+                ],
+                [
+                  "한미반도체",
+                  "간접",
+                  "HBM 본딩 장비 수요"
+                ],
+                [
+                  "LG에너지솔루션",
+                  "간접",
+                  "전기차 배터리 사업 및 테슬라 투자심리"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "value": "한국 기업의 신규 수주 및 실적 효과는 미확인. 미국 기술주 반등을 국내 반도체 전반의 상승으로 단정할 수 없다."
+            },
+            {
+              "type": "text",
+              "title": "G7 정상 중요 발언",
+              "value": "이번 검색에서 당일 신규 중요 발언은 확인하지 못했다."
+            },
+            {
+              "type": "text",
+              "title": "빅테크 수장 중요 발언",
+              "value": "당일 신규 개인 발언 미확인. 젠슨 황의 의회 출석 예정 보도는 발언 자체가 아니다."
+            },
+            {
+              "type": "link",
+              "label": "Reuters 12월 8일 마감",
+              "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+            },
+            {
+              "type": "link",
+              "label": "AP 12월 8일 마감",
+              "url": "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50"
+            },
+            {
+              "type": "link",
+              "label": "NYSE 거래 달력",
+              "url": "https://www.nyse.com/trade/hours-calendars"
+            }
+          ],
+          "publishedAt": "2026-12-09T07:31:00+09:00",
+          "display": {
+            "headline": "미국 시황",
+            "badges": [
+              "최근 미국 정규장: 2026-12-08"
+            ],
+            "observedAt": "2026-12-09T06:51:17+09:00",
+            "sections": [
+              {
+                "id": "content-0",
+                "title": "미국 마감 시황",
+                "kind": "text",
+                "text": "12월 8일 미국 정규장은 한국시간 9일 06:00 종료. 기술주 반등으로 주요 지수 상승. Reuters와 AP의 마감 수치가 소폭 달라 아래는 Reuters 보도 기준이며 거래소 확정치는 미검증."
+              },
+              {
+                "id": "content-1",
+                "title": "주요 지수 마감 보도",
+                "kind": "bullets",
+                "items": [
+                  "지수: S&P 500 | Reuters 종가: 7255.63 | 등락률(%): 0.47 | AP 종가: 7257.08",
+                  "지수: 다우 | Reuters 종가: 50734.02 | 등락률(%): 0.62 | AP 종가: 50738.8",
+                  "지수: 나스닥 종합 | Reuters 종가: 24028.19 | 등락률(%): 0.85 | AP 종가: 24026.1"
+                ]
+              },
+              {
+                "id": "content-2",
+                "title": "시장 재료",
+                "kind": "text",
+                "text": "마이크로소프트·애플 등 대형 기술주 반등. AP는 AMD·마이크론·엔비디아 약세를 보도했다. 테슬라는 합병 논의 종료와 투자의견 하향 부담. 개별 종목 확정 등락률 및 업종별 수치는 미확인. 12월 9일 FOMC에서 25bp 인상 전망이 보도됐으나 결정 전이다. 10일 소비자물가 발표도 예정돼 있다."
+              },
+              {
+                "id": "content-3",
+                "title": "관련 한국 종목",
+                "kind": "bullets",
+                "items": [
+                  "종목: SK하이닉스 | 연관성: 직접 사업 연관 | 사업 영향 경로: AI 가속기용 HBM 및 서버 메모리",
+                  "종목: 삼성전자 | 연관성: 간접 | 사업 영향 경로: 메모리 업황 및 데이터센터 투자",
+                  "종목: 한미반도체 | 연관성: 간접 | 사업 영향 경로: HBM 본딩 장비 수요",
+                  "종목: LG에너지솔루션 | 연관성: 간접 | 사업 영향 경로: 전기차 배터리 사업 및 테슬라 투자심리"
+                ]
+              },
+              {
+                "id": "content-4",
+                "title": "",
+                "kind": "text",
+                "text": "한국 기업의 신규 수주 및 실적 효과는 미확인. 미국 기술주 반등을 국내 반도체 전반의 상승으로 단정할 수 없다."
+              },
+              {
+                "id": "content-5",
+                "title": "G7 정상 중요 발언",
+                "kind": "text",
+                "text": "이번 검색에서 당일 신규 중요 발언은 확인하지 못했다."
+              },
+              {
+                "id": "content-6",
+                "title": "빅테크 수장 중요 발언",
+                "kind": "text",
+                "text": "당일 신규 개인 발언 미확인. 젠슨 황의 의회 출석 예정 보도는 발언 자체가 아니다."
+              }
+            ]
+          },
+          "sources": [
+            {
+              "name": "Reuters 12월 8일 마감",
+              "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+            },
+            {
+              "name": "AP 12월 8일 마감",
+              "url": "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50"
+            },
+            {
+              "name": "NYSE 거래 달력",
+              "url": "https://www.nyse.com/trade/hours-calendars"
             }
           ]
         }
