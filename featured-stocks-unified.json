@@ -1,14 +1,8 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-08T09:42:28.444Z",
+  "updatedAt": "2026-12-08T09:43:27.143Z",
   "navigation": {
     "previous": [
-      {
-        "date": "2026-12-07",
-        "slot": "09:40",
-        "state": "failed",
-        "reason": "Drive 입력 없음"
-      },
       {
         "date": "2026-12-07",
         "slot": "15:55",
@@ -16,11 +10,6 @@
       }
     ],
     "today": [
-      {
-        "date": "2026-12-08",
-        "slot": "09:40",
-        "state": "missing"
-      },
       {
         "date": "2026-12-08",
         "slot": "15:55",
