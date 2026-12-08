@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T07:53:36+09:00",
+  "updatedAt": "2026-12-08T16:37:28+09:00",
   "navigation": {
     "previous": [
       {
@@ -24,7 +24,8 @@
       {
         "date": "2026-12-08",
         "slot": "15:41",
-        "state": "scheduled"
+        "state": "missing",
+        "reason": "발행 데이터 없음"
       }
     ],
     "next": []
