@@ -117,6 +117,18 @@ class TestPublisher(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"stale"):
             eligible(payload(),"us",now)
 
+    def test_new_kr_slot(self):
+        day = "2026-12-09"
+        p = payload(day, day)
+        p["slot"] = "16:10"
+        p["asOf"] = day + "T15:55:00+09:00"
+        f = feed()
+        process(f,"kr",datetime.fromisoformat(day+"T16:09:00+09:00"),"kr",lambda _: self.fail("too early"))
+        self.assertEqual(f["navigation"]["today"][1]["state"],"scheduled")
+        process(f,"kr",datetime.fromisoformat(day+"T16:10:00+09:00"),"kr",lambda _: p)
+        self.assertIn("16:10",f["days"][0]["editions"])
+        self.assertEqual(filename(date.fromisoformat(day),"kr"),"market-status-2026-12-09-1610.json")
+
     def test_dated_lookup(self):
         now = datetime(2026,11,28,7,11,tzinfo=KST)
         name = filename(now.date(), "us")

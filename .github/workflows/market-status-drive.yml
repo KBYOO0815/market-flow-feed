@@ -4,9 +4,8 @@ on:
     # US morning: KST 07:11, retries 07:16/21/23/43 and 08:23/43.
     - cron: '11,16,21,23,43 22 * * 1-5'
     - cron: '23,43 23 * * 1-5'
-    # KR afternoon: KST 15:41, retries 15:46/51 and 16:23/43.
-    - cron: '41,46,51 6 * * 1-5'
-    - cron: '23,43 7 * * 1-5'
+    # KR afternoon: KST 16:10, retries 16:15/20/23/43.
+    - cron: '10,15,20,23,43 7 * * 1-5'
     # Recovery: independent market retries through the same KST day.
     - cron: '13,33,53 0-5 * * 2-6'
     - cron: '13,33,53 8-14 * * 1-5'

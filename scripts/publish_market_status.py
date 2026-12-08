@@ -13,7 +13,11 @@ import exchange_calendars as xc
 from publish_market_news import public_read, matching_ids
 
 KST = ZoneInfo("Asia/Seoul")
-SLOTS = {"us": "07:11", "kr": "15:41"}
+SLOTS = {"us": "07:11", "kr": "16:10"}
+KR_CHANGE = date(2026, 12, 9)
+
+def slot_for(day, region):
+    return "15:41" if region == "kr" and day < KR_CHANGE else SLOTS[region]
 FOLDER = "1MsE_fFlcJPWbIYJrUlC9SzV4CxKPLBSK"
 DRIVE_IDS = {"us": "us", "kr": "kr"}  # region selectors, not file IDs
 # Both 2026-11-27 Drive inputs were explicitly generated for integration testing.
@@ -80,7 +84,7 @@ def validate(data):
     for key in ("date", "marketDate"):
         require(isinstance(data.get(key), str) and date.fromisoformat(data[key]).isoformat() == data[key],
                 "invalid " + key)
-    require(data.get("slot") in SLOTS.values(), "invalid slot")
+    require(data.get("slot") in (*SLOTS.values(), "15:41"), "invalid slot")
     timestamp(data.get("asOf"))
     content = data.get("content")
     require(isinstance(content, list) and bool(content), "empty content")
@@ -113,7 +117,7 @@ def eligible(data, region, now):
     day = now.date()
     market, close = market_session(day, region)
     require(close is not None, "not a scheduled publication day")
-    require(data["date"] == str(day) and data["slot"] == SLOTS[region], "stale or wrong edition")
+    require(data["date"] == str(day) and data["slot"] == slot_for(day, region), "stale or wrong edition")
     require(data["marketDate"] == str(market), "stale or wrong marketDate")
     require(day >= LIVE_FROM, "integration test date; no live publication")
     require(data.get("testOnly") is None, "test payload cannot publish")
@@ -122,7 +126,7 @@ def eligible(data, region, now):
     require(region != "us" or observed.date() == day, "US report must be freshly observed today (KST)")
     require(not any("테스트:" in str(x.get("title", "")) or "테스트용" in str(x.get("title", ""))
                     for x in data["content"]), "test payload cannot publish")
-    require(now >= datetime.combine(day, time.fromisoformat(SLOTS[region]), KST), "before release slot")
+    require(now >= datetime.combine(day, time.fromisoformat(slot_for(day, region)), KST), "before release slot")
 
 
 def edition(data, now):
@@ -167,7 +171,7 @@ def download(file_id):
 
 
 def filename(day, region):
-    return f"market-status-{day}-{SLOTS[region].replace(':', '')}.json"
+    return f"market-status-{day}-{slot_for(day, region).replace(':', '')}.json"
 
 
 def folder_listing():
@@ -206,7 +210,8 @@ def rebuild(feed, now, effective, region=None, state=None, reason=None):
             nav[key] = [{"date": str(day), "slot": s, "state": "published"}
                         for s in sorted(existing.get(str(day), {}))]
             continue
-        for r, slot in SLOTS.items():
+        for r in SLOTS:
+            slot = slot_for(day, r)
             entry = {"date": str(day), "slot": slot}
             if slot in existing.get(str(day), {}):
                 entry["state"] = "published"
@@ -229,7 +234,7 @@ def rebuild(feed, now, effective, region=None, state=None, reason=None):
 def process(feed, region, now, file_id, loader=None):
     effective = date.fromisoformat(feed["schedule"]["effectiveFrom"])
     require(now.date() >= effective, "schedule not active")
-    slot = SLOTS[region]
+    slot = slot_for(now.date(), region)
     today = str(now.date())
     old = next((d for d in feed["days"] if d["date"] == today), None)
     state = reason = None
@@ -272,7 +277,7 @@ def main():
         print("Public folder listing reachable:", args.region, len(ids), "current files", len(test_ids), "test files")
         for fid in sorted(set(ids + test_ids)):
             data = download(fid)
-            require(data["slot"] == SLOTS[args.region], "Drive file belongs to wrong region")
+            require(data["slot"] == slot_for(date.fromisoformat(data["date"]), args.region), "Drive file belongs to wrong region")
             require(edition(data, now)["content"] == data["content"], "content changed")
             print("Drive schema OK:", data["date"], data["slot"], len(data["content"]), "items")
         if not ids and not test_ids:
