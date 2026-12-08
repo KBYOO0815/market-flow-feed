@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T16:37:28+09:00",
+  "updatedAt": "2026-12-08T18:21:59+09:00",
   "navigation": {
     "previous": [
       {
@@ -24,8 +24,7 @@
       {
         "date": "2026-12-08",
         "slot": "15:41",
-        "state": "missing",
-        "reason": "발행 데이터 없음"
+        "state": "published"
       }
     ],
     "next": []
@@ -433,6 +432,124 @@
             {
               "name": "STL News 장중 코어위브 보도",
               "url": "https://www.stl.news/stock-market-today-update-december-7-2026-1230-pm-et/"
+            }
+          ]
+        },
+        "15:41": {
+          "date": "2026-12-08",
+          "slot": "15:41",
+          "marketDate": "2026-12-08",
+          "asOf": "2026-12-08T15:35:19+09:00",
+          "publishedAt": "2026-12-08T18:21:55+09:00",
+          "content": [
+            {
+              "type": "text",
+              "title": "한국 마감 시황 — 종가 미확인",
+              "value": "12월 8일 실제 거래는 연합뉴스의 한국거래소 인용 장중 보도로 확인했다. 정규장 종료 이후 조회했으나 당일 확정 종가 및 마감 수급을 확보하지 못했다. 아래 수치는 장중 참고치이며 종가가 아니다."
+            },
+            {
+              "type": "table",
+              "title": "장중 지수 (연합뉴스)",
+              "columns": [
+                "기준시각",
+                "지수",
+                "수치",
+                "등락률(%)"
+              ],
+              "rows": [
+                [
+                  "09:02",
+                  "코스피",
+                  5113,
+                  -2.12
+                ],
+                [
+                  "09:02",
+                  "코스닥",
+                  691.34,
+                  -2.25
+                ],
+                [
+                  "11:00",
+                  "코스피",
+                  5232.14,
+                  0.16
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "title": "장중 흐름",
+              "value": "코스피는 5113.64(-2.11%)로 출발한 뒤 기관 매수에 반등했다. 오전 11시 외국인 4466억원 순매도, 기관 1775억원 및 개인 666억원 순매수로 보도됐다. 마감 수급은 미확인."
+            },
+            {
+              "type": "text",
+              "title": "시장 재료",
+              "value": "직전 미국 기술주 약세와 FOMC를 앞둔 경계감이 부담 요인으로 관찰된다. 당일 정부 기관 및 대기업 수장의 시장 관련 신규 중요 발언은 확인하지 못했다."
+            },
+            {
+              "type": "link",
+              "label": "연합뉴스 개장 보도",
+              "url": "https://www.yna.co.kr/view/AKR20261208038200008"
+            },
+            {
+              "type": "link",
+              "label": "연합뉴스 11시 장중 보도",
+              "url": "https://www.yna.co.kr/view/AKR20261208084900008?section=market-plus%2Fdomestic-stock"
+            },
+            {
+              "type": "link",
+              "label": "하나증권 12월 8일 장전 자료",
+              "url": "https://file.hanaw.com/download/research/FileServer/WEB/info/daily/2026/12/08/HGE1208.pdf#page=1"
+            }
+          ],
+          "display": {
+            "headline": "한국 시황",
+            "badges": [],
+            "observedAt": "2026-12-08T15:35:19+09:00",
+            "sections": [
+              {
+                "id": "content-0",
+                "title": "한국 마감 시황 — 종가 미확인",
+                "kind": "text",
+                "text": "12월 8일 실제 거래는 연합뉴스의 한국거래소 인용 장중 보도로 확인했다. 정규장 종료 이후 조회했으나 당일 확정 종가 및 마감 수급을 확보하지 못했다. 아래 수치는 장중 참고치이며 종가가 아니다."
+              },
+              {
+                "id": "content-1",
+                "title": "장중 지수 (연합뉴스)",
+                "kind": "bullets",
+                "items": [
+                  "기준시각: 09:02 | 지수: 코스피 | 수치: 5113 | 등락률(%): -2.12",
+                  "기준시각: 09:02 | 지수: 코스닥 | 수치: 691.34 | 등락률(%): -2.25",
+                  "기준시각: 11:00 | 지수: 코스피 | 수치: 5232.14 | 등락률(%): 0.16"
+                ]
+              },
+              {
+                "id": "content-2",
+                "title": "장중 흐름",
+                "kind": "text",
+                "text": "코스피는 5113.64(-2.11%)로 출발한 뒤 기관 매수에 반등했다. 오전 11시 외국인 4466억원 순매도, 기관 1775억원 및 개인 666억원 순매수로 보도됐다. 마감 수급은 미확인."
+              },
+              {
+                "id": "content-3",
+                "title": "시장 재료",
+                "kind": "text",
+                "text": "직전 미국 기술주 약세와 FOMC를 앞둔 경계감이 부담 요인으로 관찰된다. 당일 정부 기관 및 대기업 수장의 시장 관련 신규 중요 발언은 확인하지 못했다."
+              }
+            ]
+          },
+          "sources": [
+            {
+              "name": "연합뉴스 개장 보도",
+              "url": "https://www.yna.co.kr/view/AKR20261208038200008"
+            },
+            {
+              "name": "연합뉴스 11시 장중 보도",
+              "url": "https://www.yna.co.kr/view/AKR20261208084900008?section=market-plus%2Fdomestic-stock"
+            },
+            {
+              "name": "하나증권 12월 8일 장전 자료",
+              "url": "https://file.hanaw.com/download/research/FileServer/WEB/info/daily/2026/12/08/HGE1208.pdf#page=1"
             }
           ]
         }
