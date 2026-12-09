@@ -1,20 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T15:53:42+09:00",
+  "updatedAt": "2026-12-10T06:51:33+09:00",
   "navigation": {
     "previous": [
-      {
-        "date": "2026-12-08",
-        "slot": "07:11",
-        "state": "published"
-      },
-      {
-        "date": "2026-12-08",
-        "slot": "15:41",
-        "state": "published"
-      }
-    ],
-    "today": [
       {
         "date": "2026-12-09",
         "slot": "07:11",
@@ -26,326 +14,21 @@
         "state": "published"
       }
     ],
+    "today": [
+      {
+        "date": "2026-12-10",
+        "slot": "07:11",
+        "state": "published"
+      },
+      {
+        "date": "2026-12-10",
+        "slot": "16:10",
+        "state": "scheduled"
+      }
+    ],
     "next": []
   },
   "days": [
-    {
-      "date": "2026-12-08",
-      "editions": {
-        "07:11": {
-          "date": "2026-12-08",
-          "slot": "07:11",
-          "marketDate": "2026-12-07",
-          "asOf": "2026-12-08T06:51:17+09:00",
-          "publishedAt": "2026-12-08T07:53:32+09:00",
-          "content": [
-            {
-              "type": "text",
-              "title": "미국 마감 시황",
-              "value": "미국 12월 7일 정규장은 한국시간 12월 8일 06:00 종료. AP 마감 보도 기준 기술주 중심 하락과 소형주 약세가 나타났다. 거래소 원시 종가 및 업종별 확정 등락률은 별도 검증하지 못했다."
-            },
-            {
-              "type": "table",
-              "title": "주요 지수 종가 (AP 보도)",
-              "columns": [
-                "지수",
-                "종가",
-                "등락률(%)"
-              ],
-              "rows": [
-                [
-                  "S&P 500",
-                  7222.54,
-                  -1
-                ],
-                [
-                  "다우",
-                  50420.61,
-                  -0.7
-                ],
-                [
-                  "나스닥 종합",
-                  23826.04,
-                  -1.5
-                ],
-                [
-                  "러셀 2000",
-                  2725.26,
-                  -1.7
-                ]
-              ]
-            },
-            {
-              "type": "text",
-              "title": "시장 재료",
-              "value": "AP는 엔비디아의 분기 보고서 제출 지연과 테슬라·스페이스X 합병 논의 종료를 주요 하락 재료로 보도했다. Financial Express 보도에서는 엔비디아 -5.89%, 테슬라 -11.92%, 코어위브 약 -6%가 관측됐으나 확정 종가 등락률로 검증되지 않아 장중 참고치로만 분류한다. 코어위브 증권 발행 관련 보도도 확인됐다. 개별 기업 공시 원문은 미검증."
-            },
-            {
-              "type": "table",
-              "title": "한국 관련 종목 및 사업 연관성",
-              "columns": [
-                "종목",
-                "연관성",
-                "영향 경로"
-              ],
-              "rows": [
-                [
-                  "SK하이닉스",
-                  "직접 사업 연관",
-                  "AI 가속기용 HBM 공급 사업; 엔비디아 보고서 지연 자체가 주문 감소를 의미하지 않음"
-                ],
-                [
-                  "삼성전자",
-                  "간접",
-                  "HBM 및 서버 메모리 업황과 AI 투자 심리"
-                ],
-                [
-                  "한미반도체",
-                  "간접",
-                  "HBM 적층용 본딩 장비 수요"
-                ],
-                [
-                  "LG에너지솔루션",
-                  "간접",
-                  "전기차 배터리 사업 및 테슬라 투자심리; 합병 논의 종료에 따른 수주 변화 미확인"
-                ]
-              ]
-            },
-            {
-              "type": "text",
-              "value": "한국 종목의 신규 수주·실적 변화는 확인되지 않았다."
-            },
-            {
-              "type": "text",
-              "title": "G7 정상 중요 발언",
-              "value": "이번 조회에서 당일 시장에 영향을 준 신규 정상 발언을 확인하지 못했다. 발언 부재를 의미하지 않는다."
-            },
-            {
-              "type": "text",
-              "title": "빅테크 수장 중요 발언",
-              "value": "이번 조회에서 당일 신규 개인 발언을 확인하지 못했다. 기업 관련 보도를 경영진 개인 발언으로 간주하지 않았다."
-            },
-            {
-              "type": "link",
-              "label": "AP 12월 7일 미국 지수 마감",
-              "url": "https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b"
-            },
-            {
-              "type": "link",
-              "label": "NYSE 거래시간 및 휴장일",
-              "url": "https://www.nyse.com/trade/hours-calendars"
-            },
-            {
-              "type": "link",
-              "label": "Financial Express 시장 동향",
-              "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-nikkei-kospi-nasdaq-us-markets-asia-gold-silver-rate-crude-oil-dow-rupee-dollar-stock-market-updates-3-4403043/"
-            },
-            {
-              "type": "link",
-              "label": "STL News 장중 코어위브 보도",
-              "url": "https://www.stl.news/stock-market-today-update-december-7-2026-1230-pm-et/"
-            }
-          ],
-          "display": {
-            "headline": "미국 시황",
-            "badges": [
-              "최근 미국 정규장: 2026-12-07"
-            ],
-            "observedAt": "2026-12-08T06:51:17+09:00",
-            "sections": [
-              {
-                "id": "content-0",
-                "title": "미국 마감 시황",
-                "kind": "text",
-                "text": "미국 12월 7일 정규장은 한국시간 12월 8일 06:00 종료. AP 마감 보도 기준 기술주 중심 하락과 소형주 약세가 나타났다. 거래소 원시 종가 및 업종별 확정 등락률은 별도 검증하지 못했다."
-              },
-              {
-                "id": "content-1",
-                "title": "주요 지수 종가 (AP 보도)",
-                "kind": "bullets",
-                "items": [
-                  "지수: S&P 500 | 종가: 7222.54 | 등락률(%): -1.0",
-                  "지수: 다우 | 종가: 50420.61 | 등락률(%): -0.7",
-                  "지수: 나스닥 종합 | 종가: 23826.04 | 등락률(%): -1.5",
-                  "지수: 러셀 2000 | 종가: 2725.26 | 등락률(%): -1.7"
-                ]
-              },
-              {
-                "id": "content-2",
-                "title": "시장 재료",
-                "kind": "text",
-                "text": "AP는 엔비디아의 분기 보고서 제출 지연과 테슬라·스페이스X 합병 논의 종료를 주요 하락 재료로 보도했다. Financial Express 보도에서는 엔비디아 -5.89%, 테슬라 -11.92%, 코어위브 약 -6%가 관측됐으나 확정 종가 등락률로 검증되지 않아 장중 참고치로만 분류한다. 코어위브 증권 발행 관련 보도도 확인됐다. 개별 기업 공시 원문은 미검증."
-              },
-              {
-                "id": "content-3",
-                "title": "한국 관련 종목 및 사업 연관성",
-                "kind": "bullets",
-                "items": [
-                  "종목: SK하이닉스 | 연관성: 직접 사업 연관 | 영향 경로: AI 가속기용 HBM 공급 사업; 엔비디아 보고서 지연 자체가 주문 감소를 의미하지 않음",
-                  "종목: 삼성전자 | 연관성: 간접 | 영향 경로: HBM 및 서버 메모리 업황과 AI 투자 심리",
-                  "종목: 한미반도체 | 연관성: 간접 | 영향 경로: HBM 적층용 본딩 장비 수요",
-                  "종목: LG에너지솔루션 | 연관성: 간접 | 영향 경로: 전기차 배터리 사업 및 테슬라 투자심리; 합병 논의 종료에 따른 수주 변화 미확인"
-                ]
-              },
-              {
-                "id": "content-4",
-                "title": "",
-                "kind": "text",
-                "text": "한국 종목의 신규 수주·실적 변화는 확인되지 않았다."
-              },
-              {
-                "id": "content-5",
-                "title": "G7 정상 중요 발언",
-                "kind": "text",
-                "text": "이번 조회에서 당일 시장에 영향을 준 신규 정상 발언을 확인하지 못했다. 발언 부재를 의미하지 않는다."
-              },
-              {
-                "id": "content-6",
-                "title": "빅테크 수장 중요 발언",
-                "kind": "text",
-                "text": "이번 조회에서 당일 신규 개인 발언을 확인하지 못했다. 기업 관련 보도를 경영진 개인 발언으로 간주하지 않았다."
-              }
-            ]
-          },
-          "sources": [
-            {
-              "name": "AP 12월 7일 미국 지수 마감",
-              "url": "https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b"
-            },
-            {
-              "name": "NYSE 거래시간 및 휴장일",
-              "url": "https://www.nyse.com/trade/hours-calendars"
-            },
-            {
-              "name": "Financial Express 시장 동향",
-              "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-nikkei-kospi-nasdaq-us-markets-asia-gold-silver-rate-crude-oil-dow-rupee-dollar-stock-market-updates-3-4403043/"
-            },
-            {
-              "name": "STL News 장중 코어위브 보도",
-              "url": "https://www.stl.news/stock-market-today-update-december-7-2026-1230-pm-et/"
-            }
-          ]
-        },
-        "15:41": {
-          "date": "2026-12-08",
-          "slot": "15:41",
-          "marketDate": "2026-12-08",
-          "asOf": "2026-12-08T15:35:19+09:00",
-          "publishedAt": "2026-12-08T18:21:55+09:00",
-          "content": [
-            {
-              "type": "text",
-              "title": "한국 마감 시황 — 종가 미확인",
-              "value": "12월 8일 실제 거래는 연합뉴스의 한국거래소 인용 장중 보도로 확인했다. 정규장 종료 이후 조회했으나 당일 확정 종가 및 마감 수급을 확보하지 못했다. 아래 수치는 장중 참고치이며 종가가 아니다."
-            },
-            {
-              "type": "table",
-              "title": "장중 지수 (연합뉴스)",
-              "columns": [
-                "기준시각",
-                "지수",
-                "수치",
-                "등락률(%)"
-              ],
-              "rows": [
-                [
-                  "09:02",
-                  "코스피",
-                  5113,
-                  -2.12
-                ],
-                [
-                  "09:02",
-                  "코스닥",
-                  691.34,
-                  -2.25
-                ],
-                [
-                  "11:00",
-                  "코스피",
-                  5232.14,
-                  0.16
-                ]
-              ]
-            },
-            {
-              "type": "text",
-              "title": "장중 흐름",
-              "value": "코스피는 5113.64(-2.11%)로 출발한 뒤 기관 매수에 반등했다. 오전 11시 외국인 4466억원 순매도, 기관 1775억원 및 개인 666억원 순매수로 보도됐다. 마감 수급은 미확인."
-            },
-            {
-              "type": "text",
-              "title": "시장 재료",
-              "value": "직전 미국 기술주 약세와 FOMC를 앞둔 경계감이 부담 요인으로 관찰된다. 당일 정부 기관 및 대기업 수장의 시장 관련 신규 중요 발언은 확인하지 못했다."
-            },
-            {
-              "type": "link",
-              "label": "연합뉴스 개장 보도",
-              "url": "https://www.yna.co.kr/view/AKR20261208038200008"
-            },
-            {
-              "type": "link",
-              "label": "연합뉴스 11시 장중 보도",
-              "url": "https://www.yna.co.kr/view/AKR20261208084900008?section=market-plus%2Fdomestic-stock"
-            },
-            {
-              "type": "link",
-              "label": "하나증권 12월 8일 장전 자료",
-              "url": "https://file.hanaw.com/download/research/FileServer/WEB/info/daily/2026/12/08/HGE1208.pdf#page=1"
-            }
-          ],
-          "display": {
-            "headline": "한국 시황",
-            "badges": [],
-            "observedAt": "2026-12-08T15:35:19+09:00",
-            "sections": [
-              {
-                "id": "content-0",
-                "title": "한국 마감 시황 — 종가 미확인",
-                "kind": "text",
-                "text": "12월 8일 실제 거래는 연합뉴스의 한국거래소 인용 장중 보도로 확인했다. 정규장 종료 이후 조회했으나 당일 확정 종가 및 마감 수급을 확보하지 못했다. 아래 수치는 장중 참고치이며 종가가 아니다."
-              },
-              {
-                "id": "content-1",
-                "title": "장중 지수 (연합뉴스)",
-                "kind": "bullets",
-                "items": [
-                  "기준시각: 09:02 | 지수: 코스피 | 수치: 5113 | 등락률(%): -2.12",
-                  "기준시각: 09:02 | 지수: 코스닥 | 수치: 691.34 | 등락률(%): -2.25",
-                  "기준시각: 11:00 | 지수: 코스피 | 수치: 5232.14 | 등락률(%): 0.16"
-                ]
-              },
-              {
-                "id": "content-2",
-                "title": "장중 흐름",
-                "kind": "text",
-                "text": "코스피는 5113.64(-2.11%)로 출발한 뒤 기관 매수에 반등했다. 오전 11시 외국인 4466억원 순매도, 기관 1775억원 및 개인 666억원 순매수로 보도됐다. 마감 수급은 미확인."
-              },
-              {
-                "id": "content-3",
-                "title": "시장 재료",
-                "kind": "text",
-                "text": "직전 미국 기술주 약세와 FOMC를 앞둔 경계감이 부담 요인으로 관찰된다. 당일 정부 기관 및 대기업 수장의 시장 관련 신규 중요 발언은 확인하지 못했다."
-              }
-            ]
-          },
-          "sources": [
-            {
-              "name": "연합뉴스 개장 보도",
-              "url": "https://www.yna.co.kr/view/AKR20261208038200008"
-            },
-            {
-              "name": "연합뉴스 11시 장중 보도",
-              "url": "https://www.yna.co.kr/view/AKR20261208084900008?section=market-plus%2Fdomestic-stock"
-            },
-            {
-              "name": "하나증권 12월 8일 장전 자료",
-              "url": "https://file.hanaw.com/download/research/FileServer/WEB/info/daily/2026/12/08/HGE1208.pdf#page=1"
-            }
-          ]
-        }
-      }
-    },
     {
       "date": "2026-12-09",
       "editions": {
@@ -678,6 +361,309 @@
             {
               "name": "12월 9일 장중 브리핑",
               "url": "https://www.ant.wiki/blog/briefing/2026-12-09/mid"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "editions": {
+        "07:11": {
+          "date": "2026-12-10",
+          "slot": "07:11",
+          "marketDate": "2026-12-09",
+          "asOf": "2026-12-10T06:51:33+09:00",
+          "content": [
+            {
+              "type": "text",
+              "title": "미국 마감 시황",
+              "value": "12월 9일 미국 정규장 마감(한국 10일 06:00). 연준 금리 인상 직후 S&P 500은 장중 1.4%까지 하락했으나 낙폭을 회복했다. 소재 +1.25%, 경기소비재 -0.8%(Reuters). 전체 업종 및 거래대금·등락률 순위 미확보."
+            },
+            {
+              "type": "table",
+              "title": "주요 지수 종가",
+              "columns": [
+                "지수",
+                "종가",
+                "등락률(%)"
+              ],
+              "rows": [
+                [
+                  "S&P 500",
+                  7258.07,
+                  0.01
+                ],
+                [
+                  "다우",
+                  50735.17,
+                  -0.01
+                ],
+                [
+                  "나스닥",
+                  24063.38,
+                  0.16
+                ],
+                [
+                  "러셀 2000",
+                  2734.85,
+                  0.68
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "title": "통화정책",
+              "value": "FOMC 만장일치 25bp 인상, 목표금리 4.00~4.25%. Reuters는 2027년 추가 50bp 인상 전망을 보도했다. 미국 10년물 금리 4.936%(WSJ). 12월 10일 미국 CPI 발표 예정."
+            },
+            {
+              "type": "table",
+              "title": "주요 미국 종목 정규장 등락률",
+              "columns": [
+                "종목",
+                "등락률(%)",
+                "재료"
+              ],
+              "rows": [
+                [
+                  "Synopsys",
+                  8.9,
+                  "2027년 실적 전망 상향 기대"
+                ],
+                [
+                  "Micron",
+                  11.1,
+                  "메모리주 반등; 장중 자사주 매입 제한 만료 보도"
+                ],
+                [
+                  "Nvidia",
+                  2.3,
+                  "분기보고서 제출 불확실성 지속"
+                ],
+                [
+                  "Broadcom",
+                  1.4,
+                  "장 마감 후 실적 발표 예정"
+                ],
+                [
+                  "Petco",
+                  -24.3,
+                  "부진한 이익 전망"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "title": "시간외 재료",
+              "value": "Broadcom은 장 마감 후 실적 발표 예정이 공식 확인됐다. 실제 발표 수치 및 시간외 등락률은 기준시각 내 확인하지 못했다. 정규장 수치와 혼용하지 않는다."
+            },
+            {
+              "type": "table",
+              "title": "관련 한국 종목",
+              "columns": [
+                "당일 재료",
+                "미국 기업",
+                "한국 종목",
+                "연관성",
+                "영향",
+                "근거",
+                "출처"
+              ],
+              "rows": [
+                [
+                  "데이터센터 냉각업체 인수 계약",
+                  "Modexus",
+                  "삼성전자",
+                  "직접",
+                  "혼재",
+                  "145억달러 규모 인수 계약으로 냉각 사업 확대 가능성; 현금 지출 및 승인 위험, 종결은 2027년 중반 예정. 전일 한국 발표 재료로 신규 주가 효과 불확실",
+                  "삼성전자 공식 뉴스룸"
+                ],
+                [
+                  "설계 소프트웨어 기업 실적 전망",
+                  "Synopsys",
+                  "가온칩스",
+                  "간접",
+                  "긍정 가능성",
+                  "공식 IP OEM 파트너로 EDA/IP 활용 ASIC 설계 사업 수행. 설계 수요 확대 가능성은 추론이며 신규 수주 미확인",
+                  "가온칩스 공식 자료; Reuters"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "value": "직전 회차 반복 종목 중 삼성전자는 냉각 인수라는 구체적 근거로 재선정했다. 나머지 기존 종목은 당일 재료와의 구체적 연결 근거를 이번 검색에서 충분히 확보하지 못해 제외했다. 국내 전체 상장사 전수 검증은 하지 않았다."
+            },
+            {
+              "type": "text",
+              "title": "G7 정상 중요 발언",
+              "value": "당일 신규 시장 관련 발언 미확인."
+            },
+            {
+              "type": "text",
+              "title": "빅테크 수장 중요 발언",
+              "value": "당일 신규 개인 발언 미확인. 삼성전자 노태문 대표의 냉각 사업 확대 발언은 12월 9일 공식 발표에 포함됐으나 미국 빅테크 수장 발언과 구분한다."
+            },
+            {
+              "type": "link",
+              "label": "AP 지수 마감",
+              "url": "https://apnews.com/article/462bbf048c25bf89daa57e629a7ef3ca"
+            },
+            {
+              "type": "link",
+              "label": "Reuters 마감",
+              "url": "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/"
+            },
+            {
+              "type": "link",
+              "label": "연준 FOMC 성명",
+              "url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf"
+            },
+            {
+              "type": "link",
+              "label": "WSJ 금리 및 지수",
+              "url": "https://www.wsj.com/finance/investing/u-s-stocks-little-changed-after-fed-hikes-rates-hints-at-more-increases-c5af6992"
+            },
+            {
+              "type": "link",
+              "label": "AP 개별 종목",
+              "url": "https://apnews.com/article/4edcac40c482ff96b1e1e8588b523aed"
+            },
+            {
+              "type": "link",
+              "label": "IBD 마이크론 종가 보도",
+              "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/"
+            },
+            {
+              "type": "link",
+              "label": "Broadcom 공식 실적 일정",
+              "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+            },
+            {
+              "type": "link",
+              "label": "삼성전자 공식 뉴스룸",
+              "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
+            },
+            {
+              "type": "link",
+              "label": "가온칩스 공식 자료",
+              "url": "https://www.gaonchips.com/kr/sub/news/view.php?idx=185"
+            }
+          ],
+          "publishedAt": "2026-12-10T06:51:33+09:00",
+          "display": {
+            "headline": "미국 시황",
+            "badges": [
+              "최근 미국 정규장: 2026-12-09"
+            ],
+            "observedAt": "2026-12-10T06:51:33+09:00",
+            "sections": [
+              {
+                "id": "content-0",
+                "title": "미국 마감 시황",
+                "kind": "text",
+                "text": "12월 9일 미국 정규장 마감(한국 10일 06:00). 연준 금리 인상 직후 S&P 500은 장중 1.4%까지 하락했으나 낙폭을 회복했다. 소재 +1.25%, 경기소비재 -0.8%(Reuters). 전체 업종 및 거래대금·등락률 순위 미확보."
+              },
+              {
+                "id": "content-1",
+                "title": "주요 지수 종가",
+                "kind": "bullets",
+                "items": [
+                  "지수: S&P 500 | 종가: 7258.07 | 등락률(%): 0.01",
+                  "지수: 다우 | 종가: 50735.17 | 등락률(%): -0.01",
+                  "지수: 나스닥 | 종가: 24063.38 | 등락률(%): 0.16",
+                  "지수: 러셀 2000 | 종가: 2734.85 | 등락률(%): 0.68"
+                ]
+              },
+              {
+                "id": "content-2",
+                "title": "통화정책",
+                "kind": "text",
+                "text": "FOMC 만장일치 25bp 인상, 목표금리 4.00~4.25%. Reuters는 2027년 추가 50bp 인상 전망을 보도했다. 미국 10년물 금리 4.936%(WSJ). 12월 10일 미국 CPI 발표 예정."
+              },
+              {
+                "id": "content-3",
+                "title": "주요 미국 종목 정규장 등락률",
+                "kind": "bullets",
+                "items": [
+                  "종목: Synopsys | 등락률(%): 8.9 | 재료: 2027년 실적 전망 상향 기대",
+                  "종목: Micron | 등락률(%): 11.1 | 재료: 메모리주 반등; 장중 자사주 매입 제한 만료 보도",
+                  "종목: Nvidia | 등락률(%): 2.3 | 재료: 분기보고서 제출 불확실성 지속",
+                  "종목: Broadcom | 등락률(%): 1.4 | 재료: 장 마감 후 실적 발표 예정",
+                  "종목: Petco | 등락률(%): -24.3 | 재료: 부진한 이익 전망"
+                ]
+              },
+              {
+                "id": "content-4",
+                "title": "시간외 재료",
+                "kind": "text",
+                "text": "Broadcom은 장 마감 후 실적 발표 예정이 공식 확인됐다. 실제 발표 수치 및 시간외 등락률은 기준시각 내 확인하지 못했다. 정규장 수치와 혼용하지 않는다."
+              },
+              {
+                "id": "content-5",
+                "title": "관련 한국 종목",
+                "kind": "bullets",
+                "items": [
+                  "당일 재료: 데이터센터 냉각업체 인수 계약 | 미국 기업: Modexus | 한국 종목: 삼성전자 | 연관성: 직접 | 영향: 혼재 | 근거: 145억달러 규모 인수 계약으로 냉각 사업 확대 가능성; 현금 지출 및 승인 위험, 종결은 2027년 중반 예정. 전일 한국 발표 재료로 신규 주가 효과 불확실 | 출처: 삼성전자 공식 뉴스룸",
+                  "당일 재료: 설계 소프트웨어 기업 실적 전망 | 미국 기업: Synopsys | 한국 종목: 가온칩스 | 연관성: 간접 | 영향: 긍정 가능성 | 근거: 공식 IP OEM 파트너로 EDA/IP 활용 ASIC 설계 사업 수행. 설계 수요 확대 가능성은 추론이며 신규 수주 미확인 | 출처: 가온칩스 공식 자료; Reuters"
+                ]
+              },
+              {
+                "id": "content-6",
+                "title": "",
+                "kind": "text",
+                "text": "직전 회차 반복 종목 중 삼성전자는 냉각 인수라는 구체적 근거로 재선정했다. 나머지 기존 종목은 당일 재료와의 구체적 연결 근거를 이번 검색에서 충분히 확보하지 못해 제외했다. 국내 전체 상장사 전수 검증은 하지 않았다."
+              },
+              {
+                "id": "content-7",
+                "title": "G7 정상 중요 발언",
+                "kind": "text",
+                "text": "당일 신규 시장 관련 발언 미확인."
+              },
+              {
+                "id": "content-8",
+                "title": "빅테크 수장 중요 발언",
+                "kind": "text",
+                "text": "당일 신규 개인 발언 미확인. 삼성전자 노태문 대표의 냉각 사업 확대 발언은 12월 9일 공식 발표에 포함됐으나 미국 빅테크 수장 발언과 구분한다."
+              }
+            ]
+          },
+          "sources": [
+            {
+              "name": "AP 지수 마감",
+              "url": "https://apnews.com/article/462bbf048c25bf89daa57e629a7ef3ca"
+            },
+            {
+              "name": "Reuters 마감",
+              "url": "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/"
+            },
+            {
+              "name": "연준 FOMC 성명",
+              "url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf"
+            },
+            {
+              "name": "WSJ 금리 및 지수",
+              "url": "https://www.wsj.com/finance/investing/u-s-stocks-little-changed-after-fed-hikes-rates-hints-at-more-increases-c5af6992"
+            },
+            {
+              "name": "AP 개별 종목",
+              "url": "https://apnews.com/article/4edcac40c482ff96b1e1e8588b523aed"
+            },
+            {
+              "name": "IBD 마이크론 종가 보도",
+              "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/"
+            },
+            {
+              "name": "Broadcom 공식 실적 일정",
+              "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+            },
+            {
+              "name": "삼성전자 공식 뉴스룸",
+              "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
+            },
+            {
+              "name": "가온칩스 공식 자료",
+              "url": "https://www.gaonchips.com/kr/sub/news/view.php?idx=185"
             }
           ]
         }
