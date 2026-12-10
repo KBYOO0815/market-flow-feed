@@ -1,19 +1,25 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-09T08:02:16.270Z",
+  "updatedAt": "2026-12-10T08:57:58.000Z",
   "navigation": {
     "previous": [
       {
         "date": "2026-12-08",
         "slot": "15:55",
         "state": "published"
-      }
-    ],
-    "today": [
+      },
       {
         "date": "2026-12-09",
         "slot": "15:55",
         "state": "published"
+      }
+    ],
+    "today": [
+      {
+        "date": "2026-12-10",
+        "slot": "15:55",
+        "state": "published",
+        "reason": "KRX 정규장 확인 표본 · 시장 전체 순위 미확정"
       }
     ],
     "next": []
@@ -383,6 +389,729 @@
             "https://maedong.kr/daily/2026-12-09",
             "https://havilahresearch.com/research/articles/kr-market-wrap-2026-12-09/"
           ]
+        }
+      }
+    },
+    "2026-12-10": {
+      "date": "2026-12-10",
+      "editions": {
+        "15:55": {
+          "schemaVersion": 3,
+          "date": "2026-12-10",
+          "slot": "15:55",
+          "asOf": "2026-12-10T15:30:00+09:00",
+          "publishedAt": "2026-12-10T08:57:58.000Z",
+          "releaseAt": "2026-12-10T08:57:58.000Z",
+          "turnoverBasis": "KRX",
+          "priceSession": "KRX_REGULAR_CLOSE",
+          "verificationStatus": "partial_end_of_day_verified",
+          "publicationMethod": "manual_independent_web_search",
+          "dataSource": "독립 공개 웹 검색 · 사용자 HTS 미사용",
+          "sourceUrls": [
+            "https://www.yna.co.kr/amp/view/AKR20261210149451008",
+            "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+            "https://www.kokstock.com/stock/rise.asp",
+            "https://www.bosoop.com/market/2026-12-10/",
+            "https://kospimap.com/movers/2026-12-10/1600",
+            "https://jongganote.com/day-2026-12-10",
+            "https://m.etoday.co.kr/news/view/2659501"
+          ],
+          "analysis": {
+            "marketSummary": "아래는 12월 10일 KRX 정규장 마감 공개 시세에서 확인한 표본입니다. 화면 상단의 KRX+NXT 통합 Top100 안내와 달리 이 회차에는 NXT 거래를 합산하지 않았으며, 전체 상승률·거래대금 상위 목록의 포함 범위를 독립 검증하지 못했습니다. 테마는 확인 표본의 거래대금 합계 순서이며 시장 전체 순위가 아닙니다. 코스피 5,351.09(+1.71%), 코스닥 733.78(+1.26%).",
+            "themes": [
+              {
+                "name": "반도체·기판",
+                "reason": "미국 반도체 강세와 브로드컴 실적 발표 뒤 국내 대형 반도체·기판주가 동반 상승. 반도체 생산과 부품·기판을 포함한 표본.",
+                "stocks": [
+                  {
+                    "code": "005930",
+                    "name": "삼성전자",
+                    "changeRate": 2.47,
+                    "tradingValueEokKRW": 46099
+                  },
+                  {
+                    "code": "000660",
+                    "name": "SK하이닉스",
+                    "changeRate": 3.17,
+                    "tradingValueEokKRW": 39998
+                  },
+                  {
+                    "code": "009150",
+                    "name": "삼성전기",
+                    "changeRate": 2.96,
+                    "tradingValueEokKRW": 6993
+                  },
+                  {
+                    "code": "011070",
+                    "name": "LG이노텍",
+                    "changeRate": 8.13,
+                    "tradingValueEokKRW": 912
+                  }
+                ],
+                "sources": [
+                  "https://www.yna.co.kr/amp/view/AKR20261210149451008",
+                  "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                ],
+                "tradingValueEokKRW": 94002,
+                "weightedChangeRatePct": 2.86,
+                "coverage": "KRX 정규장 확인 표본 · 시장 전체 순위 미확정"
+              },
+              {
+                "name": "AI·사이버보안",
+                "reason": "AI를 활용한 공격이 늘면서 기업 보안 투자 확대 전망이 보도됐고, 모니터링·보안 서비스 관련 종목이 동반 상승.",
+                "stocks": [
+                  {
+                    "code": "263860",
+                    "name": "지니언스",
+                    "changeRate": 7.77,
+                    "tradingValueEokKRW": 4233
+                  },
+                  {
+                    "code": "018260",
+                    "name": "삼성에스디에스",
+                    "changeRate": 5.76,
+                    "tradingValueEokKRW": 2734
+                  },
+                  {
+                    "code": "064400",
+                    "name": "LG씨엔에스",
+                    "changeRate": 3.58,
+                    "tradingValueEokKRW": 2528
+                  },
+                  {
+                    "code": "053800",
+                    "name": "안랩",
+                    "changeRate": 10.45,
+                    "tradingValueEokKRW": 2098
+                  }
+                ],
+                "sources": [
+                  "https://jongganote.com/day-2026-12-10",
+                  "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                ],
+                "tradingValueEokKRW": 11593,
+                "weightedChangeRatePct": 6.87,
+                "coverage": "KRX 정규장 확인 표본 · 시장 전체 순위 미확정"
+              },
+              {
+                "name": "로봇·휴머노이드 부품",
+                "reason": "CES 2027을 앞두고 휴머노이드 부품 공급망 기대가 보도됨. 삼현·한라캐스트·한국피아이엠의 동반 상승은 확인됐으나 신규 수주를 확인한 것은 아님.",
+                "stocks": [
+                  {
+                    "code": "437730",
+                    "name": "삼현",
+                    "changeRate": 24.7,
+                    "tradingValueEokKRW": 3606
+                  },
+                  {
+                    "code": "277810",
+                    "name": "레인보우로보틱스",
+                    "changeRate": 3.97,
+                    "tradingValueEokKRW": 1921
+                  },
+                  {
+                    "code": "125490",
+                    "name": "한라캐스트",
+                    "changeRate": 18.95,
+                    "tradingValueEokKRW": 1670
+                  },
+                  {
+                    "code": "448900",
+                    "name": "한국피아이엠",
+                    "changeRate": 20.82,
+                    "tradingValueEokKRW": 924
+                  }
+                ],
+                "sources": [
+                  "https://kospimap.com/movers/2026-12-10/1600",
+                  "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                ],
+                "tradingValueEokKRW": 8121,
+                "weightedChangeRatePct": 18.17,
+                "coverage": "KRX 정규장 확인 표본 · 시장 전체 순위 미확정"
+              },
+              {
+                "name": "2차전지",
+                "reason": "셀·소재 대형주 일부가 동반 반등. LG에너지솔루션도 +2.26%로 마감했지만 아래 거래대금 합산은 수치 확인 표본 3개만 포함.",
+                "stocks": [
+                  {
+                    "code": "006400",
+                    "name": "삼성SDI",
+                    "changeRate": 2.16,
+                    "tradingValueEokKRW": 4413
+                  },
+                  {
+                    "code": "086520",
+                    "name": "에코프로",
+                    "changeRate": 0.67,
+                    "tradingValueEokKRW": 873
+                  },
+                  {
+                    "code": "247540",
+                    "name": "에코프로비엠",
+                    "changeRate": 1.64,
+                    "tradingValueEokKRW": 788
+                  }
+                ],
+                "sources": [
+                  "https://www.bosoop.com/market/2026-12-10/",
+                  "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                ],
+                "tradingValueEokKRW": 6074,
+                "weightedChangeRatePct": 1.88,
+                "coverage": "KRX 정규장 확인 표본 · 시장 전체 순위 미확정"
+              },
+              {
+                "name": "광통신·네트워크",
+                "reason": "광통신·네트워크 관련주 일부 동반 상승. 대한광통신의 코스닥150 편입 관련 수급 보도는 개별 배경이며 공통 상승 원인으로 단정하지 않음.",
+                "stocks": [
+                  {
+                    "code": "010170",
+                    "name": "대한광통신",
+                    "changeRate": 9.82,
+                    "tradingValueEokKRW": 4978
+                  },
+                  {
+                    "code": "115440",
+                    "name": "우리넷",
+                    "changeRate": 14.94,
+                    "tradingValueEokKRW": 35
+                  }
+                ],
+                "sources": [
+                  "https://www.bosoop.com/market/2026-12-10/",
+                  "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                  "https://www.kokstock.com/stock/rise.asp"
+                ],
+                "tradingValueEokKRW": 5013,
+                "weightedChangeRatePct": 9.86,
+                "coverage": "KRX 정규장 확인 표본 · 시장 전체 순위 미확정"
+              }
+            ],
+            "individualStocks": [
+              {
+                "code": "950160",
+                "name": "코오롱티슈진",
+                "changeRate": 30,
+                "tradingValueEokKRW": 1481,
+                "reason": "TG-C 추가 임상 준비를 위한 최대주주 참여 유상증자 결정이 보도됨. 임상 성공을 확인한 것은 아님.",
+                "sources": [
+                  "https://www.kokstock.com/stock/rise.asp",
+                  "https://m.etoday.co.kr/news/view/2659501"
+                ]
+              },
+              {
+                "code": "289220",
+                "name": "자이언트스텝",
+                "changeRate": 29.99,
+                "tradingValueEokKRW": 62,
+                "reason": "AI 안경 관련 사업 기대가 보도되며 상한가로 마감.",
+                "sources": [
+                  "https://www.kokstock.com/stock/rise.asp",
+                  "https://m.etoday.co.kr/news/view/2659501"
+                ]
+              },
+              {
+                "code": "355390",
+                "name": "크라우드웍스",
+                "changeRate": 29.91,
+                "tradingValueEokKRW": 66,
+                "reason": "피지컬 AI 데이터 사업 관련 기대가 보도되며 상한가로 마감.",
+                "sources": [
+                  "https://www.kokstock.com/stock/rise.asp",
+                  "https://m.etoday.co.kr/news/view/2659501"
+                ]
+              },
+              {
+                "code": "010280",
+                "name": "아이티센엔텍",
+                "changeRate": 20.76,
+                "tradingValueEokKRW": 399,
+                "reason": "교육 행정 시스템 고도화 사업 계약 지연이 보도됨. 계약 체결이나 주가 상승 원인이 확인된 것은 아님.",
+                "sources": [
+                  "https://www.kokstock.com/stock/rise.asp",
+                  "https://kospimap.com/movers/2026-12-10/1600"
+                ]
+              },
+              {
+                "code": "127120",
+                "name": "제이에스링크",
+                "changeRate": 19.15,
+                "tradingValueEokKRW": 652,
+                "reason": "코스닥150 정기변경에 따른 수급 가능성이 보도됐으나 실제 유입 규모는 확인되지 않음.",
+                "sources": [
+                  "https://www.kokstock.com/stock/rise.asp",
+                  "https://kospimap.com/movers/2026-12-10/1600"
+                ]
+              }
+            ],
+            "outlook": "KRX 정규장 확인 표본 · 시장 전체 순위 미확정"
+          },
+          "stocks": [
+            {
+              "code": "005930",
+              "name": "삼성전자",
+              "changeRate": 2.47,
+              "krxTradeAmount": 4609900000000,
+              "tradeAmount": 4609900000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-10T15:30:00+09:00",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+            },
+            {
+              "code": "000660",
+              "name": "SK하이닉스",
+              "changeRate": 3.17,
+              "krxTradeAmount": 3999800000000,
+              "tradeAmount": 3999800000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-10T15:30:00+09:00",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+            },
+            {
+              "code": "009150",
+              "name": "삼성전기",
+              "changeRate": 2.96,
+              "krxTradeAmount": 699300000000,
+              "tradeAmount": 699300000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-10T15:30:00+09:00",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+            },
+            {
+              "code": "011070",
+              "name": "LG이노텍",
+              "changeRate": 8.13,
+              "krxTradeAmount": 91200000000,
+              "tradeAmount": 91200000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-10T15:30:00+09:00",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+            },
+            {
+              "code": "263860",
+              "name": "지니언스",
+              "changeRate": 7.77,
+              "krxTradeAmount": 423300000000,
+              "tradeAmount": 423300000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-10T15:30:00+09:00",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+            },
+            {
+              "code": "018260",
+              "name": "삼성에스디에스",
+              "changeRate": 5.76,
+              "krxTradeAmount": 273400000000,
+              "tradeAmount": 273400000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-10T15:30:00+09:00",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+            },
+            {
+              "code": "064400",
+              "name": "LG씨엔에스",
+              "changeRate": 3.58,
+              "krxTradeAmount": 252800000000,
+              "tradeAmount": 252800000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-10T15:30:00+09:00",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+            },
+            {
+              "code": "053800",
+              "name": "안랩",
+              "changeRate": 10.45,
+              "krxTradeAmount": 209800000000,
+              "tradeAmount": 209800000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-10T15:30:00+09:00",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+            },
+            {
+              "code": "437730",
+              "name": "삼현",
+              "changeRate": 24.7,
+              "krxTradeAmount": 360600000000,
+              "tradeAmount": 360600000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-10T15:30:00+09:00",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+            },
+            {
+              "code": "277810",
+              "name": "레인보우로보틱스",
+              "changeRate": 3.97,
+              "krxTradeAmount": 192100000000,
+              "tradeAmount": 192100000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-10T15:30:00+09:00",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+            },
+            {
+              "code": "125490",
+              "name": "한라캐스트",
+              "changeRate": 18.95,
+              "krxTradeAmount": 167000000000,
+              "tradeAmount": 167000000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-10T15:30:00+09:00",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+            },
+            {
+              "code": "448900",
+              "name": "한국피아이엠",
+              "changeRate": 20.82,
+              "krxTradeAmount": 92400000000,
+              "tradeAmount": 92400000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-10T15:30:00+09:00",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+            },
+            {
+              "code": "006400",
+              "name": "삼성SDI",
+              "changeRate": 2.16,
+              "krxTradeAmount": 441300000000,
+              "tradeAmount": 441300000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-10T15:30:00+09:00",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+            },
+            {
+              "code": "086520",
+              "name": "에코프로",
+              "changeRate": 0.67,
+              "krxTradeAmount": 87300000000,
+              "tradeAmount": 87300000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-10T15:30:00+09:00",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+            },
+            {
+              "code": "247540",
+              "name": "에코프로비엠",
+              "changeRate": 1.64,
+              "krxTradeAmount": 78800000000,
+              "tradeAmount": 78800000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-10T15:30:00+09:00",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+            },
+            {
+              "code": "010170",
+              "name": "대한광통신",
+              "changeRate": 9.82,
+              "krxTradeAmount": 497800000000,
+              "tradeAmount": 497800000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-10T15:30:00+09:00",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+            },
+            {
+              "code": "115440",
+              "name": "우리넷",
+              "changeRate": 14.94,
+              "krxTradeAmount": 3500000000,
+              "tradeAmount": 3500000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-10T15:30:00+09:00",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "950160",
+              "name": "코오롱티슈진",
+              "changeRate": 30,
+              "krxTradeAmount": 148100000000,
+              "tradeAmount": 148100000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-10T15:30:00+09:00",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "289220",
+              "name": "자이언트스텝",
+              "changeRate": 29.99,
+              "krxTradeAmount": 6200000000,
+              "tradeAmount": 6200000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-10T15:30:00+09:00",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "355390",
+              "name": "크라우드웍스",
+              "changeRate": 29.91,
+              "krxTradeAmount": 6600000000,
+              "tradeAmount": 6600000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-10T15:30:00+09:00",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "010280",
+              "name": "아이티센엔텍",
+              "changeRate": 20.76,
+              "krxTradeAmount": 39900000000,
+              "tradeAmount": 39900000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-10T15:30:00+09:00",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "127120",
+              "name": "제이에스링크",
+              "changeRate": 19.15,
+              "krxTradeAmount": 65200000000,
+              "tradeAmount": 65200000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-10T15:30:00+09:00",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            }
+          ],
+          "themes": [
+            {
+              "id": "coverage-note",
+              "name": "정규장 표본 발행 · 전체 순위 미확정",
+              "stockCodes": [],
+              "reason": {
+                "summary": "아래는 12월 10일 KRX 정규장 마감 공개 시세에서 확인한 표본입니다. 화면 상단의 KRX+NXT 통합 Top100 안내와 달리 이 회차에는 NXT 거래를 합산하지 않았으며, 전체 상승률·거래대금 상위 목록의 포함 범위를 독립 검증하지 못했습니다. 테마는 확인 표본의 거래대금 합계 순서이며 시장 전체 순위가 아닙니다. 코스피 5,351.09(+1.71%), 코스닥 733.78(+1.26%).",
+                "sourceUrl": "https://www.yna.co.kr/amp/view/AKR20261210149451008",
+                "checkedAt": "2026-12-10T08:57:58.000Z",
+                "causality": "source_attributed"
+              }
+            },
+            {
+              "id": "theme-1",
+              "name": "반도체·기판",
+              "weightedChangeRate": 2.86,
+              "tradeAmount": 9400200000000,
+              "stockCodes": [
+                "005930",
+                "000660",
+                "009150",
+                "011070"
+              ],
+              "reason": {
+                "summary": "KRX 정규장 확인 표본 · 시장 전체 순위 미확정. 4종목 거래대금 합계 94,002억원. 미국 반도체 강세와 브로드컴 실적 발표 뒤 국내 대형 반도체·기판주가 동반 상승. 반도체 생산과 부품·기판을 포함한 표본.",
+                "sourceUrl": "https://www.yna.co.kr/amp/view/AKR20261210149451008",
+                "checkedAt": "2026-12-10T08:57:58.000Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "id": "theme-2",
+              "name": "AI·사이버보안",
+              "weightedChangeRate": 6.87,
+              "tradeAmount": 1159300000000,
+              "stockCodes": [
+                "263860",
+                "018260",
+                "064400",
+                "053800"
+              ],
+              "reason": {
+                "summary": "KRX 정규장 확인 표본 · 시장 전체 순위 미확정. 4종목 거래대금 합계 11,593억원. AI를 활용한 공격이 늘면서 기업 보안 투자 확대 전망이 보도됐고, 모니터링·보안 서비스 관련 종목이 동반 상승.",
+                "sourceUrl": "https://jongganote.com/day-2026-12-10",
+                "checkedAt": "2026-12-10T08:57:58.000Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "id": "theme-3",
+              "name": "로봇·휴머노이드 부품",
+              "weightedChangeRate": 18.17,
+              "tradeAmount": 812100000000,
+              "stockCodes": [
+                "437730",
+                "277810",
+                "125490",
+                "448900"
+              ],
+              "reason": {
+                "summary": "KRX 정규장 확인 표본 · 시장 전체 순위 미확정. 4종목 거래대금 합계 8,121억원. CES 2027을 앞두고 휴머노이드 부품 공급망 기대가 보도됨. 삼현·한라캐스트·한국피아이엠의 동반 상승은 확인됐으나 신규 수주를 확인한 것은 아님.",
+                "sourceUrl": "https://kospimap.com/movers/2026-12-10/1600",
+                "checkedAt": "2026-12-10T08:57:58.000Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "id": "theme-4",
+              "name": "2차전지",
+              "weightedChangeRate": 1.88,
+              "tradeAmount": 607400000000,
+              "stockCodes": [
+                "006400",
+                "086520",
+                "247540"
+              ],
+              "reason": {
+                "summary": "KRX 정규장 확인 표본 · 시장 전체 순위 미확정. 3종목 거래대금 합계 6,074억원. 셀·소재 대형주 일부가 동반 반등. LG에너지솔루션도 +2.26%로 마감했지만 아래 거래대금 합산은 수치 확인 표본 3개만 포함.",
+                "sourceUrl": "https://www.bosoop.com/market/2026-12-10/",
+                "checkedAt": "2026-12-10T08:57:58.000Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "id": "theme-5",
+              "name": "광통신·네트워크",
+              "weightedChangeRate": 9.86,
+              "tradeAmount": 501300000000,
+              "stockCodes": [
+                "010170",
+                "115440"
+              ],
+              "reason": {
+                "summary": "KRX 정규장 확인 표본 · 시장 전체 순위 미확정. 2종목 거래대금 합계 5,013억원. 광통신·네트워크 관련주 일부 동반 상승. 대한광통신의 코스닥150 편입 관련 수급 보도는 개별 배경이며 공통 상승 원인으로 단정하지 않음.",
+                "sourceUrl": "https://www.bosoop.com/market/2026-12-10/",
+                "checkedAt": "2026-12-10T08:57:58.000Z",
+                "causality": "related_fact_only"
+              }
+            }
+          ],
+          "individualStocks": [
+            {
+              "code": "950160",
+              "reason": {
+                "summary": "KRX 정규장 확인 표본 · 시장 전체 순위 미확정. TG-C 추가 임상 준비를 위한 최대주주 참여 유상증자 결정이 보도됨. 임상 성공을 확인한 것은 아님.",
+                "sourceUrl": "https://m.etoday.co.kr/news/view/2659501",
+                "checkedAt": "2026-12-10T08:57:58.000Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "289220",
+              "reason": {
+                "summary": "KRX 정규장 확인 표본 · 시장 전체 순위 미확정. AI 안경 관련 사업 기대가 보도되며 상한가로 마감.",
+                "sourceUrl": "https://m.etoday.co.kr/news/view/2659501",
+                "checkedAt": "2026-12-10T08:57:58.000Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "355390",
+              "reason": {
+                "summary": "KRX 정규장 확인 표본 · 시장 전체 순위 미확정. 피지컬 AI 데이터 사업 관련 기대가 보도되며 상한가로 마감.",
+                "sourceUrl": "https://m.etoday.co.kr/news/view/2659501",
+                "checkedAt": "2026-12-10T08:57:58.000Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "010280",
+              "reason": {
+                "summary": "KRX 정규장 확인 표본 · 시장 전체 순위 미확정. 교육 행정 시스템 고도화 사업 계약 지연이 보도됨. 계약 체결이나 주가 상승 원인이 확인된 것은 아님.",
+                "sourceUrl": "https://kospimap.com/movers/2026-12-10/1600",
+                "checkedAt": "2026-12-10T08:57:58.000Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "127120",
+              "reason": {
+                "summary": "KRX 정규장 확인 표본 · 시장 전체 순위 미확정. 코스닥150 정기변경에 따른 수급 가능성이 보도됐으나 실제 유입 규모는 확인되지 않음.",
+                "sourceUrl": "https://kospimap.com/movers/2026-12-10/1600",
+                "checkedAt": "2026-12-10T08:57:58.000Z",
+                "causality": "related_fact_only"
+              }
+            }
+          ],
+          "universeSize": 22,
+          "selectedStockCodes": [
+            "005930",
+            "000660",
+            "009150",
+            "011070",
+            "263860",
+            "018260",
+            "064400",
+            "053800",
+            "437730",
+            "277810",
+            "125490",
+            "448900",
+            "006400",
+            "086520",
+            "247540",
+            "010170",
+            "115440",
+            "950160",
+            "289220",
+            "355390",
+            "010280",
+            "127120"
+          ],
+          "byTurnover": [
+            "005930",
+            "000660",
+            "009150",
+            "010170",
+            "006400",
+            "263860",
+            "437730",
+            "018260",
+            "064400",
+            "053800",
+            "277810",
+            "125490",
+            "950160",
+            "448900",
+            "011070",
+            "086520",
+            "247540",
+            "127120",
+            "010280",
+            "355390",
+            "289220",
+            "115440"
+          ],
+          "byChangeRate": [
+            "950160",
+            "289220",
+            "355390",
+            "437730",
+            "448900",
+            "010280",
+            "127120",
+            "125490",
+            "115440",
+            "053800",
+            "010170",
+            "011070",
+            "263860",
+            "018260",
+            "277810",
+            "064400",
+            "000660",
+            "009150",
+            "005930",
+            "006400",
+            "247540",
+            "086520"
+          ],
+          "unclassified": []
         }
       }
     }
