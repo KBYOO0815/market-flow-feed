@@ -1,371 +1,34 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T18:31:47+09:00",
+  "updatedAt": "2026-12-11T06:54:10+09:00",
   "navigation": {
     "previous": [
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "slot": "07:11",
         "state": "published"
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "slot": "16:10",
         "state": "published"
       }
     ],
     "today": [
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "slot": "07:11",
         "state": "published"
       },
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "slot": "16:10",
-        "state": "published"
+        "state": "scheduled"
       }
     ],
     "next": []
   },
   "days": [
-    {
-      "date": "2026-12-09",
-      "editions": {
-        "07:11": {
-          "date": "2026-12-09",
-          "slot": "07:11",
-          "marketDate": "2026-12-08",
-          "asOf": "2026-12-09T06:51:17+09:00",
-          "content": [
-            {
-              "type": "text",
-              "title": "미국 마감 시황",
-              "value": "12월 8일 미국 정규장은 한국시간 9일 06:00 종료. 기술주 반등으로 주요 지수 상승. Reuters와 AP의 마감 수치가 소폭 달라 아래는 Reuters 보도 기준이며 거래소 확정치는 미검증."
-            },
-            {
-              "type": "table",
-              "title": "주요 지수 마감 보도",
-              "columns": [
-                "지수",
-                "Reuters 종가",
-                "등락률(%)",
-                "AP 종가"
-              ],
-              "rows": [
-                [
-                  "S&P 500",
-                  7255.63,
-                  0.47,
-                  7257.08
-                ],
-                [
-                  "다우",
-                  50734.02,
-                  0.62,
-                  50738.8
-                ],
-                [
-                  "나스닥 종합",
-                  24028.19,
-                  0.85,
-                  24026.1
-                ]
-              ]
-            },
-            {
-              "type": "text",
-              "title": "시장 재료",
-              "value": "마이크로소프트·애플 등 대형 기술주 반등. AP는 AMD·마이크론·엔비디아 약세를 보도했다. 테슬라는 합병 논의 종료와 투자의견 하향 부담. 개별 종목 확정 등락률 및 업종별 수치는 미확인. 12월 9일 FOMC에서 25bp 인상 전망이 보도됐으나 결정 전이다. 10일 소비자물가 발표도 예정돼 있다."
-            },
-            {
-              "type": "table",
-              "title": "관련 한국 종목",
-              "columns": [
-                "종목",
-                "연관성",
-                "사업 영향 경로"
-              ],
-              "rows": [
-                [
-                  "SK하이닉스",
-                  "직접 사업 연관",
-                  "AI 가속기용 HBM 및 서버 메모리"
-                ],
-                [
-                  "삼성전자",
-                  "간접",
-                  "메모리 업황 및 데이터센터 투자"
-                ],
-                [
-                  "한미반도체",
-                  "간접",
-                  "HBM 본딩 장비 수요"
-                ],
-                [
-                  "LG에너지솔루션",
-                  "간접",
-                  "전기차 배터리 사업 및 테슬라 투자심리"
-                ]
-              ]
-            },
-            {
-              "type": "text",
-              "value": "한국 기업의 신규 수주 및 실적 효과는 미확인. 미국 기술주 반등을 국내 반도체 전반의 상승으로 단정할 수 없다."
-            },
-            {
-              "type": "text",
-              "title": "G7 정상 중요 발언",
-              "value": "이번 검색에서 당일 신규 중요 발언은 확인하지 못했다."
-            },
-            {
-              "type": "text",
-              "title": "빅테크 수장 중요 발언",
-              "value": "당일 신규 개인 발언 미확인. 젠슨 황의 의회 출석 예정 보도는 발언 자체가 아니다."
-            },
-            {
-              "type": "link",
-              "label": "Reuters 12월 8일 마감",
-              "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
-            },
-            {
-              "type": "link",
-              "label": "AP 12월 8일 마감",
-              "url": "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50"
-            },
-            {
-              "type": "link",
-              "label": "NYSE 거래 달력",
-              "url": "https://www.nyse.com/trade/hours-calendars"
-            }
-          ],
-          "publishedAt": "2026-12-09T07:31:00+09:00",
-          "display": {
-            "headline": "미국 시황",
-            "badges": [
-              "최근 미국 정규장: 2026-12-08"
-            ],
-            "observedAt": "2026-12-09T06:51:17+09:00",
-            "sections": [
-              {
-                "id": "content-0",
-                "title": "미국 마감 시황",
-                "kind": "text",
-                "text": "12월 8일 미국 정규장은 한국시간 9일 06:00 종료. 기술주 반등으로 주요 지수 상승. Reuters와 AP의 마감 수치가 소폭 달라 아래는 Reuters 보도 기준이며 거래소 확정치는 미검증."
-              },
-              {
-                "id": "content-1",
-                "title": "주요 지수 마감 보도",
-                "kind": "bullets",
-                "items": [
-                  "지수: S&P 500 | Reuters 종가: 7255.63 | 등락률(%): 0.47 | AP 종가: 7257.08",
-                  "지수: 다우 | Reuters 종가: 50734.02 | 등락률(%): 0.62 | AP 종가: 50738.8",
-                  "지수: 나스닥 종합 | Reuters 종가: 24028.19 | 등락률(%): 0.85 | AP 종가: 24026.1"
-                ]
-              },
-              {
-                "id": "content-2",
-                "title": "시장 재료",
-                "kind": "text",
-                "text": "마이크로소프트·애플 등 대형 기술주 반등. AP는 AMD·마이크론·엔비디아 약세를 보도했다. 테슬라는 합병 논의 종료와 투자의견 하향 부담. 개별 종목 확정 등락률 및 업종별 수치는 미확인. 12월 9일 FOMC에서 25bp 인상 전망이 보도됐으나 결정 전이다. 10일 소비자물가 발표도 예정돼 있다."
-              },
-              {
-                "id": "content-3",
-                "title": "관련 한국 종목",
-                "kind": "bullets",
-                "items": [
-                  "종목: SK하이닉스 | 연관성: 직접 사업 연관 | 사업 영향 경로: AI 가속기용 HBM 및 서버 메모리",
-                  "종목: 삼성전자 | 연관성: 간접 | 사업 영향 경로: 메모리 업황 및 데이터센터 투자",
-                  "종목: 한미반도체 | 연관성: 간접 | 사업 영향 경로: HBM 본딩 장비 수요",
-                  "종목: LG에너지솔루션 | 연관성: 간접 | 사업 영향 경로: 전기차 배터리 사업 및 테슬라 투자심리"
-                ]
-              },
-              {
-                "id": "content-4",
-                "title": "",
-                "kind": "text",
-                "text": "한국 기업의 신규 수주 및 실적 효과는 미확인. 미국 기술주 반등을 국내 반도체 전반의 상승으로 단정할 수 없다."
-              },
-              {
-                "id": "content-5",
-                "title": "G7 정상 중요 발언",
-                "kind": "text",
-                "text": "이번 검색에서 당일 신규 중요 발언은 확인하지 못했다."
-              },
-              {
-                "id": "content-6",
-                "title": "빅테크 수장 중요 발언",
-                "kind": "text",
-                "text": "당일 신규 개인 발언 미확인. 젠슨 황의 의회 출석 예정 보도는 발언 자체가 아니다."
-              }
-            ]
-          },
-          "sources": [
-            {
-              "name": "Reuters 12월 8일 마감",
-              "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
-            },
-            {
-              "name": "AP 12월 8일 마감",
-              "url": "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50"
-            },
-            {
-              "name": "NYSE 거래 달력",
-              "url": "https://www.nyse.com/trade/hours-calendars"
-            }
-          ]
-        },
-        "16:10": {
-          "date": "2026-12-09",
-          "slot": "16:10",
-          "marketDate": "2026-12-09",
-          "asOf": "2026-12-09T15:53:42+09:00",
-          "content": [
-            {
-              "type": "text",
-              "title": "한국 마감 시황",
-              "value": "당일 정상 거래 확인. 정규장 확정 종가와 마감 수급은 검색에서 확보하지 못했다. 아래 수치는 장중 자료이며 종가가 아니다."
-            },
-            {
-              "type": "table",
-              "title": "장중 지수 (연합뉴스)",
-              "columns": [
-                "시각",
-                "코스피",
-                "등락률(%)",
-                "코스닥",
-                "등락률(%)"
-              ],
-              "rows": [
-                [
-                  "09:00",
-                  5241.31,
-                  -1.63,
-                  721.78,
-                  -1.06
-                ],
-                [
-                  "11:00",
-                  5297.85,
-                  -0.57,
-                  733.14,
-                  0.49
-                ]
-              ]
-            },
-            {
-              "type": "table",
-              "title": "11:00 장중 수급 (억원)",
-              "columns": [
-                "시장",
-                "외국인",
-                "기관",
-                "개인"
-              ],
-              "rows": [
-                [
-                  "코스피",
-                  -3403,
-                  -2594,
-                  3034
-                ],
-                [
-                  "코스닥",
-                  -1253,
-                  143,
-                  1166
-                ]
-              ]
-            },
-            {
-              "type": "text",
-              "title": "업종 및 종목 흐름 (11:00)",
-              "value": "운송·창고 +2.08%, 운송장비·부품 +1.95%, 기계·장비 +1.61%, 전기·전자 -1.34%. 삼성전자 -1.98%, SK하이닉스 -1.50%, LG에너지솔루션 +3.68%, 현대차 +2.03%, 에코프로비엠 +3.39%, 레인보우로보틱스 +3.28%. 모두 장중 수치."
-            },
-            {
-              "type": "text",
-              "title": "시장 해석",
-              "value": "외국인과 기관의 코스피 동반 매도 및 대형 반도체 약세가 오전 지수 부담으로 작용한 것으로 해석된다. 자동차·운송 및 일부 2차전지·로봇 종목은 상대 강세였다. 마감까지 지속 여부는 미확인."
-            },
-            {
-              "type": "text",
-              "title": "정부 및 대기업 수장 발언",
-              "value": "당일 시장에 중요한 신규 발언을 확보하지 못했다."
-            },
-            {
-              "type": "link",
-              "label": "연합뉴스 12월 9일 11:16 장중 보도",
-              "url": "https://www.yna.co.kr/view/AKR20261209081500008"
-            },
-            {
-              "type": "link",
-              "label": "12월 9일 장중 브리핑",
-              "url": "https://www.ant.wiki/blog/briefing/2026-12-09/mid"
-            }
-          ],
-          "publishedAt": "2026-12-09T15:53:42+09:00",
-          "display": {
-            "headline": "한국 시황",
-            "badges": [],
-            "observedAt": "2026-12-09T15:53:42+09:00",
-            "sections": [
-              {
-                "id": "content-0",
-                "title": "한국 마감 시황",
-                "kind": "text",
-                "text": "당일 정상 거래 확인. 정규장 확정 종가와 마감 수급은 검색에서 확보하지 못했다. 아래 수치는 장중 자료이며 종가가 아니다."
-              },
-              {
-                "id": "content-1",
-                "title": "장중 지수 (연합뉴스)",
-                "kind": "bullets",
-                "items": [
-                  "시각: 09:00 | 코스피: 5241.31 | 등락률(%): -1.63 | 코스닥: 721.78 | 등락률(%): -1.06",
-                  "시각: 11:00 | 코스피: 5297.85 | 등락률(%): -0.57 | 코스닥: 733.14 | 등락률(%): 0.49"
-                ]
-              },
-              {
-                "id": "content-2",
-                "title": "11:00 장중 수급 (억원)",
-                "kind": "bullets",
-                "items": [
-                  "시장: 코스피 | 외국인: -3403 | 기관: -2594 | 개인: 3034",
-                  "시장: 코스닥 | 외국인: -1253 | 기관: 143 | 개인: 1166"
-                ]
-              },
-              {
-                "id": "content-3",
-                "title": "업종 및 종목 흐름 (11:00)",
-                "kind": "text",
-                "text": "운송·창고 +2.08%, 운송장비·부품 +1.95%, 기계·장비 +1.61%, 전기·전자 -1.34%. 삼성전자 -1.98%, SK하이닉스 -1.50%, LG에너지솔루션 +3.68%, 현대차 +2.03%, 에코프로비엠 +3.39%, 레인보우로보틱스 +3.28%. 모두 장중 수치."
-              },
-              {
-                "id": "content-4",
-                "title": "시장 해석",
-                "kind": "text",
-                "text": "외국인과 기관의 코스피 동반 매도 및 대형 반도체 약세가 오전 지수 부담으로 작용한 것으로 해석된다. 자동차·운송 및 일부 2차전지·로봇 종목은 상대 강세였다. 마감까지 지속 여부는 미확인."
-              },
-              {
-                "id": "content-5",
-                "title": "정부 및 대기업 수장 발언",
-                "kind": "text",
-                "text": "당일 시장에 중요한 신규 발언을 확보하지 못했다."
-              }
-            ]
-          },
-          "sources": [
-            {
-              "name": "연합뉴스 12월 9일 11:16 장중 보도",
-              "url": "https://www.yna.co.kr/view/AKR20261209081500008"
-            },
-            {
-              "name": "12월 9일 장중 브리핑",
-              "url": "https://www.ant.wiki/blog/briefing/2026-12-09/mid"
-            }
-          ]
-        }
-      }
-    },
     {
       "date": "2026-12-10",
       "editions": {
@@ -839,6 +502,360 @@
             {
               "name": "미국 연준 12월 9일 FOMC 공식 발표",
               "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "editions": {
+        "07:11": {
+          "date": "2026-12-11",
+          "slot": "07:11",
+          "marketDate": "2026-12-10",
+          "asOf": "2026-12-11T06:53:46+09:00",
+          "content": [
+            {
+              "type": "text",
+              "title": "미국 마감 시황",
+              "value": "12월 10일 미국 정규장 마감(한국 11일 06:00). 물가와 추가 긴축 우려로 급락. AP 마감 보도 기준 S&P 500 구성 종목 약 95% 하락. 거래소 원시 종가 미검증."
+            },
+            {
+              "type": "table",
+              "title": "주요 지수 (AP 마감 보도)",
+              "columns": [
+                "지수",
+                "종가",
+                "등락률(%)"
+              ],
+              "rows": [
+                [
+                  "S&P 500",
+                  7046.57,
+                  -2.9
+                ],
+                [
+                  "다우",
+                  49148.59,
+                  -3.1
+                ],
+                [
+                  "나스닥 종합",
+                  23334.34,
+                  -3
+                ],
+                [
+                  "러셀 2000",
+                  2653.03,
+                  -3
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "title": "업종 흐름",
+              "value": "AI 관련주 다수 약세, 브로드컴은 예외적으로 상승. 업종별 확정 종가 등락률과 전체 거래대금 순위는 미확보. Stockanaliz의 시총 20억 달러 이상 종목 집계는 통신 -0.6%, 기초소재 -3.6%로 제시하나 지수 마감 보도와 집계 범위가 달라 참고용이다."
+            },
+            {
+              "type": "text",
+              "title": "물가와 금리",
+              "value": "11월 CPI 전년비 3.7%, 전월비 -0.1%, 근원 CPI 전년비 2.9% (AP·Reuters). 전일 연준은 기준금리를 4.00~4.25%로 25bp 인상. 추가 긴축 우려가 위험자산에 부담."
+            },
+            {
+              "type": "table",
+              "title": "브로드컴 실적 (SEC 공시, 12월 9일 장후)",
+              "columns": [
+                "항목",
+                "십억 달러",
+                "전년비(%)"
+              ],
+              "rows": [
+                [
+                  "4분기 매출",
+                  35.4,
+                  97
+                ],
+                [
+                  "4분기 AI 반도체 매출",
+                  22.3,
+                  245
+                ],
+                [
+                  "다음 분기 매출 전망",
+                  38.7,
+                  100
+                ],
+                [
+                  "다음 분기 AI 반도체 매출 전망",
+                  26,
+                  null
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "title": "미국 특징주",
+              "value": "브로드컴 상승, 엔비디아 약세(지연 공시의 규제·법적 위험), 캐터필러 장중 약 6% 하락(Nscale 데이터센터 건설 일시 중단 보도), 어도비 장중 약 3.2% 하락(매출 전망). 개별 확정 종가는 출처별 차이로 미검증. Stockanaliz의 시총 20억 달러 이상 종목 종가 집계에서는 Planet Labs +8.4%, Skydance +7.4%, Xpeng +6.5%, Birkenstock -20.3%; 전체 시장 순위 아님. 해당 종목의 구체적 상승·하락 재료는 미확인."
+            },
+            {
+              "type": "table",
+              "title": "관련 한국 종목",
+              "columns": [
+                "당일 재료",
+                "미국 기업/산업",
+                "한국 종목",
+                "연관성",
+                "예상 영향",
+                "근거 및 한계",
+                "출처"
+              ],
+              "rows": [
+                [
+                  "AI 반도체 매출 +245%",
+                  "브로드컴",
+                  "이수페타시스",
+                  "간접",
+                  "긍정 가능성",
+                  "고다층 PCB 생산은 공시 확인. 한화리서치 2024년 자료는 브로드컴 스위치 칩셋 교체 수요 및 AI 가속기 PCB 연관성을 설명. 신규 계약·실적 효과 미확인",
+                  "SEC 실적·KRX 사업보고서·한화리서치"
+                ],
+                [
+                  "AI ASIC 수요 확대",
+                  "브로드컴",
+                  "삼성전기",
+                  "간접",
+                  "긍정 가능성",
+                  "공식 제품 자료에 AI 가속기 및 네트워크 ASIC용 FC-BGA 명시. 브로드컴 직접 공급 및 신규 수주 미확인",
+                  "SEC 실적·삼성전기 제품 자료"
+                ],
+                [
+                  "AI 네트워크 수요 확대",
+                  "브로드컴",
+                  "롯데에너지머티리얼즈",
+                  "간접",
+                  "긍정 가능성",
+                  "이수페타시스와 AI 네트워크 PCB용 동박 공급 MOU를 2024년 발표. 실제 공급량 및 신규 수주 미확인",
+                  "SEC 실적·롯데에너지머티리얼즈 공식 발표"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "value": "직전 회차 삼성전자·가온칩스는 이번 재료와의 구체적 연결 근거 부족으로 제외. 세 종목 신규 선정. 전 상장사 전수 검증은 하지 않았으며 한국 주가 반응은 미확정. 금리 및 AI 투자 지연 위험도 존재한다."
+            },
+            {
+              "type": "text",
+              "title": "G7 정상 중요 발언",
+              "value": "12월 10일 트럼프 미국 대통령은 연준의 인상 결정에 불만을 표하고 금리 인하를 요구했다(Reuters). 통화정책 독립성 논쟁 및 정책 불확실성 확대 가능성. 다른 G7 정상 신규 중요 발언은 미확인."
+            },
+            {
+              "type": "text",
+              "title": "빅테크 수장 중요 발언",
+              "value": "12월 10일 젠슨 황은 미 하원 정보위원회 청문회에서 일부 지역 클라우드 업체에 공급하는 칩의 소유권 유지와 점검을 통한 재판매 방지 계획을 설명했다고 Reuters가 보도. 적용 범위와 실제 시행은 불확실. 호크 탄은 12월 9일 장후 실적 발표에서 다음 분기 AI 반도체 매출 260억 달러 전망을 제시(SEC)."
+            },
+            {
+              "type": "link",
+              "label": "AP 지수 마감",
+              "url": "https://apnews.com/article/e236400c210bfe20ab0fd642a35c89a8"
+            },
+            {
+              "type": "link",
+              "label": "AP 물가",
+              "url": "https://apnews.com/article/91b06fd7c2ed9c66f1bc146f8c0138eb"
+            },
+            {
+              "type": "link",
+              "label": "Reuters 시장 동향",
+              "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/"
+            },
+            {
+              "type": "link",
+              "label": "SEC 브로드컴 실적",
+              "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+            },
+            {
+              "type": "link",
+              "label": "연준 FOMC",
+              "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf"
+            },
+            {
+              "type": "link",
+              "label": "Stockanaliz 종목 집계",
+              "url": "https://stockanaliz.com/stock-market-today/2026-12-10/"
+            },
+            {
+              "type": "link",
+              "label": "미국 장중 특징주",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-midday-dec-10-markets-slide-on-inflation-data-and-caterpillar-falls-6/"
+            },
+            {
+              "type": "link",
+              "label": "이수페타시스 KRX 사업보고서",
+              "url": "https://kind.krx.co.kr/external/2026/03/23/001070/20260323004838/11011.htm"
+            },
+            {
+              "type": "link",
+              "label": "이수페타시스 한화리서치",
+              "url": "https://ssl.pstatic.net/imgstock/upload/research/company/1714446960549.pdf"
+            },
+            {
+              "type": "link",
+              "label": "삼성전기 제품 자료",
+              "url": "https://www.sem.samsung.com/kr/product/substrate/package-substrate.do"
+            },
+            {
+              "type": "link",
+              "label": "롯데에너지머티리얼즈 공식 발표",
+              "url": "https://www.lotteenergymaterials.com/pr/promotion_detail.do?seq=91"
+            },
+            {
+              "type": "link",
+              "label": "Reuters 트럼프 발언",
+              "url": "https://www.reuters.com/business/feds-warsh-doesnt-want-take-his-board-trump-says-2026-12-10/"
+            },
+            {
+              "type": "link",
+              "label": "Reuters 젠슨 황 발언",
+              "url": "https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/"
+            }
+          ],
+          "publishedAt": "2026-12-11T06:54:10+09:00",
+          "display": {
+            "headline": "미국 시황",
+            "badges": [
+              "최근 미국 정규장: 2026-12-10"
+            ],
+            "observedAt": "2026-12-11T06:53:46+09:00",
+            "sections": [
+              {
+                "id": "content-0",
+                "title": "미국 마감 시황",
+                "kind": "text",
+                "text": "12월 10일 미국 정규장 마감(한국 11일 06:00). 물가와 추가 긴축 우려로 급락. AP 마감 보도 기준 S&P 500 구성 종목 약 95% 하락. 거래소 원시 종가 미검증."
+              },
+              {
+                "id": "content-1",
+                "title": "주요 지수 (AP 마감 보도)",
+                "kind": "bullets",
+                "items": [
+                  "지수: S&P 500 | 종가: 7046.57 | 등락률(%): -2.9",
+                  "지수: 다우 | 종가: 49148.59 | 등락률(%): -3.1",
+                  "지수: 나스닥 종합 | 종가: 23334.34 | 등락률(%): -3",
+                  "지수: 러셀 2000 | 종가: 2653.03 | 등락률(%): -3"
+                ]
+              },
+              {
+                "id": "content-2",
+                "title": "업종 흐름",
+                "kind": "text",
+                "text": "AI 관련주 다수 약세, 브로드컴은 예외적으로 상승. 업종별 확정 종가 등락률과 전체 거래대금 순위는 미확보. Stockanaliz의 시총 20억 달러 이상 종목 집계는 통신 -0.6%, 기초소재 -3.6%로 제시하나 지수 마감 보도와 집계 범위가 달라 참고용이다."
+              },
+              {
+                "id": "content-3",
+                "title": "물가와 금리",
+                "kind": "text",
+                "text": "11월 CPI 전년비 3.7%, 전월비 -0.1%, 근원 CPI 전년비 2.9% (AP·Reuters). 전일 연준은 기준금리를 4.00~4.25%로 25bp 인상. 추가 긴축 우려가 위험자산에 부담."
+              },
+              {
+                "id": "content-4",
+                "title": "브로드컴 실적 (SEC 공시, 12월 9일 장후)",
+                "kind": "bullets",
+                "items": [
+                  "항목: 4분기 매출 | 십억 달러: 35.4 | 전년비(%): 97",
+                  "항목: 4분기 AI 반도체 매출 | 십억 달러: 22.3 | 전년비(%): 245",
+                  "항목: 다음 분기 매출 전망 | 십억 달러: 38.7 | 전년비(%): 100",
+                  "항목: 다음 분기 AI 반도체 매출 전망 | 십억 달러: 26 | 전년비(%): 미확인"
+                ]
+              },
+              {
+                "id": "content-5",
+                "title": "미국 특징주",
+                "kind": "text",
+                "text": "브로드컴 상승, 엔비디아 약세(지연 공시의 규제·법적 위험), 캐터필러 장중 약 6% 하락(Nscale 데이터센터 건설 일시 중단 보도), 어도비 장중 약 3.2% 하락(매출 전망). 개별 확정 종가는 출처별 차이로 미검증. Stockanaliz의 시총 20억 달러 이상 종목 종가 집계에서는 Planet Labs +8.4%, Skydance +7.4%, Xpeng +6.5%, Birkenstock -20.3%; 전체 시장 순위 아님. 해당 종목의 구체적 상승·하락 재료는 미확인."
+              },
+              {
+                "id": "content-6",
+                "title": "관련 한국 종목",
+                "kind": "bullets",
+                "items": [
+                  "당일 재료: AI 반도체 매출 +245% | 미국 기업/산업: 브로드컴 | 한국 종목: 이수페타시스 | 연관성: 간접 | 예상 영향: 긍정 가능성 | 근거 및 한계: 고다층 PCB 생산은 공시 확인. 한화리서치 2024년 자료는 브로드컴 스위치 칩셋 교체 수요 및 AI 가속기 PCB 연관성을 설명. 신규 계약·실적 효과 미확인 | 출처: SEC 실적·KRX 사업보고서·한화리서치",
+                  "당일 재료: AI ASIC 수요 확대 | 미국 기업/산업: 브로드컴 | 한국 종목: 삼성전기 | 연관성: 간접 | 예상 영향: 긍정 가능성 | 근거 및 한계: 공식 제품 자료에 AI 가속기 및 네트워크 ASIC용 FC-BGA 명시. 브로드컴 직접 공급 및 신규 수주 미확인 | 출처: SEC 실적·삼성전기 제품 자료",
+                  "당일 재료: AI 네트워크 수요 확대 | 미국 기업/산업: 브로드컴 | 한국 종목: 롯데에너지머티리얼즈 | 연관성: 간접 | 예상 영향: 긍정 가능성 | 근거 및 한계: 이수페타시스와 AI 네트워크 PCB용 동박 공급 MOU를 2024년 발표. 실제 공급량 및 신규 수주 미확인 | 출처: SEC 실적·롯데에너지머티리얼즈 공식 발표"
+                ]
+              },
+              {
+                "id": "content-7",
+                "title": "",
+                "kind": "text",
+                "text": "직전 회차 삼성전자·가온칩스는 이번 재료와의 구체적 연결 근거 부족으로 제외. 세 종목 신규 선정. 전 상장사 전수 검증은 하지 않았으며 한국 주가 반응은 미확정. 금리 및 AI 투자 지연 위험도 존재한다."
+              },
+              {
+                "id": "content-8",
+                "title": "G7 정상 중요 발언",
+                "kind": "text",
+                "text": "12월 10일 트럼프 미국 대통령은 연준의 인상 결정에 불만을 표하고 금리 인하를 요구했다(Reuters). 통화정책 독립성 논쟁 및 정책 불확실성 확대 가능성. 다른 G7 정상 신규 중요 발언은 미확인."
+              },
+              {
+                "id": "content-9",
+                "title": "빅테크 수장 중요 발언",
+                "kind": "text",
+                "text": "12월 10일 젠슨 황은 미 하원 정보위원회 청문회에서 일부 지역 클라우드 업체에 공급하는 칩의 소유권 유지와 점검을 통한 재판매 방지 계획을 설명했다고 Reuters가 보도. 적용 범위와 실제 시행은 불확실. 호크 탄은 12월 9일 장후 실적 발표에서 다음 분기 AI 반도체 매출 260억 달러 전망을 제시(SEC)."
+              }
+            ]
+          },
+          "sources": [
+            {
+              "name": "AP 지수 마감",
+              "url": "https://apnews.com/article/e236400c210bfe20ab0fd642a35c89a8"
+            },
+            {
+              "name": "AP 물가",
+              "url": "https://apnews.com/article/91b06fd7c2ed9c66f1bc146f8c0138eb"
+            },
+            {
+              "name": "Reuters 시장 동향",
+              "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/"
+            },
+            {
+              "name": "SEC 브로드컴 실적",
+              "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+            },
+            {
+              "name": "연준 FOMC",
+              "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf"
+            },
+            {
+              "name": "Stockanaliz 종목 집계",
+              "url": "https://stockanaliz.com/stock-market-today/2026-12-10/"
+            },
+            {
+              "name": "미국 장중 특징주",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-midday-dec-10-markets-slide-on-inflation-data-and-caterpillar-falls-6/"
+            },
+            {
+              "name": "이수페타시스 KRX 사업보고서",
+              "url": "https://kind.krx.co.kr/external/2026/03/23/001070/20260323004838/11011.htm"
+            },
+            {
+              "name": "이수페타시스 한화리서치",
+              "url": "https://ssl.pstatic.net/imgstock/upload/research/company/1714446960549.pdf"
+            },
+            {
+              "name": "삼성전기 제품 자료",
+              "url": "https://www.sem.samsung.com/kr/product/substrate/package-substrate.do"
+            },
+            {
+              "name": "롯데에너지머티리얼즈 공식 발표",
+              "url": "https://www.lotteenergymaterials.com/pr/promotion_detail.do?seq=91"
+            },
+            {
+              "name": "Reuters 트럼프 발언",
+              "url": "https://www.reuters.com/business/feds-warsh-doesnt-want-take-his-board-trump-says-2026-12-10/"
+            },
+            {
+              "name": "Reuters 젠슨 황 발언",
+              "url": "https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/"
             }
           ]
         }
