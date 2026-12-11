@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T07:34:08+09:00",
+  "updatedAt": "2026-12-12T07:34:01+09:00",
   "navigation": {
     "previous": [
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "slot": "08:00",
         "state": "published"
       }
     ],
     "today": [
       {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "slot": "08:00",
         "state": "published"
       }
@@ -19,619 +19,6 @@
     "next": []
   },
   "days": [
-    {
-      "date": "2026-12-10",
-      "displaySlots": [
-        "08:00"
-      ],
-      "sessions": [
-        {
-          "slot": "08:00",
-          "asOf": "2026-12-10T07:35:14+09:00",
-          "publishedAt": "2026-12-10T07:35:46+09:00",
-          "foreignNews": [
-            {
-              "id": "20261210-fomc-hike",
-              "impactRank": 1,
-              "title": "연준, 기준금리 25bp 인상(4.00~4.25%) 만장일치. 점도표 중간값 2027년 2회 추가 인상",
-              "summary": "12/9 FOMC에서 투표권자 12명 전원 찬성으로 0.25%p 인상, 올해 두 번째 인상. 점도표 중간값은 2027년 2회 추가 인상. 18명 중 17명이 2회 이상, 8명이 3회 인상 예상했다는 보도. 2027년 실업률 전망 4.1%→4.2%. 워시 의장은 '인플레이션이 너무 높다'면서도 '악화되고 있다고는 보지 않는다'고 발언, 1월 추가 인상 여부는 확답 회피. 점도표 공표 중단 시사 보도도 있음. 종가 수치는 매체별로 차이: S&P500 보합(CNBC·NBC), -0.4%(야후 일부 기사).",
-              "issuer": "미국 연방준비제도(FOMC)",
-              "region": "foreign",
-              "announcedAt": "2026-12-09T14:00:00-05:00",
-              "publishedAt": "2026-12-09",
-              "checkedAt": "2026-12-10T07:35:14+09:00",
-              "sourceName": "NBC News",
-              "sourceUrl": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-rcna613372",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "CNBC",
-                  "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
-                },
-                {
-                  "name": "Yahoo Finance",
-                  "url": "https://finance.yahoo.com/economy/policy/article/the-fed-is-all-but-certain-to-raise-rates-today-the-bigger-questions-how-many-more-hikes-are-coming-and-what-will-warsh-say-131237317.html"
-                },
-                {
-                  "name": "네이트(연합뉴스 종합)",
-                  "url": "https://m.news.nate.com/view/20261210n02070"
-                },
-                {
-                  "name": "이코노믹리뷰",
-                  "url": "https://www.econovill.com/news/articleView.html?idxno=760240"
-                }
-              ],
-              "category": "통화정책",
-              "market": "US,KR",
-              "relatedThemes": [
-                "금리",
-                "FOMC"
-              ],
-              "relatedStocks": [],
-              "reaction": {
-                "us": "발표 직후 S&P500·나스닥 장중 최대 -1.4%·-1.5%, 다우 약 -600포인트(1.2%) 후 기자회견 중 낙폭 축소. 종가 보합권, 나스닥 +0.16%(이코노믹리뷰, 12/10 보도). VIX 20.73(-1.1)",
-                "kr": "확인 안 됨(한국 장 개장 전)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "fomc-202612-decision",
-              "factKey": "fomc-hike-25bp-dots-2027"
-            },
-            {
-              "id": "20261210-oil-settle",
-              "impactRank": 4,
-              "title": "유가 하락: WTI 82.01달러(-0.3%), 브렌트 89.70달러(-1.2%). 미 원유재고 240만배럴 증가",
-              "summary": "Rigzone(16:24 EST) 기준 WTI 1월물 82.01달러, 브렌트 2월물 89.70달러 마감. EIA 원유재고 240만배럴 증가, 전략비축유(SPR) 340만배럴 감소. 중동 유조선 공격 우려는 지속. 다른 매체는 WTI 82.35달러 마감 등 다른 수치를 보도해 출처 간 차이 있음.",
-              "issuer": "미국 에너지정보청(EIA)·원유 선물시장",
-              "region": "foreign",
-              "announcedAt": "2026-12-09",
-              "publishedAt": "2026-12-09",
-              "checkedAt": "2026-12-10T07:35:14+09:00",
-              "sourceName": "Rigzone",
-              "sourceUrl": "https://www.rigzone.com/news/oil_steadies_in_light_trading-09-dec-2026-185277-article",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "Grafa",
-                  "url": "https://grafa.com/en/news/united-states/oil-prices-steady-us-crude-inventories-build-december-2026"
-                },
-                {
-                  "name": "HDFC Sky",
-                  "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment"
-                }
-              ],
-              "category": "원자재",
-              "market": "US,KR",
-              "relatedThemes": [
-                "유가",
-                "에너지"
-              ],
-              "relatedStocks": [],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "확인 안 됨"
-              },
-              "causalityNote": "매체 해석",
-              "status": "출처불일치",
-              "eventKey": "oil-1209",
-              "factKey": "oil-settle-wti8201-brent8970"
-            },
-            {
-              "id": "20261210-micron-buyback",
-              "impactRank": 5,
-              "title": "마이크론, CHIPS법 연계 자사주 매입 제한 2년 만에 해제. 주가 11.11% 상승, 반도체지수 3.29% 상승",
-              "summary": "미국 반도체지원법 보조금 조건으로 2024년부터 막혀 있던 마이크론의 자사주 매입 제한이 12/9 해제됐다는 보도(야후파이낸스 인용). 이사회는 앞서 매입 한도를 100억달러에서 351.6억달러로 확대. 실제 매입 규모는 설비투자 후 잉여현금흐름에 좌우된다는 분석. 회사 원문 발표는 확인 못함. 마이크론 회계 1분기 실적은 12/17 발표 예정.",
-              "issuer": "마이크론 테크놀로지",
-              "region": "foreign",
-              "announcedAt": "2026-12-09",
-              "publishedAt": "2026-12-10",
-              "checkedAt": "2026-12-10T07:35:14+09:00",
-              "sourceName": "미디어펜",
-              "sourceUrl": "https://www.mediapen.com/news/view/1143676",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "한국경제TV",
-                  "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100016"
-                },
-                {
-                  "name": "뉴스1",
-                  "url": "https://www.news1.kr/world/international-economy/6381323"
-                },
-                {
-                  "name": "아주경제",
-                  "url": "https://www.ajunews.com/view/20261210071910510"
-                },
-                {
-                  "name": "녹색경제신문",
-                  "url": "https://www.greened.kr/news/articleView.html?idxno=356923"
-                }
-              ],
-              "category": "반도체·주주환원",
-              "market": "US,KR",
-              "relatedThemes": [
-                "메모리 반도체",
-                "자사주"
-              ],
-              "relatedStocks": [
-                "마이크론",
-                "SK하이닉스",
-                "삼성전자",
-                "AMD"
-              ],
-              "reaction": {
-                "us": "마이크론 +11.11%(739.08달러), 필라델피아 반도체지수 +3.29%(9,228.14), AMD +4.51%, SK하이닉스 ADR +4.73%(12/9 종가, 12/10 보도)",
-                "kr": "확인 안 됨(한국 장 개장 전)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "micron-buyback-unlock-1209",
-              "factKey": "micron-buyback-restriction-lifted"
-            },
-            {
-              "id": "20261210-broadcom-fy26q4",
-              "impactRank": 6,
-              "title": "브로드컴 4분기 매출 354.4억달러(+97%), AI칩 매출 223억달러(+245%). 다음 분기 매출 전망 약 387억달러",
-              "summary": "12/9 장 마감 후 발표. 2026 회계연도 4분기(8~10월) 매출 354.4억달러(LSEG 예상 348.8억), AI 반도체 매출 223억달러(예상 213억), 조정 EPS 3.91달러(예상 3.81). 다음 분기 매출 전망 약 387억달러(예상 372.1억). 한 매체는 이를 연간 전망으로 표기해 출처 간 차이 있음. Non-GAAP 매출총이익률 72.6%로 전분기·전년 대비 하락.",
-              "issuer": "브로드컴",
-              "region": "foreign",
-              "announcedAt": "2026-12-09",
-              "publishedAt": "2026-12-10T06:51:37+09:00",
-              "checkedAt": "2026-12-10T07:35:14+09:00",
-              "sourceName": "글로벌이코노믹",
-              "sourceUrl": "https://www.g-enews.com/article/World/2026/12/20261210065137698e250e8e188_1",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "네이트",
-                  "url": "https://m.news.nate.com/view/20261210n03120"
-                },
-                {
-                  "name": "서플",
-                  "url": "https://supple.kr/news/cmxgo8ulojtk7ffe85vgeunn0"
-                }
-              ],
-              "category": "실적·AI반도체",
-              "market": "US,KR",
-              "relatedThemes": [
-                "AI 반도체",
-                "ASIC"
-              ],
-              "relatedStocks": [
-                "브로드컴"
-              ],
-              "reaction": {
-                "us": "시간외 약 1% 상승(한때 2% 안팎), 12/10 보도",
-                "kr": "확인 안 됨(한국 장 개장 전)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "broadcom-fy26q4",
-              "factKey": "broadcom-q4-rev-3544"
-            },
-            {
-              "id": "20261210-nvidia-10q-filed",
-              "impactRank": 7,
-              "title": "엔비디아, 연기했던 3분기 10-Q를 12/9 장 마감 후 제출. 시간외 상승 마감",
-              "summary": "엔비디아는 내부통제 중대한 취약점을 이유로 12/4 10-Q 지연을 공시했고 연장 시한은 12/9. 마켓스크리너는 12/9 제출 헤드라인을, InvestingLive는 16:42 ET경 제출 헤드라인이 철회 후 재게시됐고 문서에 경고 3가지가 담겼다고 보도. SEC EDGAR 원문은 확인 못함. 시간외 가격 수치는 출처마다 다름.",
-              "issuer": "엔비디아",
-              "region": "foreign",
-              "announcedAt": "2026-12-09",
-              "publishedAt": "2026-12-09",
-              "checkedAt": "2026-12-10T07:35:14+09:00",
-              "sourceName": "MarketScreener",
-              "sourceUrl": "https://www.marketscreener.com/news/nvidia-files-its-quarterly-10-q-report-with-the-us-securities-and-exchange-commission-ce7850dbdd8bf123",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "InvestingLive",
-                  "url": "https://investinglive.com/stocks/nvidia-s-stop-start-10-q-carries-three-warnings-yet-shares-finish-after-hours-higher/"
-                },
-                {
-                  "name": "Yahoo Finance",
-                  "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stocks-rise-1-25-174722982.html"
-                }
-              ],
-              "category": "공시·지배구조",
-              "market": "US,KR",
-              "relatedThemes": [
-                "AI 반도체"
-              ],
-              "relatedStocks": [
-                "엔비디아"
-              ],
-              "reaction": {
-                "us": "장중 09:35 ET +1.25%(131.48달러, 야후파이낸스). 시간외 상승 마감(InvestingLive), 수치는 확인 안 됨",
-                "kr": "확인 안 됨(한국 장 개장 전)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "nvidia-10q-q3fy27",
-              "factKey": "nvidia-10q-filed-1209"
-            },
-            {
-              "id": "20261210-msft-eu-dma-reaction",
-              "impactRank": 8,
-              "title": "마이크로소프트 4.60% 하락(15:30 기준). EU의 Azure 게이트키퍼 지정 영향 보도",
-              "summary": "EU가 Azure를 디지털시장법(DMA) 게이트키퍼로 지정해 6개월 내 경쟁 클라우드와 상호운용성 개선 의무가 생겼고, 이에 MS 주가가 하락했다는 보도. 지정 자체는 직전 회차에 수집된 재료이며 이번 항목은 주가 반응이라는 새 사실. 단일 매체 보도.",
-              "issuer": "유럽연합 집행위원회·마이크로소프트",
-              "region": "foreign",
-              "announcedAt": "2026-12-09",
-              "publishedAt": "2026-12-10",
-              "checkedAt": "2026-12-10T07:35:14+09:00",
-              "sourceName": "미디어펜",
-              "sourceUrl": "https://www.mediapen.com/news/view/1143678",
-              "sourceType": "secondary",
-              "additionalSources": [],
-              "category": "규제·클라우드",
-              "market": "US",
-              "relatedThemes": [
-                "클라우드",
-                "빅테크 규제"
-              ],
-              "relatedStocks": [
-                "마이크로소프트"
-              ],
-              "reaction": {
-                "us": "MS 15:30 ET 기준 -4.60%(455달러선), 전날 +4%에서 반전(미디어펜)",
-                "kr": "확인 안 됨"
-              },
-              "causalityNote": "매체 해석",
-              "status": "단일출처",
-              "eventKey": "msft-eu-dma-reaction-1209",
-              "factKey": "msft-down-4-6pct-1209"
-            }
-          ],
-          "domesticNews": [
-            {
-              "id": "20261210-kospi-close-1209",
-              "impactRank": 2,
-              "title": "코스피 1.27% 하락 5,260.88 마감, 4거래일 연속 하락. 외국인 1.1조원 순매도",
-              "summary": "12/9 코스피 5,260.88(-1.27%), 코스닥 724.63(-0.67%). FOMC 경계감. 외국인 유가증권시장 1조1,182억원, 기관 4,973억원 순매도(뉴스핌 등). 외국인 순매도를 9,200억원대로 보도한 매체도 있어 차이 있음. 삼성전자 종가 182,400원(-2.46%) 또는 182,000원(-2.67%)으로 매체별 차이, SK하이닉스 1,229,000원(-3.23%).",
-              "issuer": "한국거래소(시세)",
-              "region": "domestic",
-              "announcedAt": "2026-12-09T15:30:00+09:00",
-              "publishedAt": "2026-12-09",
-              "checkedAt": "2026-12-10T07:35:14+09:00",
-              "sourceName": "뉴스핌",
-              "sourceUrl": "https://www.newspim.com/news/view/20261209000862",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "머니투데이방송",
-                  "url": "https://news.mtn.co.kr/article/2026120915390955106"
-                },
-                {
-                  "name": "글로벌이코노믹",
-                  "url": "https://www.g-enews.com/article/Economy/2026/12/202612091544592812923c501012_1"
-                },
-                {
-                  "name": "포커스타임스",
-                  "url": "https://focustimes.co.kr/View.aspx?No=4350751"
-                }
-              ],
-              "category": "지수",
-              "market": "KR",
-              "relatedThemes": [
-                "FOMC",
-                "반도체"
-              ],
-              "relatedStocks": [
-                "삼성전자",
-                "SK하이닉스"
-              ],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "코스피 -1.27%, 코스닥 -0.67%, SK하이닉스 -3.23%(12/9 종가)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "kospi-close-1209",
-              "factKey": "kospi-5260-foreign-sell"
-            },
-            {
-              "id": "20261210-krw-1209",
-              "impactRank": 3,
-              "title": "원·달러 1,319.90원(15:30 매매기준율, -0.30원)",
-              "summary": "12/9 서울외환시장 15:30 기준 미국 달러 매매기준율 1,319.90원, 전 거래일 대비 0.30원 하락. 오전 하나은행 고시 1,319.50원 보합.",
-              "issuer": "서울외환시장",
-              "region": "domestic",
-              "announcedAt": "2026-12-09T15:30:00+09:00",
-              "publishedAt": "2026-12-09",
-              "checkedAt": "2026-12-10T07:35:14+09:00",
-              "sourceName": "철강금속신문",
-              "sourceUrl": "https://www.snmnews.com/news/articleView.html?idxno=578533",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "잡포스트",
-                  "url": "https://www.job-post.co.kr/news/articleView.html?idxno=243978"
-                }
-              ],
-              "category": "환율",
-              "market": "KR",
-              "relatedThemes": [
-                "환율"
-              ],
-              "relatedStocks": [],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "확인 안 됨"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "krw-usd-1209",
-              "factKey": "krw-131990-1209"
-            },
-            {
-              "id": "20261210-samsung-modexus",
-              "impactRank": 9,
-              "title": "삼성전자, 미국 공조업체 모덱서스 지분 100% 144.6억달러(약 19조원)에 현금 인수 공시",
-              "summary": "12/9 이사회 승인 후 공시. 미국 자회사 SEA가 특수목적법인(Santana WI Holdings)을 세워 모덱서스와 합병, SEA가 지분 100% 보유. 원화 약 19조198억원(12/8 환율 1,315.20원 기준), 최종 금액은 종결 시 확정. 2017년 하만(80억달러) 이후 최대, 자기자본의 약 4.4%. 2027년 3분기 내 종결 목표(모덱서스 주총·각국 기업결합 승인 필요). 일부 매체는 145억달러로 반올림 표기. 인수 결정이 한국 본사 이사회에서 처음 이뤄져 domestic으로 분류.",
-              "issuer": "삼성전자",
-              "region": "domestic",
-              "announcedAt": "2026-12-09",
-              "publishedAt": "2026-12-09",
-              "checkedAt": "2026-12-10T07:35:14+09:00",
-              "sourceName": "EBN",
-              "sourceUrl": "https://www.ebn.co.kr/news/articleView.html?idxno=1734239",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "세계일보",
-                  "url": "https://www.segye.com/newsView/20261209503838"
-                },
-                {
-                  "name": "CBC뉴스",
-                  "url": "https://www.cbci.co.kr/news/articleView.html?idxno=634640"
-                },
-                {
-                  "name": "뉴데일리",
-                  "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950048.html"
-                }
-              ],
-              "category": "인수합병·데이터센터",
-              "market": "KR",
-              "relatedThemes": [
-                "AI 데이터센터",
-                "냉각·공조"
-              ],
-              "relatedStocks": [
-                "삼성전자"
-              ],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "삼성전자 12/9 종가 -2.46%(182,400원) 또는 -2.67%(182,000원), 매체별 차이"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "samsung-modexus-acquisition",
-              "factKey": "samsung-modexus-disclosure-1446"
-            },
-            {
-              "id": "20261210-hanwhaocean-lngc10",
-              "impactRank": 10,
-              "title": "한화오션, 미주 지역 LNG운반선 10척 건조 계약 공시",
-              "summary": "12/9 09:39 단일판매·공급계약체결 공시. 미주 지역 선주와 LNG운반선 10척. 계약금액은 검색 결과에서 확인 못함.",
-              "issuer": "한화오션",
-              "region": "domestic",
-              "announcedAt": "2026-12-09",
-              "publishedAt": "2026-12-09",
-              "checkedAt": "2026-12-10T07:35:14+09:00",
-              "sourceName": "스페셜타임스",
-              "sourceUrl": "https://www.specialtimes.co.kr/news/articleView.html?idxno=495980",
-              "sourceType": "secondary",
-              "additionalSources": [],
-              "category": "조선",
-              "market": "KR",
-              "relatedThemes": [
-                "조선",
-                "LNG"
-              ],
-              "relatedStocks": [
-                "한화오션"
-              ],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "확인 안 됨"
-              },
-              "causalityNote": "공식 확인",
-              "status": "단일출처",
-              "eventKey": "hanwhaocean-lngc10-1209",
-              "factKey": "hanwhaocean-lngc10-1209-contract"
-            },
-            {
-              "id": "20261210-hanjin-hi-holdings-gas",
-              "impactRank": 11,
-              "title": "한진중공업홀딩스 자회사 대륜이엔에스, 연료전지용 도시가스 공급계약 877억원",
-              "summary": "12/9 14:40 공시(자회사 주요경영사항). 계약금액 87,700,078,800원.",
-              "issuer": "한진중공업홀딩스",
-              "region": "domestic",
-              "announcedAt": "2026-12-09",
-              "publishedAt": "2026-12-09",
-              "checkedAt": "2026-12-10T07:35:14+09:00",
-              "sourceName": "스페셜타임스",
-              "sourceUrl": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496141",
-              "sourceType": "secondary",
-              "additionalSources": [],
-              "category": "도시가스·연료전지",
-              "market": "KR",
-              "relatedThemes": [
-                "연료전지"
-              ],
-              "relatedStocks": [
-                "한진중공업홀딩스"
-              ],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "확인 안 됨"
-              },
-              "causalityNote": "공식 확인",
-              "status": "단일출처",
-              "eventKey": "hanjin-hi-daeryun-gas-1209",
-              "factKey": "hanjin-hi-daeryun-gas-1209-contract"
-            },
-            {
-              "id": "20261210-adtechnology-asic",
-              "impactRank": 12,
-              "title": "에이디테크놀로지, 주문형 반도체(ASIC) 개발 계약 273.6억원",
-              "summary": "12/9 17:10 공시. 확정 계약금액 27,361,420,800원, 계약일 12/8.",
-              "issuer": "에이디테크놀로지",
-              "region": "domestic",
-              "announcedAt": "2026-12-09",
-              "publishedAt": "2026-12-09",
-              "checkedAt": "2026-12-10T07:35:14+09:00",
-              "sourceName": "스페셜타임스",
-              "sourceUrl": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496273",
-              "sourceType": "secondary",
-              "additionalSources": [],
-              "category": "반도체 설계",
-              "market": "KR",
-              "relatedThemes": [
-                "ASIC",
-                "디자인하우스"
-              ],
-              "relatedStocks": [
-                "에이디테크놀로지"
-              ],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "확인 안 됨"
-              },
-              "causalityNote": "공식 확인",
-              "status": "단일출처",
-              "eventKey": "adtechnology-asic-1209",
-              "factKey": "adtechnology-asic-1209-contract"
-            },
-            {
-              "id": "20261210-dasco-apartment",
-              "impactRank": 13,
-              "title": "다스코, 용인 성복동 공동주택 신축공사 351억원 수주",
-              "summary": "12/9 10:40 공시. 계약금액 35,100,000,000원.",
-              "issuer": "다스코",
-              "region": "domestic",
-              "announcedAt": "2026-12-09",
-              "publishedAt": "2026-12-09",
-              "checkedAt": "2026-12-10T07:35:14+09:00",
-              "sourceName": "스페셜타임스",
-              "sourceUrl": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496035",
-              "sourceType": "secondary",
-              "additionalSources": [],
-              "category": "건설",
-              "market": "KR",
-              "relatedThemes": [
-                "건설"
-              ],
-              "relatedStocks": [
-                "다스코"
-              ],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "확인 안 됨"
-              },
-              "causalityNote": "공식 확인",
-              "status": "단일출처",
-              "eventKey": "dasco-seongbok-1209",
-              "factKey": "dasco-seongbok-1209-contract"
-            },
-            {
-              "id": "20261210-camus-ulsan",
-              "impactRank": 14,
-              "title": "까뮤이앤씨, 울산 자동차 일반산업단지 조성공사 200억원 수주",
-              "summary": "12/9 10:39 공시. 계약금액 20,040,619,624원.",
-              "issuer": "까뮤이앤씨",
-              "region": "domestic",
-              "announcedAt": "2026-12-09",
-              "publishedAt": "2026-12-09",
-              "checkedAt": "2026-12-10T07:35:14+09:00",
-              "sourceName": "스페셜타임스",
-              "sourceUrl": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496028",
-              "sourceType": "secondary",
-              "additionalSources": [],
-              "category": "건설",
-              "market": "KR",
-              "relatedThemes": [
-                "건설"
-              ],
-              "relatedStocks": [
-                "까뮤이앤씨"
-              ],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "확인 안 됨"
-              },
-              "causalityNote": "공식 확인",
-              "status": "단일출처",
-              "eventKey": "camus-ulsan-1209",
-              "factKey": "camus-ulsan-1209-contract"
-            },
-            {
-              "id": "20261210-meerecompany-equip",
-              "impactRank": 15,
-              "title": "미래컴퍼니, 반도체 제조 장비 64.09억원 공급계약",
-              "summary": "12/9 10:39 공시. 확정 계약금액 6,409,000,000원.",
-              "issuer": "미래컴퍼니",
-              "region": "domestic",
-              "announcedAt": "2026-12-09",
-              "publishedAt": "2026-12-09",
-              "checkedAt": "2026-12-10T07:35:14+09:00",
-              "sourceName": "스페셜타임스",
-              "sourceUrl": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496030",
-              "sourceType": "secondary",
-              "additionalSources": [],
-              "category": "반도체 장비",
-              "market": "KR",
-              "relatedThemes": [
-                "반도체 장비"
-              ],
-              "relatedStocks": [
-                "미래컴퍼니"
-              ],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "확인 안 됨"
-              },
-              "causalityNote": "공식 확인",
-              "status": "단일출처",
-              "eventKey": "meerecompany-equip-1209",
-              "factKey": "meerecompany-equip-1209-contract"
-            },
-            {
-              "id": "20261210-yooshin-vietnam-hsr",
-              "impactRank": 16,
-              "title": "유신, 베트남 북남 고속철도 타당성조사·기본설계 사업 계약",
-              "summary": "12/9 14:41 공시. 계약금액은 검색 결과에서 확인 못함.",
-              "issuer": "유신",
-              "region": "domestic",
-              "announcedAt": "2026-12-09",
-              "publishedAt": "2026-12-09",
-              "checkedAt": "2026-12-10T07:35:14+09:00",
-              "sourceName": "스페셜타임스",
-              "sourceUrl": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496143",
-              "sourceType": "secondary",
-              "additionalSources": [],
-              "category": "엔지니어링",
-              "market": "KR",
-              "relatedThemes": [
-                "베트남 인프라",
-                "고속철도"
-              ],
-              "relatedStocks": [
-                "유신"
-              ],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "확인 안 됨"
-              },
-              "causalityNote": "공식 확인",
-              "status": "단일출처",
-              "eventKey": "yooshin-vietnam-hsr-1209",
-              "factKey": "yooshin-vietnam-hsr-1209-contract"
-            }
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-12-11",
       "displaySlots": [
@@ -1191,6 +578,400 @@
               "status": "확인",
               "eventKey": "pharmicell-doosan-1210",
               "factKey": "pharmicell-96"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "displaySlots": [
+        "08:00"
+      ],
+      "sessions": [
+        {
+          "slot": "08:00",
+          "asOf": "2026-12-12T07:33:29+09:00",
+          "publishedAt": "2026-12-12T07:34:01+09:00",
+          "foreignNews": [
+            {
+              "id": "20261212-us-close-1211",
+              "impactRank": 2,
+              "title": "뉴욕증시 혼조: 나스닥 +1.09%(23,587.96), S&P500 +0.28%(7,066.17), 다우 -0.31%(48,993.88). 주간 3대 지수 하락",
+              "summary": "12/11 기술주 저가 매수로 나스닥·S&P500 상승, 유가 급락에 따른 에너지주 약세로 다우 하락. 엔비디아 +1.45%, 마이크론 +6.62%(756.75달러), AMD +3.15%, 엑손모빌 -5.26%, 셰브런 -5.53%, 코어위브 -7.24%, 네비우스 -6.58%. 주간 다우 -3.48%, S&P500 -3.16%, 나스닥 -2.48%. S&P500은 10% 조정선 위 약 29포인트. 다우 종가는 48,993.88/48,993.89로 표기 차이.",
+              "issuer": "뉴욕증권거래소·나스닥(시세)",
+              "region": "foreign",
+              "announcedAt": "2026-12-11T16:00:00-05:00",
+              "publishedAt": "2026-12-12",
+              "checkedAt": "2026-12-12T07:33:29+09:00",
+              "sourceName": "이투데이",
+              "sourceUrl": "https://www.etoday.co.kr/news/view/2660010",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+                },
+                {
+                  "name": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+                },
+                {
+                  "name": "디지털타임스",
+                  "url": "https://www.dt.co.kr/article/12100215"
+                },
+                {
+                  "name": "미디어펜",
+                  "url": "https://www.mediapen.com/news/view/1144349"
+                }
+              ],
+              "category": "지수",
+              "market": "US,KR",
+              "relatedThemes": [
+                "반도체",
+                "에너지"
+              ],
+              "relatedStocks": [
+                "엔비디아",
+                "마이크론",
+                "AMD",
+                "엑손모빌",
+                "셰브런",
+                "코어위브"
+              ],
+              "reaction": {
+                "us": "나스닥 +1.09%, S&P500 +0.28%, 다우 -0.31%(12/11 종가, 12/12 보도)",
+                "kr": "확인 안 됨(12/12 토요일 휴장)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "us-close-1211",
+              "factKey": "us-mixed-1211"
+            },
+            {
+              "id": "20261212-oil-plunge-1211",
+              "impactRank": 3,
+              "title": "유가 급락: WTI 77.20달러(-5.75%), 브렌트 84.77달러(-6.00%). 8월 이후 최저, 이란 협상 기대",
+              "summary": "12/11 WTI 77.20달러(-4.71달러), 브렌트 84.77달러(-5.41달러) 마감(2개 매체 일치). 주간 7% 이상 하락. 매체는 이란·중동 긴장 완화 기대에 따른 지정학 프리미엄 축소, 미 하원의 이란 전쟁 제한 표결, 2027년 공급 과잉 전망(IEA 잉여 전망 하루 250만배럴로 축소)을 제시. 네타냐후 총리 실각 보도는 단일 매체(FinanceFeeds) 내용. 장중 수치를 보도한 매체는 WTI 76~77달러, 브렌트 83~87달러로 차이.",
+              "issuer": "원유 선물시장",
+              "region": "foreign",
+              "announcedAt": "2026-12-11",
+              "publishedAt": "2026-12-11",
+              "checkedAt": "2026-12-12T07:33:29+09:00",
+              "sourceName": "EnergyNow",
+              "sourceUrl": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/energy/articles/oil-tumbles-amid-broader-risk-095600319.html"
+                },
+                {
+                  "name": "FinanceFeeds",
+                  "url": "https://financefeeds.com/oil-prices-today-netanyahu-ousted-iran-war-vote/"
+                },
+                {
+                  "name": "FinScans",
+                  "url": "https://finscans.com/news/2026/12/11/brent-crude-slides-7-to-84-as-middle-east-war-risk-premiums"
+                }
+              ],
+              "category": "원자재·지정학",
+              "market": "US,KR",
+              "relatedThemes": [
+                "유가",
+                "중동",
+                "에너지"
+              ],
+              "relatedStocks": [
+                "엑손모빌",
+                "셰브런"
+              ],
+              "reaction": {
+                "us": "엑손모빌 -5.26%, 셰브런 -5.53%(12/11 종가, 이투데이)",
+                "kr": "확인 안 됨"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "oil-plunge-1211",
+              "factKey": "wti-7720-brent-8477"
+            },
+            {
+              "id": "20261212-broadcom-rally-1211",
+              "impactRank": 4,
+              "title": "브로드컴 8.72% 상승. 2027 회계연도 AI 매출 전망 1,250억달러로 상향, 200억달러 자사주 매입·배당 11% 인상",
+              "summary": "실적 발표 후 회사는 2027 회계연도 AI 매출 전망을 1,150억달러에서 1,250억달러로 상향, 200억달러 자사주 매입과 배당 11% 인상을 발표했다는 보도. 12/11 주가 +8.72%(Motley Fool). 일부 매체는 장중 +5.67%(340.97달러) 등 다른 수치를 보도했고, Tickeron은 +1.99% 마감을 보도했으나 이는 12/10 장 기준으로 보여 날짜 혼선 있음. 실적 수치 자체는 직전 회차 재료이며, 이번 항목은 AI 매출 전망·주주환원·12/11 주가 반응이라는 새 사실.",
+              "issuer": "브로드컴",
+              "region": "foreign",
+              "announcedAt": "2026-12-11",
+              "publishedAt": "2026-12-11",
+              "checkedAt": "2026-12-12T07:33:29+09:00",
+              "sourceName": "Motley Fool",
+              "sourceUrl": "https://fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "Investing.com",
+                  "url": "https://www.investing.com/news/stock-market-news/why-is-broadcom-stock-climbing-today-93CH-5078514"
+                },
+                {
+                  "name": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-stock-jumps-ai-chip-112307983.html"
+                },
+                {
+                  "name": "Benzinga",
+                  "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64023583/broadcom-ceo-expects-ai-customers-to-outgrow-its-financial-crutches"
+                }
+              ],
+              "category": "AI반도체·주주환원",
+              "market": "US,KR",
+              "relatedThemes": [
+                "AI 반도체",
+                "ASIC"
+              ],
+              "relatedStocks": [
+                "브로드컴"
+              ],
+              "reaction": {
+                "us": "브로드컴 +8.72%(12/11, Motley Fool). 매체별 등락률 차이",
+                "kr": "확인 안 됨"
+              },
+              "causalityNote": "매체 해석",
+              "status": "출처불일치",
+              "eventKey": "broadcom-ai-guide-1211",
+              "factKey": "broadcom-fy27-ai-1250"
+            },
+            {
+              "id": "20261212-ubs-memory-picks",
+              "impactRank": 5,
+              "title": "UBS, 메모리 급락 후 매수 종목으로 삼성전자·SK하이닉스·마이크론 제시. 2027년 NAND 수요·D램 가격 전망은 하향",
+              "summary": "UBS는 최선호주로 삼성전자, 이어 SK하이닉스·마이크론 순으로 매수 의견 유지, 난야테크·CXMT·키오시아에도 매수 의견. 2027년 NAND 수요 증가율 24%→21%로 하향, 공급 증가율 24% 전망. 2027년 1분기 D램 가격 상승률 9%→6%, 3분기 4%→3%로 하향. DDR·HBM 수요 전망은 유지. 영문판은 D램 가격 정점 예상 시점을 한 분기 앞당겼다고 보도. 마이크론 실적 발표 12/17.",
+              "issuer": "UBS",
+              "region": "foreign",
+              "announcedAt": "2026-12-10",
+              "publishedAt": "2026-12-10",
+              "checkedAt": "2026-12-12T07:33:29+09:00",
+              "sourceName": "Investing.com",
+              "sourceUrl": "https://www.investing.com/news/stock-market-news/ubs-flags-3-memory-stocks-to-buy-after-massive-pullback-5079325",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "Investing.com 한국어",
+                  "url": "https://kr.investing.com/news/stock-market-news/article-2206248"
+                },
+                {
+                  "name": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/markets/stocks/articles/3-memory-stocks-could-deliver-105243809.html"
+                },
+                {
+                  "name": "미디어펜",
+                  "url": "https://www.mediapen.com/news/view/1144349"
+                }
+              ],
+              "category": "증권사 의견·메모리",
+              "market": "US,KR",
+              "relatedThemes": [
+                "메모리 반도체"
+              ],
+              "relatedStocks": [
+                "삼성전자",
+                "SK하이닉스",
+                "마이크론"
+              ],
+              "reaction": {
+                "us": "마이크론 +6.62%, 매체는 UBS 선정을 상승 배경 중 하나로 제시(12/11, 미디어펜)",
+                "kr": "확인 안 됨"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "ubs-memory-picks-1210",
+              "factKey": "ubs-samsung-top-pick"
+            }
+          ],
+          "domesticNews": [
+            {
+              "id": "20261212-kospi-crash-1211",
+              "impactRank": 1,
+              "title": "코스피 5.36% 급락 5,064.32, 장중 매도 사이드카. 외국인 2.69조원 순매도",
+              "summary": "12/11 코스피 286.77포인트(-5.36%) 내린 5,064.32, 코스닥 707.88(-3.53%). 09:07 코스피200 선물 급락으로 매도 사이드카 발동(올해 35번째). 외국인 2조6,920억원, 기관 5,400억원 순매도, 개인 약 2조3,500억원 순매수(매체별 소폭 차이). 삼성전자 175,900원(-5.89%), SK하이닉스 1,165,000원(-8.12%). 매체는 미국 AI 데이터센터 자금 조달 우려와 긴축 우려를 원인으로 제시.",
+              "issuer": "한국거래소(시세)",
+              "region": "domestic",
+              "announcedAt": "2026-12-11T15:30:00+09:00",
+              "publishedAt": "2026-12-11",
+              "checkedAt": "2026-12-12T07:33:29+09:00",
+              "sourceName": "아시아경제",
+              "sourceUrl": "https://view.asiae.co.kr/article/2026121116050456854",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "서울신문",
+                  "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500209"
+                },
+                {
+                  "name": "전자신문",
+                  "url": "https://www.etnews.com/20261211000054"
+                },
+                {
+                  "name": "비즈워치",
+                  "url": "https://news.bizwatch.co.kr/article/market/2026/12/11/0027"
+                },
+                {
+                  "name": "비건뉴스",
+                  "url": "https://www.vegannews.co.kr/news/article.html?no=420249"
+                }
+              ],
+              "category": "지수",
+              "market": "KR",
+              "relatedThemes": [
+                "AI 투자 심리",
+                "반도체"
+              ],
+              "relatedStocks": [
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "코스피 -5.36%, 코스닥 -3.53%, 삼성전자 -5.89%, SK하이닉스 -8.12%(12/11 종가)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "kospi-crash-1211",
+              "factKey": "kospi-5064-sidecar"
+            },
+            {
+              "id": "20261212-krw-1211",
+              "impactRank": 6,
+              "title": "원·달러 1,327.70원 마감(+6.5원), 장중 1,334.0원 출발",
+              "summary": "12/11 서울외환시장 15:30 종가 1,327.7원, 전일 대비 6.5원 상승. 개장가 1,334.0원(+12.8원). 매체는 글로벌 달러 강세(달러인덱스 21개월 최고)를 배경으로 제시. 서울외국환중개 고시 매매기준율 1,319.6원 등 기준에 따라 수치 차이.",
+              "issuer": "서울외환시장",
+              "region": "domestic",
+              "announcedAt": "2026-12-11T15:30:00+09:00",
+              "publishedAt": "2026-12-11",
+              "checkedAt": "2026-12-12T07:33:29+09:00",
+              "sourceName": "철강금속신문",
+              "sourceUrl": "https://www.snmnews.com/news/articleView.html?idxno=578647",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "토큰포스트",
+                  "url": "https://www.tokenpost.kr/news/insights/453435"
+                },
+                {
+                  "name": "KB Think",
+                  "url": "https://kbthink.com/news-list/view.html?newsId=20261211072924879"
+                }
+              ],
+              "category": "환율",
+              "market": "KR",
+              "relatedThemes": [
+                "환율"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "확인 안 됨"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "krw-usd-1211",
+              "factKey": "krw-13277-1211"
+            },
+            {
+              "id": "20261212-yeosu-petchem-restructure",
+              "impactRank": 7,
+              "title": "한화솔루션·DL·롯데지주, 여수 석유화학 사업재편 총괄계약·출자 결정 공시",
+              "summary": "12/10 장 마감 후 한화솔루션·DL·롯데지주가 여수 석유화학 사업재편을 위한 총괄계약 및 출자 결정을 공시(12/11 개장 전 공시 정리 보도). 세부 금액은 검색 결과에서 확인 못함.",
+              "issuer": "한화솔루션·DL·롯데지주",
+              "region": "domestic",
+              "announcedAt": "2026-12-10",
+              "publishedAt": "2026-12-11T08:08:32+09:00",
+              "checkedAt": "2026-12-12T07:33:29+09:00",
+              "sourceName": "글로벌이코노믹",
+              "sourceUrl": "https://www.g-enews.com/article/Economy/2026/12/202612110808324513923c501012_1",
+              "sourceType": "secondary",
+              "additionalSources": [],
+              "category": "석유화학 구조조정",
+              "market": "KR",
+              "relatedThemes": [
+                "석유화학",
+                "구조조정"
+              ],
+              "relatedStocks": [
+                "한화솔루션",
+                "DL",
+                "롯데지주",
+                "롯데케미칼"
+              ],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "확인 안 됨"
+              },
+              "causalityNote": "공식 확인",
+              "status": "단일출처",
+              "eventKey": "yeosu-petchem-restructure",
+              "factKey": "yeosu-master-agreement"
+            },
+            {
+              "id": "20261212-enchem-default",
+              "impactRank": 8,
+              "title": "엔켐, 2,382억원 규모 사채 원리금 미지급 발생 공시",
+              "summary": "12/10 장 마감 후 공시. 사채 원리금 2,382억원 미지급 발생(12/11 개장 전 공시 정리 보도).",
+              "issuer": "엔켐",
+              "region": "domestic",
+              "announcedAt": "2026-12-10",
+              "publishedAt": "2026-12-11T08:08:32+09:00",
+              "checkedAt": "2026-12-12T07:33:29+09:00",
+              "sourceName": "글로벌이코노믹",
+              "sourceUrl": "https://www.g-enews.com/article/Economy/2026/12/202612110808324513923c501012_1",
+              "sourceType": "secondary",
+              "additionalSources": [],
+              "category": "신용·2차전지",
+              "market": "KR",
+              "relatedThemes": [
+                "2차전지 소재"
+              ],
+              "relatedStocks": [
+                "엔켐"
+              ],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "확인 안 됨"
+              },
+              "causalityNote": "공식 확인",
+              "status": "단일출처",
+              "eventKey": "enchem-bond-default",
+              "factKey": "enchem-2382-unpaid"
+            },
+            {
+              "id": "20261212-sdbiosensor-garnish",
+              "impactRank": 9,
+              "title": "에스디바이오센서, 1,235억원 규모 예금채권 압류·추심명령 결정 공시",
+              "summary": "12/10 장 마감 후 공시. 1,235억원 규모 예금채권 압류 및 추심명령 결정(12/11 개장 전 공시 정리 보도).",
+              "issuer": "에스디바이오센서",
+              "region": "domestic",
+              "announcedAt": "2026-12-10",
+              "publishedAt": "2026-12-11T08:08:32+09:00",
+              "checkedAt": "2026-12-12T07:33:29+09:00",
+              "sourceName": "글로벌이코노믹",
+              "sourceUrl": "https://www.g-enews.com/article/Economy/2026/12/202612110808324513923c501012_1",
+              "sourceType": "secondary",
+              "additionalSources": [],
+              "category": "법적 분쟁",
+              "market": "KR",
+              "relatedThemes": [
+                "진단"
+              ],
+              "relatedStocks": [
+                "에스디바이오센서"
+              ],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "확인 안 됨"
+              },
+              "causalityNote": "공식 확인",
+              "status": "단일출처",
+              "eventKey": "sdbiosensor-garnishment",
+              "factKey": "sdbiosensor-1235"
             }
           ]
         }
