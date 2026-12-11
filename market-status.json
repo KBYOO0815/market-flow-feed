@@ -1,512 +1,35 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T15:45:36+09:00",
+  "updatedAt": "2026-12-12T07:56:26+09:00",
   "navigation": {
     "previous": [
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "slot": "07:11",
         "state": "published"
       },
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "slot": "16:10",
         "state": "published"
       }
     ],
     "today": [
       {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "slot": "07:11",
         "state": "published"
       },
       {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "slot": "16:10",
-        "state": "published"
+        "state": "skipped",
+        "reason": "해당 시장 정규장 휴장"
       }
     ],
     "next": []
   },
   "days": [
-    {
-      "date": "2026-12-10",
-      "editions": {
-        "07:11": {
-          "date": "2026-12-10",
-          "slot": "07:11",
-          "marketDate": "2026-12-09",
-          "asOf": "2026-12-10T06:51:33+09:00",
-          "content": [
-            {
-              "type": "text",
-              "title": "미국 마감 시황",
-              "value": "12월 9일 미국 정규장 마감(한국 10일 06:00). 연준 금리 인상 직후 S&P 500은 장중 1.4%까지 하락했으나 낙폭을 회복했다. 소재 +1.25%, 경기소비재 -0.8%(Reuters). 전체 업종 및 거래대금·등락률 순위 미확보."
-            },
-            {
-              "type": "table",
-              "title": "주요 지수 종가",
-              "columns": [
-                "지수",
-                "종가",
-                "등락률(%)"
-              ],
-              "rows": [
-                [
-                  "S&P 500",
-                  7258.07,
-                  0.01
-                ],
-                [
-                  "다우",
-                  50735.17,
-                  -0.01
-                ],
-                [
-                  "나스닥",
-                  24063.38,
-                  0.16
-                ],
-                [
-                  "러셀 2000",
-                  2734.85,
-                  0.68
-                ]
-              ]
-            },
-            {
-              "type": "text",
-              "title": "통화정책",
-              "value": "FOMC 만장일치 25bp 인상, 목표금리 4.00~4.25%. Reuters는 2027년 추가 50bp 인상 전망을 보도했다. 미국 10년물 금리 4.936%(WSJ). 12월 10일 미국 CPI 발표 예정."
-            },
-            {
-              "type": "table",
-              "title": "주요 미국 종목 정규장 등락률",
-              "columns": [
-                "종목",
-                "등락률(%)",
-                "재료"
-              ],
-              "rows": [
-                [
-                  "Synopsys",
-                  8.9,
-                  "2027년 실적 전망 상향 기대"
-                ],
-                [
-                  "Micron",
-                  11.1,
-                  "메모리주 반등; 장중 자사주 매입 제한 만료 보도"
-                ],
-                [
-                  "Nvidia",
-                  2.3,
-                  "분기보고서 제출 불확실성 지속"
-                ],
-                [
-                  "Broadcom",
-                  1.4,
-                  "장 마감 후 실적 발표 예정"
-                ],
-                [
-                  "Petco",
-                  -24.3,
-                  "부진한 이익 전망"
-                ]
-              ]
-            },
-            {
-              "type": "text",
-              "title": "시간외 재료",
-              "value": "Broadcom은 장 마감 후 실적 발표 예정이 공식 확인됐다. 실제 발표 수치 및 시간외 등락률은 기준시각 내 확인하지 못했다. 정규장 수치와 혼용하지 않는다."
-            },
-            {
-              "type": "table",
-              "title": "관련 한국 종목",
-              "columns": [
-                "당일 재료",
-                "미국 기업",
-                "한국 종목",
-                "연관성",
-                "영향",
-                "근거",
-                "출처"
-              ],
-              "rows": [
-                [
-                  "데이터센터 냉각업체 인수 계약",
-                  "Modexus",
-                  "삼성전자",
-                  "직접",
-                  "혼재",
-                  "145억달러 규모 인수 계약으로 냉각 사업 확대 가능성; 현금 지출 및 승인 위험, 종결은 2027년 중반 예정. 전일 한국 발표 재료로 신규 주가 효과 불확실",
-                  "삼성전자 공식 뉴스룸"
-                ],
-                [
-                  "설계 소프트웨어 기업 실적 전망",
-                  "Synopsys",
-                  "가온칩스",
-                  "간접",
-                  "긍정 가능성",
-                  "공식 IP OEM 파트너로 EDA/IP 활용 ASIC 설계 사업 수행. 설계 수요 확대 가능성은 추론이며 신규 수주 미확인",
-                  "가온칩스 공식 자료; Reuters"
-                ]
-              ]
-            },
-            {
-              "type": "text",
-              "value": "직전 회차 반복 종목 중 삼성전자는 냉각 인수라는 구체적 근거로 재선정했다. 나머지 기존 종목은 당일 재료와의 구체적 연결 근거를 이번 검색에서 충분히 확보하지 못해 제외했다. 국내 전체 상장사 전수 검증은 하지 않았다."
-            },
-            {
-              "type": "text",
-              "title": "G7 정상 중요 발언",
-              "value": "당일 신규 시장 관련 발언 미확인."
-            },
-            {
-              "type": "text",
-              "title": "빅테크 수장 중요 발언",
-              "value": "당일 신규 개인 발언 미확인. 삼성전자 노태문 대표의 냉각 사업 확대 발언은 12월 9일 공식 발표에 포함됐으나 미국 빅테크 수장 발언과 구분한다."
-            },
-            {
-              "type": "link",
-              "label": "AP 지수 마감",
-              "url": "https://apnews.com/article/462bbf048c25bf89daa57e629a7ef3ca"
-            },
-            {
-              "type": "link",
-              "label": "Reuters 마감",
-              "url": "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/"
-            },
-            {
-              "type": "link",
-              "label": "연준 FOMC 성명",
-              "url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf"
-            },
-            {
-              "type": "link",
-              "label": "WSJ 금리 및 지수",
-              "url": "https://www.wsj.com/finance/investing/u-s-stocks-little-changed-after-fed-hikes-rates-hints-at-more-increases-c5af6992"
-            },
-            {
-              "type": "link",
-              "label": "AP 개별 종목",
-              "url": "https://apnews.com/article/4edcac40c482ff96b1e1e8588b523aed"
-            },
-            {
-              "type": "link",
-              "label": "IBD 마이크론 종가 보도",
-              "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/"
-            },
-            {
-              "type": "link",
-              "label": "Broadcom 공식 실적 일정",
-              "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
-            },
-            {
-              "type": "link",
-              "label": "삼성전자 공식 뉴스룸",
-              "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
-            },
-            {
-              "type": "link",
-              "label": "가온칩스 공식 자료",
-              "url": "https://www.gaonchips.com/kr/sub/news/view.php?idx=185"
-            }
-          ],
-          "publishedAt": "2026-12-10T06:51:33+09:00",
-          "display": {
-            "headline": "미국 시황",
-            "badges": [
-              "최근 미국 정규장: 2026-12-09"
-            ],
-            "observedAt": "2026-12-10T06:51:33+09:00",
-            "sections": [
-              {
-                "id": "content-0",
-                "title": "미국 마감 시황",
-                "kind": "text",
-                "text": "12월 9일 미국 정규장 마감(한국 10일 06:00). 연준 금리 인상 직후 S&P 500은 장중 1.4%까지 하락했으나 낙폭을 회복했다. 소재 +1.25%, 경기소비재 -0.8%(Reuters). 전체 업종 및 거래대금·등락률 순위 미확보."
-              },
-              {
-                "id": "content-1",
-                "title": "주요 지수 종가",
-                "kind": "bullets",
-                "items": [
-                  "지수: S&P 500 | 종가: 7258.07 | 등락률(%): 0.01",
-                  "지수: 다우 | 종가: 50735.17 | 등락률(%): -0.01",
-                  "지수: 나스닥 | 종가: 24063.38 | 등락률(%): 0.16",
-                  "지수: 러셀 2000 | 종가: 2734.85 | 등락률(%): 0.68"
-                ]
-              },
-              {
-                "id": "content-2",
-                "title": "통화정책",
-                "kind": "text",
-                "text": "FOMC 만장일치 25bp 인상, 목표금리 4.00~4.25%. Reuters는 2027년 추가 50bp 인상 전망을 보도했다. 미국 10년물 금리 4.936%(WSJ). 12월 10일 미국 CPI 발표 예정."
-              },
-              {
-                "id": "content-3",
-                "title": "주요 미국 종목 정규장 등락률",
-                "kind": "bullets",
-                "items": [
-                  "종목: Synopsys | 등락률(%): 8.9 | 재료: 2027년 실적 전망 상향 기대",
-                  "종목: Micron | 등락률(%): 11.1 | 재료: 메모리주 반등; 장중 자사주 매입 제한 만료 보도",
-                  "종목: Nvidia | 등락률(%): 2.3 | 재료: 분기보고서 제출 불확실성 지속",
-                  "종목: Broadcom | 등락률(%): 1.4 | 재료: 장 마감 후 실적 발표 예정",
-                  "종목: Petco | 등락률(%): -24.3 | 재료: 부진한 이익 전망"
-                ]
-              },
-              {
-                "id": "content-4",
-                "title": "시간외 재료",
-                "kind": "text",
-                "text": "Broadcom은 장 마감 후 실적 발표 예정이 공식 확인됐다. 실제 발표 수치 및 시간외 등락률은 기준시각 내 확인하지 못했다. 정규장 수치와 혼용하지 않는다."
-              },
-              {
-                "id": "content-5",
-                "title": "관련 한국 종목",
-                "kind": "bullets",
-                "items": [
-                  "당일 재료: 데이터센터 냉각업체 인수 계약 | 미국 기업: Modexus | 한국 종목: 삼성전자 | 연관성: 직접 | 영향: 혼재 | 근거: 145억달러 규모 인수 계약으로 냉각 사업 확대 가능성; 현금 지출 및 승인 위험, 종결은 2027년 중반 예정. 전일 한국 발표 재료로 신규 주가 효과 불확실 | 출처: 삼성전자 공식 뉴스룸",
-                  "당일 재료: 설계 소프트웨어 기업 실적 전망 | 미국 기업: Synopsys | 한국 종목: 가온칩스 | 연관성: 간접 | 영향: 긍정 가능성 | 근거: 공식 IP OEM 파트너로 EDA/IP 활용 ASIC 설계 사업 수행. 설계 수요 확대 가능성은 추론이며 신규 수주 미확인 | 출처: 가온칩스 공식 자료; Reuters"
-                ]
-              },
-              {
-                "id": "content-6",
-                "title": "",
-                "kind": "text",
-                "text": "직전 회차 반복 종목 중 삼성전자는 냉각 인수라는 구체적 근거로 재선정했다. 나머지 기존 종목은 당일 재료와의 구체적 연결 근거를 이번 검색에서 충분히 확보하지 못해 제외했다. 국내 전체 상장사 전수 검증은 하지 않았다."
-              },
-              {
-                "id": "content-7",
-                "title": "G7 정상 중요 발언",
-                "kind": "text",
-                "text": "당일 신규 시장 관련 발언 미확인."
-              },
-              {
-                "id": "content-8",
-                "title": "빅테크 수장 중요 발언",
-                "kind": "text",
-                "text": "당일 신규 개인 발언 미확인. 삼성전자 노태문 대표의 냉각 사업 확대 발언은 12월 9일 공식 발표에 포함됐으나 미국 빅테크 수장 발언과 구분한다."
-              }
-            ]
-          },
-          "sources": [
-            {
-              "name": "AP 지수 마감",
-              "url": "https://apnews.com/article/462bbf048c25bf89daa57e629a7ef3ca"
-            },
-            {
-              "name": "Reuters 마감",
-              "url": "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/"
-            },
-            {
-              "name": "연준 FOMC 성명",
-              "url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf"
-            },
-            {
-              "name": "WSJ 금리 및 지수",
-              "url": "https://www.wsj.com/finance/investing/u-s-stocks-little-changed-after-fed-hikes-rates-hints-at-more-increases-c5af6992"
-            },
-            {
-              "name": "AP 개별 종목",
-              "url": "https://apnews.com/article/4edcac40c482ff96b1e1e8588b523aed"
-            },
-            {
-              "name": "IBD 마이크론 종가 보도",
-              "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/"
-            },
-            {
-              "name": "Broadcom 공식 실적 일정",
-              "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
-            },
-            {
-              "name": "삼성전자 공식 뉴스룸",
-              "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
-            },
-            {
-              "name": "가온칩스 공식 자료",
-              "url": "https://www.gaonchips.com/kr/sub/news/view.php?idx=185"
-            }
-          ]
-        },
-        "16:10": {
-          "date": "2026-12-10",
-          "slot": "16:10",
-          "marketDate": "2026-12-10",
-          "asOf": "2026-12-10T15:30:00+09:00",
-          "publishedAt": "2026-12-10T18:31:47+09:00",
-          "content": [
-            {
-              "type": "text",
-              "title": "한국 정규장 마감",
-              "value": "코스피와 코스닥이 동반 상승했다. 미국 반도체주 강세에 코스피는 3.10% 오른 채 출발했지만, 외국인 순매도와 국내 선물·옵션 동시 만기, 미국 소비자물가 발표를 앞둔 경계감 속에 상승 폭이 줄었다."
-            },
-            {
-              "type": "metric",
-              "label": "코스피 종가",
-              "value": 5351.09,
-              "changePct": 1.71,
-              "note": "전 거래일 대비 +90.21p"
-            },
-            {
-              "type": "metric",
-              "label": "코스닥 종가",
-              "value": 733.78,
-              "changePct": 1.26,
-              "note": "전 거래일 대비 +9.15p"
-            },
-            {
-              "type": "metric",
-              "label": "원·달러 환율 (15:30, 원)",
-              "value": 1321.2,
-              "note": "서울 외환시장 15:30 기준, 전 거래일 대비 +1.3원"
-            },
-            {
-              "type": "table",
-              "title": "시장별 순매수 (억원, 연합뉴스 16:04 마감 보도)",
-              "columns": [
-                "시장",
-                "외국인",
-                "기관",
-                "개인"
-              ],
-              "rows": [
-                [
-                  "코스피",
-                  -4568,
-                  2079,
-                  -6914
-                ],
-                [
-                  "코스닥",
-                  444,
-                  508,
-                  -774
-                ]
-              ]
-            },
-            {
-              "type": "list",
-              "title": "업종·종목 흐름",
-              "items": [
-                "코스피 전기·전자 +2.77%, 의료·정밀기기 +2.72%, IT서비스 +2.57%. 부동산은 -1.81%.",
-                "삼성전자 +2.47%, SK하이닉스 +3.17%, 삼성전기 +2.96%. 코스닥에서는 레인보우로보틱스 +3.97%, 에코프로비엠 +1.64%."
-              ]
-            },
-            {
-              "type": "text",
-              "title": "대외 재료",
-              "value": "미국 연준은 12월 9일(현지시간) 기준금리 목표 범위를 0.25%p 올려 4.00~4.25%로 결정했다. 국내 증시는 미국 반도체주 강세에 반등했으나 코스피 외국인은 5거래일 연속 순매도했다."
-            },
-            {
-              "type": "link",
-              "label": "연합뉴스 12월 10일 한국 증시 마감 종합 (16:04)",
-              "url": "https://www.yna.co.kr/amp/view/AKR20261210149451008"
-            },
-            {
-              "type": "link",
-              "label": "브릿지경제 12월 10일 마감 시황 (지수 교차 확인)",
-              "url": "https://www.viva100.com/article/20261209500296"
-            },
-            {
-              "type": "link",
-              "label": "미국 연준 12월 9일 FOMC 공식 발표",
-              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-            }
-          ],
-          "display": {
-            "headline": "한국 시황",
-            "badges": [],
-            "observedAt": "2026-12-10T15:30:00+09:00",
-            "sections": [
-              {
-                "id": "content-0",
-                "title": "한국 정규장 마감",
-                "kind": "text",
-                "text": "코스피와 코스닥이 동반 상승했다. 미국 반도체주 강세에 코스피는 3.10% 오른 채 출발했지만, 외국인 순매도와 국내 선물·옵션 동시 만기, 미국 소비자물가 발표를 앞둔 경계감 속에 상승 폭이 줄었다."
-              },
-              {
-                "id": "content-1",
-                "title": "",
-                "kind": "metrics",
-                "items": [
-                  {
-                    "label": "코스피 종가",
-                    "value": 5351.09,
-                    "changePct": 1.71,
-                    "note": "전 거래일 대비 +90.21p"
-                  }
-                ]
-              },
-              {
-                "id": "content-2",
-                "title": "",
-                "kind": "metrics",
-                "items": [
-                  {
-                    "label": "코스닥 종가",
-                    "value": 733.78,
-                    "changePct": 1.26,
-                    "note": "전 거래일 대비 +9.15p"
-                  }
-                ]
-              },
-              {
-                "id": "content-3",
-                "title": "",
-                "kind": "metrics",
-                "items": [
-                  {
-                    "label": "원·달러 환율 (15:30, 원)",
-                    "value": 1321.2,
-                    "note": "서울 외환시장 15:30 기준, 전 거래일 대비 +1.3원"
-                  }
-                ]
-              },
-              {
-                "id": "content-4",
-                "title": "시장별 순매수 (억원, 연합뉴스 16:04 마감 보도)",
-                "kind": "bullets",
-                "items": [
-                  "시장: 코스피 | 외국인: -4568 | 기관: 2079 | 개인: -6914",
-                  "시장: 코스닥 | 외국인: 444 | 기관: 508 | 개인: -774"
-                ]
-              },
-              {
-                "id": "content-5",
-                "title": "업종·종목 흐름",
-                "kind": "bullets",
-                "items": [
-                  "코스피 전기·전자 +2.77%, 의료·정밀기기 +2.72%, IT서비스 +2.57%. 부동산은 -1.81%.",
-                  "삼성전자 +2.47%, SK하이닉스 +3.17%, 삼성전기 +2.96%. 코스닥에서는 레인보우로보틱스 +3.97%, 에코프로비엠 +1.64%."
-                ]
-              },
-              {
-                "id": "content-6",
-                "title": "대외 재료",
-                "kind": "text",
-                "text": "미국 연준은 12월 9일(현지시간) 기준금리 목표 범위를 0.25%p 올려 4.00~4.25%로 결정했다. 국내 증시는 미국 반도체주 강세에 반등했으나 코스피 외국인은 5거래일 연속 순매도했다."
-              }
-            ]
-          },
-          "sources": [
-            {
-              "name": "연합뉴스 12월 10일 한국 증시 마감 종합 (16:04)",
-              "url": "https://www.yna.co.kr/amp/view/AKR20261210149451008"
-            },
-            {
-              "name": "브릿지경제 12월 10일 마감 시황 (지수 교차 확인)",
-              "url": "https://www.viva100.com/article/20261209500296"
-            },
-            {
-              "name": "미국 연준 12월 9일 FOMC 공식 발표",
-              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-            }
-          ]
-        }
-      }
-    },
     {
       "date": "2026-12-11",
       "editions": {
@@ -1047,6 +570,344 @@
             {
               "name": "MINJINE 13:55 장중 지수 (단일 출처)",
               "url": "https://minjine.kr/kr"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "editions": {
+        "07:11": {
+          "date": "2026-12-12",
+          "slot": "07:11",
+          "marketDate": "2026-12-11",
+          "asOf": "2026-12-12T07:56:26+09:00",
+          "publishedAt": "2026-12-12T07:56:26+09:00",
+          "content": [
+            {
+              "type": "text",
+              "title": "미국 마감 시황",
+              "value": "미국 12월 11일 정규장 마감(한국 12일 06:00). 유가 하락과 기술주 반등으로 나스닥이 상승했으나 다우와 소형주는 하락. 주간 주요 지수는 모두 하락했다."
+            },
+            {
+              "type": "table",
+              "title": "주요 지수 종가",
+              "columns": [
+                "지수",
+                "종가",
+                "일간(%)",
+                "주간(%)"
+              ],
+              "rows": [
+                [
+                  "S&P 500",
+                  7066.17,
+                  0.28,
+                  -3.2
+                ],
+                [
+                  "나스닥",
+                  23587.96,
+                  1.09,
+                  -2.5
+                ],
+                [
+                  "다우",
+                  48993.88,
+                  -0.31,
+                  -3.5
+                ],
+                [
+                  "러셀 2000",
+                  2646.16,
+                  -0.26,
+                  -4.6
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "업종별 등락률 (단일 출처)",
+              "columns": [
+                "업종",
+                "등락률(%)"
+              ],
+              "rows": [
+                [
+                  "통신",
+                  1.35
+                ],
+                [
+                  "기술",
+                  1.21
+                ],
+                [
+                  "경기소비재",
+                  0.8
+                ],
+                [
+                  "산업재",
+                  0.66
+                ],
+                [
+                  "부동산",
+                  0.46
+                ],
+                [
+                  "소재",
+                  0.18
+                ],
+                [
+                  "헬스케어",
+                  -0.1
+                ],
+                [
+                  "금융",
+                  -0.7
+                ],
+                [
+                  "필수소비재",
+                  -0.7
+                ],
+                [
+                  "유틸리티",
+                  -2.5
+                ],
+                [
+                  "에너지",
+                  -4.81
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "title": "시장 재료",
+              "value": "브렌트유 약 6% 하락(4개월 최저), 항공주 강세. AI 데이터센터 투자 관련 금융 불안과 추가 긴축 우려는 지속. 미국 전체 거래대금 및 상승·하락률 순위는 미확인."
+            },
+            {
+              "type": "table",
+              "title": "주요 미국 종목 등락률 (Portfolio Terminal 단일 출처)",
+              "columns": [
+                "종목",
+                "등락률(%)"
+              ],
+              "rows": [
+                [
+                  "브로드컴",
+                  8.72
+                ],
+                [
+                  "마이크론",
+                  6.62
+                ],
+                [
+                  "메타",
+                  5.85
+                ],
+                [
+                  "엔비디아",
+                  1.56
+                ],
+                [
+                  "엑슨모빌",
+                  -5.26
+                ],
+                [
+                  "셰브론",
+                  -5.53
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "관련 한국 종목",
+              "columns": [
+                "당일 재료",
+                "미국 산업",
+                "한국 종목",
+                "연관성",
+                "예상 영향",
+                "근거"
+              ],
+              "rows": [
+                [
+                  "브렌트유 약 6% 하락",
+                  "항공운송",
+                  "대한항공",
+                  "직접 비용 노출",
+                  "긍정 가능성",
+                  "2026 반기보고서상 항공유 매입액 약 20.7억 달러. 유가 헤지 및 환율에 따라 실제 효과 상이. 출처: 대한항공 반기보고서"
+                ],
+                [
+                  "브렌트유 약 6% 하락",
+                  "항공운송",
+                  "제주항공",
+                  "직접 비용 노출",
+                  "긍정 가능성",
+                  "2026 1분기 공시 항공유 매입액 9,364.6만 달러. MOPS 및 환율 영향으로 원유 하락률과 비용 절감률은 다름. 출처: 제주항공 1분기 보고서"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "value": "한국 종목의 실제 실적 효과 및 다음 거래일 주가 반응 미확인. 반도체 반등 관련 국내 기업의 신규 구체적 사업 근거는 추가 확인하지 못해 선정하지 않았다."
+            },
+            {
+              "type": "text",
+              "title": "G7 정상 중요 발언",
+              "value": "당일 신규 중요 발언 미확인."
+            },
+            {
+              "type": "text",
+              "title": "빅테크 수장 중요 발언",
+              "value": "당일 신규 중요 개인 발언 미확인."
+            },
+            {
+              "type": "link",
+              "label": "AP 미국 마감",
+              "url": "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1"
+            },
+            {
+              "type": "link",
+              "label": "Portfolio Terminal 종가 및 업종",
+              "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
+            },
+            {
+              "type": "link",
+              "label": "Yahoo Finance 긴축 및 AI 투자 우려 (장중)",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+            },
+            {
+              "type": "link",
+              "label": "대한항공 반기보고서 재게시",
+              "url": "https://samara.kr/disclosure/20260814002803"
+            },
+            {
+              "type": "link",
+              "label": "제주항공 1분기 공시",
+              "url": "https://kind.krx.co.kr/external/2026/05/15/003240/20260515007422/11013.htm"
+            },
+            {
+              "type": "link",
+              "label": "제주항공 3분기 보고서 재게시",
+              "url": "https://financialfilings.com/filings/jejuair-co-ltd/interim-quarterly-report/2026/76316923/"
+            }
+          ],
+          "display": {
+            "headline": "미국 시황",
+            "badges": [
+              "최근 미국 정규장: 2026-12-11"
+            ],
+            "observedAt": "2026-12-12T07:56:26+09:00",
+            "sections": [
+              {
+                "id": "content-0",
+                "title": "미국 마감 시황",
+                "kind": "text",
+                "text": "미국 12월 11일 정규장 마감(한국 12일 06:00). 유가 하락과 기술주 반등으로 나스닥이 상승했으나 다우와 소형주는 하락. 주간 주요 지수는 모두 하락했다."
+              },
+              {
+                "id": "content-1",
+                "title": "주요 지수 종가",
+                "kind": "bullets",
+                "items": [
+                  "지수: S&P 500 | 종가: 7066.17 | 일간(%): 0.28 | 주간(%): -3.2",
+                  "지수: 나스닥 | 종가: 23587.96 | 일간(%): 1.09 | 주간(%): -2.5",
+                  "지수: 다우 | 종가: 48993.88 | 일간(%): -0.31 | 주간(%): -3.5",
+                  "지수: 러셀 2000 | 종가: 2646.16 | 일간(%): -0.26 | 주간(%): -4.6"
+                ]
+              },
+              {
+                "id": "content-2",
+                "title": "업종별 등락률 (단일 출처)",
+                "kind": "bullets",
+                "items": [
+                  "업종: 통신 | 등락률(%): 1.35",
+                  "업종: 기술 | 등락률(%): 1.21",
+                  "업종: 경기소비재 | 등락률(%): 0.8",
+                  "업종: 산업재 | 등락률(%): 0.66",
+                  "업종: 부동산 | 등락률(%): 0.46",
+                  "업종: 소재 | 등락률(%): 0.18",
+                  "업종: 헬스케어 | 등락률(%): -0.1",
+                  "업종: 금융 | 등락률(%): -0.7",
+                  "업종: 필수소비재 | 등락률(%): -0.7",
+                  "업종: 유틸리티 | 등락률(%): -2.5",
+                  "업종: 에너지 | 등락률(%): -4.81"
+                ]
+              },
+              {
+                "id": "content-3",
+                "title": "시장 재료",
+                "kind": "text",
+                "text": "브렌트유 약 6% 하락(4개월 최저), 항공주 강세. AI 데이터센터 투자 관련 금융 불안과 추가 긴축 우려는 지속. 미국 전체 거래대금 및 상승·하락률 순위는 미확인."
+              },
+              {
+                "id": "content-4",
+                "title": "주요 미국 종목 등락률 (Portfolio Terminal 단일 출처)",
+                "kind": "bullets",
+                "items": [
+                  "종목: 브로드컴 | 등락률(%): 8.72",
+                  "종목: 마이크론 | 등락률(%): 6.62",
+                  "종목: 메타 | 등락률(%): 5.85",
+                  "종목: 엔비디아 | 등락률(%): 1.56",
+                  "종목: 엑슨모빌 | 등락률(%): -5.26",
+                  "종목: 셰브론 | 등락률(%): -5.53"
+                ]
+              },
+              {
+                "id": "content-5",
+                "title": "관련 한국 종목",
+                "kind": "bullets",
+                "items": [
+                  "당일 재료: 브렌트유 약 6% 하락 | 미국 산업: 항공운송 | 한국 종목: 대한항공 | 연관성: 직접 비용 노출 | 예상 영향: 긍정 가능성 | 근거: 2026 반기보고서상 항공유 매입액 약 20.7억 달러. 유가 헤지 및 환율에 따라 실제 효과 상이. 출처: 대한항공 반기보고서",
+                  "당일 재료: 브렌트유 약 6% 하락 | 미국 산업: 항공운송 | 한국 종목: 제주항공 | 연관성: 직접 비용 노출 | 예상 영향: 긍정 가능성 | 근거: 2026 1분기 공시 항공유 매입액 9,364.6만 달러. MOPS 및 환율 영향으로 원유 하락률과 비용 절감률은 다름. 출처: 제주항공 1분기 보고서"
+                ]
+              },
+              {
+                "id": "content-6",
+                "title": "",
+                "kind": "text",
+                "text": "한국 종목의 실제 실적 효과 및 다음 거래일 주가 반응 미확인. 반도체 반등 관련 국내 기업의 신규 구체적 사업 근거는 추가 확인하지 못해 선정하지 않았다."
+              },
+              {
+                "id": "content-7",
+                "title": "G7 정상 중요 발언",
+                "kind": "text",
+                "text": "당일 신규 중요 발언 미확인."
+              },
+              {
+                "id": "content-8",
+                "title": "빅테크 수장 중요 발언",
+                "kind": "text",
+                "text": "당일 신규 중요 개인 발언 미확인."
+              }
+            ]
+          },
+          "sources": [
+            {
+              "name": "AP 미국 마감",
+              "url": "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1"
+            },
+            {
+              "name": "Portfolio Terminal 종가 및 업종",
+              "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
+            },
+            {
+              "name": "Yahoo Finance 긴축 및 AI 투자 우려 (장중)",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+            },
+            {
+              "name": "대한항공 반기보고서 재게시",
+              "url": "https://samara.kr/disclosure/20260814002803"
+            },
+            {
+              "name": "제주항공 1분기 공시",
+              "url": "https://kind.krx.co.kr/external/2026/05/15/003240/20260515007422/11013.htm"
+            },
+            {
+              "name": "제주항공 3분기 보고서 재게시",
+              "url": "https://financialfilings.com/filings/jejuair-co-ltd/interim-quarterly-report/2026/76316923/"
             }
           ]
         }
