@@ -13,11 +13,16 @@ import exchange_calendars as xc
 from publish_market_news import public_read, matching_ids
 
 KST = ZoneInfo("Asia/Seoul")
-SLOTS = {"us": "07:11", "kr": "16:10"}
+SLOTS = {"us": "07:11", "kr": "16:00"}
 KR_CHANGE = date(2026, 12, 9)
 
 def slot_for(day, region):
-    return "15:41" if region == "kr" and day < KR_CHANGE else SLOTS[region]
+    if region == "kr":
+        if day < KR_CHANGE:
+            return "15:41"
+        if day < date(2026, 12, 14):
+            return "16:10"
+    return SLOTS[region]
 FOLDER = "1MsE_fFlcJPWbIYJrUlC9SzV4CxKPLBSK"
 DRIVE_IDS = {"us": "us", "kr": "kr"}  # region selectors, not file IDs
 # Both 2026-11-27 Drive inputs were explicitly generated for integration testing.
@@ -84,7 +89,7 @@ def validate(data):
     for key in ("date", "marketDate"):
         require(isinstance(data.get(key), str) and date.fromisoformat(data[key]).isoformat() == data[key],
                 "invalid " + key)
-    require(data.get("slot") in (*SLOTS.values(), "15:41"), "invalid slot")
+    require(data.get("slot") in (*SLOTS.values(), "15:41", "16:10"), "invalid slot")
     timestamp(data.get("asOf"))
     content = data.get("content")
     require(isinstance(content, list) and bool(content), "empty content")

@@ -1058,9 +1058,9 @@
     "effectiveFrom": "2026-11-27",
     "slots": [
       "07:11",
-      "16:10"
+      "16:00"
     ],
-    "nonTradingDay": "07:11 only after a new US regular session; 16:10 only on a KRX trading day from 2026-12-09 (previous KR slot 15:41)."
+    "nonTradingDay": "07:11 only after a new US regular session; KR trading days: 15:41 before 2026-12-09, 16:10 from 2026-12-09 through 2026-12-11, 16:00 from 2026-12-14."
   },
   "contentSchemaVersion": 2
 }
