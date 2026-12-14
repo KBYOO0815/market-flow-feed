@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T16:03:55+09:00",
+  "updatedAt": "2026-12-15T06:51:26+09:00",
   "navigation": {
     "previous": [
       {
@@ -17,19 +17,23 @@
         "date": "2026-12-12",
         "slot": "07:11",
         "state": "published"
-      }
-    ],
-    "today": [
-      {
-        "date": "2026-12-14",
-        "slot": "07:11",
-        "state": "skipped",
-        "reason": "신규 미국 정규장 마감 없음"
       },
       {
         "date": "2026-12-14",
         "slot": "16:00",
         "state": "published"
+      }
+    ],
+    "today": [
+      {
+        "date": "2026-12-15",
+        "slot": "07:11",
+        "state": "published"
+      },
+      {
+        "date": "2026-12-15",
+        "slot": "16:00",
+        "state": "scheduled"
       }
     ],
     "next": []
@@ -1128,6 +1132,366 @@
             {
               "name": "연합뉴스 09:32 장중 보도",
               "url": "https://www.yna.co.kr/view/AKR20261214039400008"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "editions": {
+        "07:11": {
+          "date": "2026-12-15",
+          "slot": "07:11",
+          "marketDate": "2026-12-14",
+          "asOf": "2026-12-15T06:51:26+09:00",
+          "publishedAt": "2026-12-15T06:51:26+09:00",
+          "content": [
+            {
+              "type": "text",
+              "title": "마감 요약",
+              "value": "12월 14일 미국 정규장(한국 15일 06:00 마감)은 초반 상승을 반납했다. AI 투자 자금조달 및 반도체 수출규제 우려, 은행주 약세가 부담이었다."
+            },
+            {
+              "type": "table",
+              "title": "주요 지수 (AP 마감 보도)",
+              "columns": [
+                "지수",
+                "종가",
+                "등락률(%)"
+              ],
+              "rows": [
+                [
+                  "S&P 500",
+                  6984.58,
+                  -1.2
+                ],
+                [
+                  "나스닥 종합",
+                  23308.75,
+                  -1.2
+                ],
+                [
+                  "다우",
+                  48499.55,
+                  -1
+                ],
+                [
+                  "러셀 2000",
+                  2620.58,
+                  -1
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "title": "수치 검증",
+              "value": "Reuters 잠정 마감 수치는 S&P 500 6983.69, 나스닥 23307.48, 다우 48498.03으로 AP와 소폭 차이. 거래소 원시 확정치는 미확인. 기술·반도체·은행 약세 확인. 업종 전체 종가 및 미국 전체 거래대금·등락률 순위 미확인."
+            },
+            {
+              "type": "table",
+              "title": "업종 ETF 장중 참고 (13:48 ET, 종가 아님)",
+              "columns": [
+                "업종",
+                "등락률(%)"
+              ],
+              "rows": [
+                [
+                  "유틸리티",
+                  1.39
+                ],
+                [
+                  "경기소비재",
+                  0.67
+                ],
+                [
+                  "기술",
+                  -0.39
+                ],
+                [
+                  "금융",
+                  -0.53
+                ],
+                [
+                  "반도체",
+                  -0.74
+                ],
+                [
+                  "통신",
+                  -1.26
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "title": "시장 재료",
+              "value": "엔비디아 수출통제 관련 불확실성과 AI 인프라 금융 부담 지속. 브리스톨마이어스의 항응고제 milvexian 3상 주요 평가변수 미충족. 개장 전 약 7.9% 하락 보도(종가 아님). 마이크론 실적은 이번 주 예정."
+            },
+            {
+              "type": "table",
+              "title": "오라클 장후 실적 (정규장 이후)",
+              "columns": [
+                "항목",
+                "수치"
+              ],
+              "rows": [
+                [
+                  "분기 매출",
+                  "221억 달러, YoY +38%"
+                ],
+                [
+                  "조정 EPS",
+                  "2.04달러"
+                ],
+                [
+                  "OCI 매출",
+                  "100억 달러, YoY +146%"
+                ],
+                [
+                  "다음 분기 매출 전망",
+                  "233.8~240.7억 달러"
+                ],
+                [
+                  "시간외 등락률",
+                  "약 +4~5% (보도 시점별)"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "value": "오라클 실적은 AI 클라우드 수요를 보여주지만 대규모 투자와 현금흐름 부담도 지속된다. 정규장 등락률 미확인."
+            },
+            {
+              "type": "table",
+              "title": "관련 한국 종목",
+              "columns": [
+                "당일 재료",
+                "미국 기업",
+                "한국 종목",
+                "연관성",
+                "예상 영향",
+                "근거 및 출처"
+              ],
+              "rows": [
+                [
+                  "OCI 매출 성장",
+                  "오라클",
+                  "삼성SDS",
+                  "직접 사업 연관",
+                  "긍정 가능성/불확실",
+                  "삼성SDS 공식 Oracle Services는 자체 데이터센터에서 OCI 제공. 미국 신규 계약의 국내 매출 전이 미확인. 삼성SDS 공식 및 Oracle FastConnect 자료"
+                ],
+                [
+                  "OCI 매출 성장",
+                  "오라클",
+                  "케이아이엔엑스(KINX)",
+                  "직접 사업 연관",
+                  "긍정 가능성/불확실",
+                  "Oracle 공식 FastConnect 서울 접속 파트너. 국내 연결 수요 확대 가능성은 추론이며 신규 계약·실적 효과 미확인. Oracle 공식 자료"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "value": "직전 미국 회차의 항공주를 재사용하지 않았다. 전체 국내 상장사 전수 검증은 하지 않았으며 신규 수주 및 주가 반응은 미확인."
+            },
+            {
+              "type": "text",
+              "title": "G7 정상 중요 발언",
+              "value": "12월 14일 G20에서 트럼프 대통령은 무역 협상과 금리 인하 필요성을 언급했다. 캐나다 카니 총리는 AI 안전 협력을 제안했다는 AP 보도. 개인 발언이며 공동성명 아님. 무역·AI 규제 불확실성 관련 재료로 분류."
+            },
+            {
+              "type": "text",
+              "title": "빅테크 수장 중요 발언",
+              "value": "당일 신규 개인 발언 원문 미확인. 오라클 기업 실적 발표와 개인 발언을 구분했다."
+            },
+            {
+              "type": "link",
+              "label": "AP 마감",
+              "url": "https://apnews.com/article/e3bcc15def76e6735c90f45b11f08d9e"
+            },
+            {
+              "type": "link",
+              "label": "Reuters 마감",
+              "url": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/"
+            },
+            {
+              "type": "link",
+              "label": "BoltNews 장중 업종",
+              "url": "https://news.bolt.ceo/userfiles/2026-12-10/2026-12-14/pre-market.html"
+            },
+            {
+              "type": "link",
+              "label": "BMY 임상 보도",
+              "url": "https://kr.investing.com/news/stock-market-news/article-93CH-2209105"
+            },
+            {
+              "type": "link",
+              "label": "Reuters 오라클 장후",
+              "url": "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/"
+            },
+            {
+              "type": "link",
+              "label": "MarketWatch 오라클",
+              "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981"
+            },
+            {
+              "type": "link",
+              "label": "삼성SDS 공식",
+              "url": "https://www.samsungsds.com/kr/hybridcloud-oracle-services/oracle-services.html"
+            },
+            {
+              "type": "link",
+              "label": "Oracle FastConnect 공식",
+              "url": "https://www.oracle.com/kr/cloud/networking/fastconnect/partners/"
+            },
+            {
+              "type": "link",
+              "label": "Reuters G20 발언",
+              "url": "https://www.marketscreener.com/news/trump-says-seeking-china-oil-deal-end-to-wars-in-iran-russia-ukraine-ce7850deda8cf027"
+            },
+            {
+              "type": "link",
+              "label": "AP G20",
+              "url": "https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1"
+            }
+          ],
+          "display": {
+            "headline": "미국 시황",
+            "observedAt": "2026-12-15T06:51:26+09:00",
+            "badges": [
+              "최근 미국 정규장: 2026-12-14"
+            ],
+            "sections": [
+              {
+                "id": "content-0",
+                "title": "마감 요약",
+                "kind": "text",
+                "text": "12월 14일 미국 정규장(한국 15일 06:00 마감)은 초반 상승을 반납했다. AI 투자 자금조달 및 반도체 수출규제 우려, 은행주 약세가 부담이었다."
+              },
+              {
+                "id": "content-1",
+                "title": "주요 지수 (AP 마감 보도)",
+                "kind": "bullets",
+                "items": [
+                  "지수: S&P 500 | 종가: 6984.58 | 등락률(%): -1.2",
+                  "지수: 나스닥 종합 | 종가: 23308.75 | 등락률(%): -1.2",
+                  "지수: 다우 | 종가: 48499.55 | 등락률(%): -1",
+                  "지수: 러셀 2000 | 종가: 2620.58 | 등락률(%): -1"
+                ]
+              },
+              {
+                "id": "content-2",
+                "title": "수치 검증",
+                "kind": "text",
+                "text": "Reuters 잠정 마감 수치는 S&P 500 6983.69, 나스닥 23307.48, 다우 48498.03으로 AP와 소폭 차이. 거래소 원시 확정치는 미확인. 기술·반도체·은행 약세 확인. 업종 전체 종가 및 미국 전체 거래대금·등락률 순위 미확인."
+              },
+              {
+                "id": "content-3",
+                "title": "업종 ETF 장중 참고 (13:48 ET, 종가 아님)",
+                "kind": "bullets",
+                "items": [
+                  "업종: 유틸리티 | 등락률(%): 1.39",
+                  "업종: 경기소비재 | 등락률(%): 0.67",
+                  "업종: 기술 | 등락률(%): -0.39",
+                  "업종: 금융 | 등락률(%): -0.53",
+                  "업종: 반도체 | 등락률(%): -0.74",
+                  "업종: 통신 | 등락률(%): -1.26"
+                ]
+              },
+              {
+                "id": "content-4",
+                "title": "시장 재료",
+                "kind": "text",
+                "text": "엔비디아 수출통제 관련 불확실성과 AI 인프라 금융 부담 지속. 브리스톨마이어스의 항응고제 milvexian 3상 주요 평가변수 미충족. 개장 전 약 7.9% 하락 보도(종가 아님). 마이크론 실적은 이번 주 예정."
+              },
+              {
+                "id": "content-5",
+                "title": "오라클 장후 실적 (정규장 이후)",
+                "kind": "bullets",
+                "items": [
+                  "항목: 분기 매출 | 수치: 221억 달러, YoY +38%",
+                  "항목: 조정 EPS | 수치: 2.04달러",
+                  "항목: OCI 매출 | 수치: 100억 달러, YoY +146%",
+                  "항목: 다음 분기 매출 전망 | 수치: 233.8~240.7억 달러",
+                  "항목: 시간외 등락률 | 수치: 약 +4~5% (보도 시점별)"
+                ]
+              },
+              {
+                "id": "content-6",
+                "title": "",
+                "kind": "text",
+                "text": "오라클 실적은 AI 클라우드 수요를 보여주지만 대규모 투자와 현금흐름 부담도 지속된다. 정규장 등락률 미확인."
+              },
+              {
+                "id": "content-7",
+                "title": "관련 한국 종목",
+                "kind": "bullets",
+                "items": [
+                  "당일 재료: OCI 매출 성장 | 미국 기업: 오라클 | 한국 종목: 삼성SDS | 연관성: 직접 사업 연관 | 예상 영향: 긍정 가능성/불확실 | 근거 및 출처: 삼성SDS 공식 Oracle Services는 자체 데이터센터에서 OCI 제공. 미국 신규 계약의 국내 매출 전이 미확인. 삼성SDS 공식 및 Oracle FastConnect 자료",
+                  "당일 재료: OCI 매출 성장 | 미국 기업: 오라클 | 한국 종목: 케이아이엔엑스(KINX) | 연관성: 직접 사업 연관 | 예상 영향: 긍정 가능성/불확실 | 근거 및 출처: Oracle 공식 FastConnect 서울 접속 파트너. 국내 연결 수요 확대 가능성은 추론이며 신규 계약·실적 효과 미확인. Oracle 공식 자료"
+                ]
+              },
+              {
+                "id": "content-8",
+                "title": "",
+                "kind": "text",
+                "text": "직전 미국 회차의 항공주를 재사용하지 않았다. 전체 국내 상장사 전수 검증은 하지 않았으며 신규 수주 및 주가 반응은 미확인."
+              },
+              {
+                "id": "content-9",
+                "title": "G7 정상 중요 발언",
+                "kind": "text",
+                "text": "12월 14일 G20에서 트럼프 대통령은 무역 협상과 금리 인하 필요성을 언급했다. 캐나다 카니 총리는 AI 안전 협력을 제안했다는 AP 보도. 개인 발언이며 공동성명 아님. 무역·AI 규제 불확실성 관련 재료로 분류."
+              },
+              {
+                "id": "content-10",
+                "title": "빅테크 수장 중요 발언",
+                "kind": "text",
+                "text": "당일 신규 개인 발언 원문 미확인. 오라클 기업 실적 발표와 개인 발언을 구분했다."
+              }
+            ]
+          },
+          "sources": [
+            {
+              "name": "AP 마감",
+              "url": "https://apnews.com/article/e3bcc15def76e6735c90f45b11f08d9e"
+            },
+            {
+              "name": "Reuters 마감",
+              "url": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/"
+            },
+            {
+              "name": "BoltNews 장중 업종",
+              "url": "https://news.bolt.ceo/userfiles/2026-12-10/2026-12-14/pre-market.html"
+            },
+            {
+              "name": "BMY 임상 보도",
+              "url": "https://kr.investing.com/news/stock-market-news/article-93CH-2209105"
+            },
+            {
+              "name": "Reuters 오라클 장후",
+              "url": "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/"
+            },
+            {
+              "name": "MarketWatch 오라클",
+              "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981"
+            },
+            {
+              "name": "삼성SDS 공식",
+              "url": "https://www.samsungsds.com/kr/hybridcloud-oracle-services/oracle-services.html"
+            },
+            {
+              "name": "Oracle FastConnect 공식",
+              "url": "https://www.oracle.com/kr/cloud/networking/fastconnect/partners/"
+            },
+            {
+              "name": "Reuters G20 발언",
+              "url": "https://www.marketscreener.com/news/trump-says-seeking-china-oil-deal-end-to-wars-in-iran-russia-ukraine-ce7850deda8cf027"
+            },
+            {
+              "name": "AP G20",
+              "url": "https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1"
             }
           ]
         }
