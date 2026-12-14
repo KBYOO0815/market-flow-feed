@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-10T08:57:58.000Z",
+  "updatedAt": "2026-12-14T10:28:03.395Z",
   "navigation": {
     "previous": [
       {
@@ -12,14 +12,19 @@
         "date": "2026-12-09",
         "slot": "15:55",
         "state": "published"
+      },
+      {
+        "date": "2026-12-10",
+        "slot": "15:55",
+        "state": "published"
       }
     ],
     "today": [
       {
-        "date": "2026-12-10",
-        "slot": "15:55",
+        "date": "2026-12-14",
+        "slot": "16:00",
         "state": "published",
-        "reason": "KRX 정규장 확인 표본 · 시장 전체 순위 미확정"
+        "reason": "KRX 정규장 확인 표본 · 전체 순위 미확정"
       }
     ],
     "next": []
@@ -1110,6 +1115,286 @@
             "006400",
             "247540",
             "086520"
+          ],
+          "unclassified": []
+        }
+      }
+    },
+    "2026-12-14": {
+      "date": "2026-12-14",
+      "editions": {
+        "16:00": {
+          "schemaVersion": 3,
+          "date": "2026-12-14",
+          "slot": "16:00",
+          "asOf": "2026-12-14T15:30:00+09:00",
+          "publishedAt": "2026-12-14T10:28:03.395Z",
+          "releaseAt": "2026-12-14T10:28:03.395Z",
+          "turnoverBasis": "KRX",
+          "priceSession": "KRX_REGULAR_CLOSE",
+          "verificationStatus": "partial_end_of_day_verified",
+          "publicationMethod": "manual_independent_web_search",
+          "dataSource": "2026-12-14 날짜별 장마감 웹 자료 교차 확인 · 사용자 HTS 미사용",
+          "sourceUrls": [
+            "https://todaystk.kr/market/2026-12-14",
+            "https://www.ant.wiki/blog/briefing/2026-12-14/post",
+            "https://alphasquare.co.kr/home/market-summary?code=053050"
+          ],
+          "analysis": {
+            "marketSummary": "2026-12-14 KRX 마감 확인 표본. 코스피 5,131.24(+1.32%), 코스닥 734.17(+3.71%). 정보보안·인증 관련 종목 동반 강세. 전체 거래대금/상승률 상위 50개 전수 미확인으로 시장 전체 테마 순위 미확정. 일부 공개 제공자 간 수치 불일치가 있어 확인 표본만 기재.",
+            "themes": [
+              {
+                "name": "정보보안·인증",
+                "reason": "AI 해킹 우려 및 정보보안 관련 수요 기대 보도. 종목별 상승 재료는 추가 확인 필요.",
+                "stocks": [
+                  {
+                    "code": "053800",
+                    "name": "안랩",
+                    "changeRate": 23.95,
+                    "tradingValueEokKRW": 3061
+                  },
+                  {
+                    "code": "041460",
+                    "name": "한국전자인증",
+                    "changeRate": 29.88,
+                    "tradingValueEokKRW": 1780
+                  },
+                  {
+                    "code": "263860",
+                    "name": "지니언스",
+                    "changeRate": 8.96,
+                    "tradingValueEokKRW": 1731
+                  },
+                  {
+                    "code": "411080",
+                    "name": "샌즈랩",
+                    "changeRate": 29.97,
+                    "tradingValueEokKRW": 733
+                  },
+                  {
+                    "code": "290270",
+                    "name": "휴네시온",
+                    "changeRate": 30,
+                    "tradingValueEokKRW": 177
+                  }
+                ],
+                "sources": [
+                  "https://todaystk.kr/market/2026-12-14",
+                  "https://www.ant.wiki/blog/briefing/2026-12-14/post",
+                  "https://alphasquare.co.kr/home/market-summary?code=053050"
+                ],
+                "tradingValueEokKRW": 7482,
+                "weightedChangeRatePct": 22.63,
+                "coverage": "KRX 정규장 확인 표본 · 전체 순위 미확정"
+              }
+            ],
+            "individualStocks": [
+              {
+                "code": "0091L0",
+                "name": "엔키화이트햇",
+                "changeRate": 30,
+                "tradingValueEokKRW": 3986,
+                "reason": "신규 상장 이후 강세. 일반 종목과 상승률 비교 주의.",
+                "sources": [
+                  "https://todaystk.kr/market/2026-12-14",
+                  "https://www.ant.wiki/blog/briefing/2026-12-14/post",
+                  "https://alphasquare.co.kr/home/market-summary?code=053050"
+                ]
+              }
+            ],
+            "outlook": "KRX 정규장 확인 표본 · 시장 전체 순위 미확정"
+          },
+          "stocks": [
+            {
+              "code": "0091L0",
+              "name": "엔키화이트햇",
+              "changeRate": 30,
+              "krxTradeAmount": 398600000000,
+              "tradeAmount": 398600000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-14T15:30:00+09:00",
+              "priceSourceUrl": "https://todaystk.kr/market/2026-12-14"
+            },
+            {
+              "code": "053800",
+              "name": "안랩",
+              "changeRate": 23.95,
+              "krxTradeAmount": 306100000000,
+              "tradeAmount": 306100000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-14T15:30:00+09:00",
+              "priceSourceUrl": "https://todaystk.kr/market/2026-12-14"
+            },
+            {
+              "code": "041460",
+              "name": "한국전자인증",
+              "changeRate": 29.88,
+              "krxTradeAmount": 178000000000,
+              "tradeAmount": 178000000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-14T15:30:00+09:00",
+              "priceSourceUrl": "https://todaystk.kr/market/2026-12-14"
+            },
+            {
+              "code": "263860",
+              "name": "지니언스",
+              "changeRate": 8.96,
+              "krxTradeAmount": 173100000000,
+              "tradeAmount": 173100000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-14T15:30:00+09:00",
+              "priceSourceUrl": "https://todaystk.kr/market/2026-12-14"
+            },
+            {
+              "code": "411080",
+              "name": "샌즈랩",
+              "changeRate": 29.97,
+              "krxTradeAmount": 73300000000,
+              "tradeAmount": 73300000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-14T15:30:00+09:00",
+              "priceSourceUrl": "https://todaystk.kr/market/2026-12-14"
+            },
+            {
+              "code": "290270",
+              "name": "휴네시온",
+              "changeRate": 30,
+              "krxTradeAmount": 17700000000,
+              "tradeAmount": 17700000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-14T15:30:00+09:00",
+              "priceSourceUrl": "https://todaystk.kr/market/2026-12-14"
+            },
+            {
+              "code": "006400",
+              "name": "삼성SDI",
+              "changeRate": 6.84,
+              "krxTradeAmount": 251800000000,
+              "tradeAmount": 251800000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-14T15:30:00+09:00",
+              "priceSourceUrl": "https://todaystk.kr/market/2026-12-14"
+            },
+            {
+              "code": "009150",
+              "name": "삼성전기",
+              "changeRate": 2.12,
+              "krxTradeAmount": 238200000000,
+              "tradeAmount": 238200000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-14T15:30:00+09:00",
+              "priceSourceUrl": "https://todaystk.kr/market/2026-12-14"
+            },
+            {
+              "code": "000660",
+              "name": "SK하이닉스",
+              "changeRate": 2.23,
+              "krxTradeAmount": 3011700000000,
+              "tradeAmount": 3011700000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-14T15:30:00+09:00",
+              "priceSourceUrl": "https://todaystk.kr/market/2026-12-14"
+            },
+            {
+              "code": "005930",
+              "name": "삼성전자",
+              "changeRate": -0.23,
+              "krxTradeAmount": 2615900000000,
+              "tradeAmount": 2615900000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-14T15:30:00+09:00",
+              "priceSourceUrl": "https://todaystk.kr/market/2026-12-14"
+            }
+          ],
+          "themes": [
+            {
+              "id": "coverage-note",
+              "name": "정규장 표본 발행 · 전체 순위 미확정",
+              "stockCodes": [],
+              "reason": {
+                "summary": "12월 14일 15:30 KRX 마감 공개 시세 중 확인된 10종목만 수록. 출처별 수치 불일치가 있어 시장 전체 순위로 해석하지 말 것.",
+                "sourceUrl": "https://todaystk.kr/market/2026-12-14",
+                "checkedAt": "2026-12-14T10:28:03.395Z",
+                "causality": "source_attributed"
+              }
+            },
+            {
+              "id": "security-20261214",
+              "name": "정보보안·인증",
+              "stockCodes": [
+                "053800",
+                "041460",
+                "263860",
+                "411080",
+                "290270"
+              ],
+              "reason": {
+                "summary": "AI 기반 해킹 우려와 보안 수요 기대 관련 보도. 확인된 정규장 마감 표본 5개 종목의 거래대금 합산이며 시장 전체 테마 순위가 아님.",
+                "sourceUrl": "https://www.ant.wiki/blog/briefing/2026-12-14/post",
+                "checkedAt": "2026-12-14T10:28:03.395Z",
+                "causality": "source_attributed"
+              },
+              "tradingValueEokKRW": 7482,
+              "weightedChangeRatePct": 22.63
+            }
+          ],
+          "individualStocks": [
+            {
+              "code": "0091L0",
+              "reason": {
+                "summary": "신규 상장 종목으로 30% 상승 마감. 일반 종목과 상승률 직접 비교 주의.",
+                "sourceUrl": "https://todaystk.kr/market/2026-12-14",
+                "checkedAt": "2026-12-14T10:28:03.395Z",
+                "causality": "source_attributed"
+              }
+            }
+          ],
+          "universeSize": 10,
+          "selectedStockCodes": [
+            "0091L0",
+            "053800",
+            "041460",
+            "263860",
+            "411080",
+            "290270",
+            "006400",
+            "009150",
+            "000660",
+            "005930"
+          ],
+          "byTurnover": [
+            "000660",
+            "005930",
+            "0091L0",
+            "053800",
+            "006400",
+            "009150",
+            "041460",
+            "263860",
+            "411080",
+            "290270"
+          ],
+          "byChangeRate": [
+            "0091L0",
+            "290270",
+            "411080",
+            "041460",
+            "053800",
+            "263860",
+            "006400",
+            "000660",
+            "009150",
+            "005930"
           ],
           "unclassified": []
         }
