@@ -1,13 +1,8 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-14T10:28:03.395Z",
+  "updatedAt": "2026-12-15T11:31:02.948Z",
   "navigation": {
     "previous": [
-      {
-        "date": "2026-12-08",
-        "slot": "15:55",
-        "state": "published"
-      },
       {
         "date": "2026-12-09",
         "slot": "15:55",
@@ -17,11 +12,16 @@
         "date": "2026-12-10",
         "slot": "15:55",
         "state": "published"
+      },
+      {
+        "date": "2026-12-14",
+        "slot": "16:00",
+        "state": "published"
       }
     ],
     "today": [
       {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "slot": "16:00",
         "state": "published",
         "reason": "KRX 정규장 확인 표본 · 전체 순위 미확정"
@@ -1395,6 +1395,217 @@
             "000660",
             "009150",
             "005930"
+          ],
+          "unclassified": []
+        }
+      }
+    },
+    "2026-12-15": {
+      "date": "2026-12-15",
+      "editions": {
+        "16:00": {
+          "schemaVersion": 3,
+          "date": "2026-12-15",
+          "slot": "16:00",
+          "asOf": "2026-12-15T15:30:00+09:00",
+          "publishedAt": "2026-12-15T11:31:02.948Z",
+          "releaseAt": "2026-12-15T11:31:02.948Z",
+          "turnoverBasis": "KRX",
+          "priceSession": "KRX_REGULAR_CLOSE",
+          "verificationStatus": "partial_end_of_day_verified",
+          "publicationMethod": "manual_independent_web_search",
+          "dataSource": "2026-12-15 KRX 상한가 종목별 종가·등락률·거래대금(천원) 날짜별 마감표",
+          "sourceUrls": [
+            "https://minilog.kr/2026/12/15/26-12-15-%ED%95%9C%EA%B5%AD%EC%A6%9D%EC%8B%9C-%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9/",
+            "https://sanghanga365.com/daily/2026-12-15",
+            "https://titanplus.net/daily/2026-12-15"
+          ],
+          "analysis": {
+            "marketSummary": "2026-12-15 KRX 정규장 마감 코스피 5,010.04(-2.36%), 코스닥 740.52(+0.86%). 당일 상한가 5종목의 종목코드·등락률·거래대금 확인 표본. 전수 거래대금·상승률 상위 50종목 및 시장 전체 테마 순위 미확정.",
+            "themes": [
+              {
+                "name": "핀테크·결제 소프트웨어",
+                "reason": "쿠콘·더즌·웹케시 동반 상한가. 사업 유사성 기준 분류, 공통 재료 미확정.",
+                "stocks": [
+                  {
+                    "code": "294570",
+                    "name": "쿠콘",
+                    "changeRate": 29.96,
+                    "tradingValueEokKRW": 876.1533
+                  },
+                  {
+                    "code": "462860",
+                    "name": "더즌",
+                    "changeRate": 29.91,
+                    "tradingValueEokKRW": 424.3119
+                  },
+                  {
+                    "code": "053580",
+                    "name": "웹케시",
+                    "changeRate": 29.95,
+                    "tradingValueEokKRW": 203.8516
+                  }
+                ],
+                "sources": [
+                  "https://minilog.kr/2026/12/15/26-12-15-%ED%95%9C%EA%B5%AD%EC%A6%9D%EC%8B%9C-%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9/"
+                ],
+                "tradingValueEokKRW": 1504.3167,
+                "weightedChangeRatePct": 29.94,
+                "coverage": "KRX 정규장 확인 표본 · 전체 순위 미확정"
+              }
+            ],
+            "individualStocks": [
+              {
+                "code": "0161M0",
+                "name": "네오사피엔스",
+                "changeRate": 29.9,
+                "tradingValueEokKRW": 29.527,
+                "reason": "당일 상한가 확인. 구체적인 상승 재료 미확정.",
+                "sources": [
+                  "https://minilog.kr/2026/12/15/26-12-15-%ED%95%9C%EA%B5%AD%EC%A6%9D%EC%8B%9C-%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9/"
+                ]
+              },
+              {
+                "code": "000700",
+                "name": "유수홀딩스",
+                "changeRate": 29.91,
+                "tradingValueEokKRW": 4.10308,
+                "reason": "당일 상한가 확인. 구체적인 상승 재료 미확정.",
+                "sources": [
+                  "https://minilog.kr/2026/12/15/26-12-15-%ED%95%9C%EA%B5%AD%EC%A6%9D%EC%8B%9C-%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9/"
+                ]
+              }
+            ],
+            "outlook": "상한가 5종목의 검증 표본이며 전체 시장 테마 강도 비교 불가."
+          },
+          "stocks": [
+            {
+              "code": "294570",
+              "name": "쿠콘",
+              "changeRate": 29.96,
+              "krxTradeAmount": 87615329000,
+              "tradeAmount": 87615329000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-15T15:30:00+09:00",
+              "priceSourceUrl": "https://minilog.kr/2026/12/15/26-12-15-%ED%95%9C%EA%B5%AD%EC%A6%9D%EC%8B%9C-%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9/"
+            },
+            {
+              "code": "462860",
+              "name": "더즌",
+              "changeRate": 29.91,
+              "krxTradeAmount": 42431189000,
+              "tradeAmount": 42431189000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-15T15:30:00+09:00",
+              "priceSourceUrl": "https://minilog.kr/2026/12/15/26-12-15-%ED%95%9C%EA%B5%AD%EC%A6%9D%EC%8B%9C-%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9/"
+            },
+            {
+              "code": "053580",
+              "name": "웹케시",
+              "changeRate": 29.95,
+              "krxTradeAmount": 20385156000,
+              "tradeAmount": 20385156000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-15T15:30:00+09:00",
+              "priceSourceUrl": "https://minilog.kr/2026/12/15/26-12-15-%ED%95%9C%EA%B5%AD%EC%A6%9D%EC%8B%9C-%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9/"
+            },
+            {
+              "code": "0161M0",
+              "name": "네오사피엔스",
+              "changeRate": 29.9,
+              "krxTradeAmount": 2952700000,
+              "tradeAmount": 2952700000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-15T15:30:00+09:00",
+              "priceSourceUrl": "https://minilog.kr/2026/12/15/26-12-15-%ED%95%9C%EA%B5%AD%EC%A6%9D%EC%8B%9C-%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9/"
+            },
+            {
+              "code": "000700",
+              "name": "유수홀딩스",
+              "changeRate": 29.91,
+              "krxTradeAmount": 410308000,
+              "tradeAmount": 410308000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-15T15:30:00+09:00",
+              "priceSourceUrl": "https://minilog.kr/2026/12/15/26-12-15-%ED%95%9C%EA%B5%AD%EC%A6%9D%EC%8B%9C-%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9/"
+            }
+          ],
+          "themes": [
+            {
+              "id": "coverage-note",
+              "name": "정규장 확인 표본 · 전체 순위 미확정",
+              "stockCodes": [],
+              "reason": {
+                "summary": "12월 15일 종목별 종가·등락률·거래대금 확인 가능한 상한가 5종목만 수록. 전체 시장 순위가 아님.",
+                "sourceUrl": "https://minilog.kr/2026/12/15/26-12-15-%ED%95%9C%EA%B5%AD%EC%A6%9D%EC%8B%9C-%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9/",
+                "checkedAt": "2026-12-15T11:31:02.948Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "id": "fintech-payment-20261215",
+              "name": "핀테크·결제 소프트웨어",
+              "stockCodes": [
+                "294570",
+                "462860",
+                "053580"
+              ],
+              "reason": {
+                "summary": "쿠콘·더즌·웹케시가 12월 15일 동반 상한가. 사업 영역 유사성에 따른 분류이며 공통 상승 촉매는 독립 검증되지 않음. KRX 정규장 확인 표본 / 전체 순위 미확정.",
+                "sourceUrl": "https://minilog.kr/2026/12/15/26-12-15-%ED%95%9C%EA%B5%AD%EC%A6%9D%EC%8B%9C-%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9/",
+                "checkedAt": "2026-12-15T11:31:02.948Z",
+                "causality": "related_fact_only"
+              },
+              "tradingValueEokKRW": 1504.31674,
+              "weightedChangeRatePct": 29.94
+            }
+          ],
+          "individualStocks": [
+            {
+              "code": "0161M0",
+              "reason": {
+                "summary": "12월 15일 KRX 정규장 상한가 확인. 개별 상승 원인은 확인되지 않음.",
+                "sourceUrl": "https://minilog.kr/2026/12/15/26-12-15-%ED%95%9C%EA%B5%AD%EC%A6%9D%EC%8B%9C-%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9/",
+                "checkedAt": "2026-12-15T11:31:02.948Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "000700",
+              "reason": {
+                "summary": "12월 15일 KRX 정규장 상한가 확인. 개별 상승 원인은 확인되지 않음.",
+                "sourceUrl": "https://minilog.kr/2026/12/15/26-12-15-%ED%95%9C%EA%B5%AD%EC%A6%9D%EC%8B%9C-%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9/",
+                "checkedAt": "2026-12-15T11:31:02.948Z",
+                "causality": "related_fact_only"
+              }
+            }
+          ],
+          "universeSize": 5,
+          "selectedStockCodes": [
+            "294570",
+            "462860",
+            "053580",
+            "0161M0",
+            "000700"
+          ],
+          "byTurnover": [
+            "294570",
+            "462860",
+            "053580",
+            "0161M0",
+            "000700"
+          ],
+          "byChangeRate": [
+            "294570",
+            "053580",
+            "462860",
+            "000700",
+            "0161M0"
           ],
           "unclassified": []
         }
