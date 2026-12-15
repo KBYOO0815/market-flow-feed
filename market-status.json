@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T06:51:26+09:00",
+  "updatedAt": "2026-12-15T15:57:23+09:00",
   "navigation": {
     "previous": [
       {
@@ -33,7 +33,7 @@
       {
         "date": "2026-12-15",
         "slot": "16:00",
-        "state": "scheduled"
+        "state": "published"
       }
     ],
     "next": []
@@ -1492,6 +1492,153 @@
             {
               "name": "AP G20",
               "url": "https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1"
+            }
+          ]
+        },
+        "16:00": {
+          "date": "2026-12-15",
+          "slot": "16:00",
+          "marketDate": "2026-12-15",
+          "asOf": "2026-12-15T15:57:23+09:00",
+          "publishedAt": "2026-12-15T15:57:23+09:00",
+          "content": [
+            {
+              "type": "text",
+              "title": "마감 요약",
+              "value": "코스피는 외국인 대규모 순매도와 미국 반도체 약세 여파로 5,000선을 하회했다. 코스닥은 상대적으로 낙폭이 작았다. 마감 수치는 알파패스 단일 출처이며 KRX 원자료 교차검증은 미완료."
+            },
+            {
+              "type": "metric",
+              "label": "코스피",
+              "value": 4954.82,
+              "changePct": -3.44
+            },
+            {
+              "type": "metric",
+              "label": "코스닥",
+              "value": 733.21,
+              "changePct": -0.13
+            },
+            {
+              "type": "table",
+              "title": "마감 수급 (억원, 단일 출처)",
+              "columns": [
+                "시장",
+                "개인",
+                "외국인",
+                "기관"
+              ],
+              "rows": [
+                [
+                  "코스피",
+                  20078,
+                  -28390,
+                  659
+                ],
+                [
+                  "코스닥",
+                  1120,
+                  -1686,
+                  581
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "title": "업종 및 시장 재료",
+              "value": "알파패스 마감 집계에서 로봇 테마 평균 +7.03%, 레인보우로보틱스 외국인 순매수 355억원으로 나타났다. 테마 수치이며 공식 업종지수와 다르다. 연합뉴스 오전 보도에 따르면 직전 미국 반도체지수는 3.1% 하락했고, 오후 장중 삼성전자와 SK하이닉스가 각각 3%대와 6%대 하락했다. 개별 종목 확정 종가 및 공식 업종별 마감 등락률은 미확인."
+            },
+            {
+              "type": "text",
+              "title": "정부 및 기업 수장 발언",
+              "value": "당일 신규 중요 발언 미확인."
+            },
+            {
+              "type": "link",
+              "label": "알파패스 12월 15일 마감 집계 (단일 출처)",
+              "url": "https://www.alphapass.kr/today"
+            },
+            {
+              "type": "link",
+              "label": "연합뉴스 13:34 장중 보도",
+              "url": "https://www.yna.co.kr/view/AKR20261215070851008?section=market-plus%2Fdomestic-stock"
+            },
+            {
+              "type": "link",
+              "label": "연합뉴스 09:31 장중 보도",
+              "url": "https://www.yna.co.kr/view/AKR20261215038851008"
+            }
+          ],
+          "display": {
+            "headline": "한국 시황",
+            "badges": [],
+            "observedAt": "2026-12-15T15:57:23+09:00",
+            "sections": [
+              {
+                "id": "content-0",
+                "title": "마감 요약",
+                "kind": "text",
+                "text": "코스피는 외국인 대규모 순매도와 미국 반도체 약세 여파로 5,000선을 하회했다. 코스닥은 상대적으로 낙폭이 작았다. 마감 수치는 알파패스 단일 출처이며 KRX 원자료 교차검증은 미완료."
+              },
+              {
+                "id": "content-1",
+                "title": "",
+                "kind": "metrics",
+                "items": [
+                  {
+                    "label": "코스피",
+                    "value": 4954.82,
+                    "changePct": -3.44
+                  }
+                ]
+              },
+              {
+                "id": "content-2",
+                "title": "",
+                "kind": "metrics",
+                "items": [
+                  {
+                    "label": "코스닥",
+                    "value": 733.21,
+                    "changePct": -0.13
+                  }
+                ]
+              },
+              {
+                "id": "content-3",
+                "title": "마감 수급 (억원, 단일 출처)",
+                "kind": "bullets",
+                "items": [
+                  "시장: 코스피 | 개인: 20078 | 외국인: -28390 | 기관: 659",
+                  "시장: 코스닥 | 개인: 1120 | 외국인: -1686 | 기관: 581"
+                ]
+              },
+              {
+                "id": "content-4",
+                "title": "업종 및 시장 재료",
+                "kind": "text",
+                "text": "알파패스 마감 집계에서 로봇 테마 평균 +7.03%, 레인보우로보틱스 외국인 순매수 355억원으로 나타났다. 테마 수치이며 공식 업종지수와 다르다. 연합뉴스 오전 보도에 따르면 직전 미국 반도체지수는 3.1% 하락했고, 오후 장중 삼성전자와 SK하이닉스가 각각 3%대와 6%대 하락했다. 개별 종목 확정 종가 및 공식 업종별 마감 등락률은 미확인."
+              },
+              {
+                "id": "content-5",
+                "title": "정부 및 기업 수장 발언",
+                "kind": "text",
+                "text": "당일 신규 중요 발언 미확인."
+              }
+            ]
+          },
+          "sources": [
+            {
+              "name": "알파패스 12월 15일 마감 집계 (단일 출처)",
+              "url": "https://www.alphapass.kr/today"
+            },
+            {
+              "name": "연합뉴스 13:34 장중 보도",
+              "url": "https://www.yna.co.kr/view/AKR20261215070851008?section=market-plus%2Fdomestic-stock"
+            },
+            {
+              "name": "연합뉴스 09:31 장중 보도",
+              "url": "https://www.yna.co.kr/view/AKR20261215038851008"
             }
           ]
         }
