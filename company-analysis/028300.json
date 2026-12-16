@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 1,
+  "company": {
+    "code": "028300",
+    "name": "HLB"
+  },
+  "asOf": "2026-09-30",
+  "publishedAt": "2026-12-16",
+  "sourceBasis": "DART 정기보고서 연결 기준. 매출·영업이익·현금흐름은 분기 단독값. 사업부 매출은 누적 공시값에서 직전 누적값을 차감해 환산. 재고는 각 분기말 취득원가 기준.",
+  "summary": {
+    "label": "매출회복·신약개발 고비용·현금소진형",
+    "text": "2026 Q3 매출은 259.8억원으로 YoY 17.5% 증가했지만 영업손실은 275.0억원으로 확대됐다. 최근 5개 분기 FCF가 모두 마이너스이며, 신약개발 비용과 관계기업·금융비용 부담이 지속되고 있다."
+  },
+  "sections": [
+    {
+      "id": "revenue",
+      "title": "매출",
+      "type": "lineChart",
+      "unit": "억원",
+      "series": [
+        {
+          "name": "총매출",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 221.1139
+            },
+            {
+              "period": "2025 Q4",
+              "value": 286.6463
+            },
+            {
+              "period": "2026 Q1",
+              "value": 186.8915
+            },
+            {
+              "period": "2026 Q2",
+              "value": 280.0191
+            },
+            {
+              "period": "2026 Q3",
+              "value": 259.8004
+            }
+          ]
+        },
+        {
+          "name": "바이오/헬스케어",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 43.2707
+            },
+            {
+              "period": "2025 Q4",
+              "value": 46.1749
+            },
+            {
+              "period": "2026 Q1",
+              "value": 42.843
+            },
+            {
+              "period": "2026 Q2",
+              "value": 46.9241
+            },
+            {
+              "period": "2026 Q3",
+              "value": 52.153
+            }
+          ]
+        },
+        {
+          "name": "복합소재",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 109.8548
+            },
+            {
+              "period": "2025 Q4",
+              "value": 171.6137
+            },
+            {
+              "period": "2026 Q1",
+              "value": 95.2098
+            },
+            {
+              "period": "2026 Q2",
+              "value": 124.7745
+            },
+            {
+              "period": "2026 Q3",
+              "value": 126.0178
+            }
+          ]
+        },
+        {
+          "name": "금융/투자",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 0
+            },
+            {
+              "period": "2025 Q4",
+              "value": 0.7753
+            },
+            {
+              "period": "2026 Q1",
+              "value": 0.709
+            },
+            {
+              "period": "2026 Q2",
+              "value": 2.021
+            },
+            {
+              "period": "2026 Q3",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "name": "미디어커머스",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 67.9884
+            },
+            {
+              "period": "2025 Q4",
+              "value": 68.0824
+            },
+            {
+              "period": "2026 Q1",
+              "value": 48.1297
+            },
+            {
+              "period": "2026 Q2",
+              "value": 106.2995
+            },
+            {
+              "period": "2026 Q3",
+              "value": 81.6296
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "operatingProfit",
+      "title": "영업이익",
+      "type": "lineChart",
+      "unit": "억원",
+      "series": [
+        {
+          "name": "영업이익",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": -230.2803
+            },
+            {
+              "period": "2025 Q4",
+              "value": -293.7083
+            },
+            {
+              "period": "2026 Q1",
+              "value": -231.9296
+            },
+            {
+              "period": "2026 Q2",
+              "value": -225.2014
+            },
+            {
+              "period": "2026 Q3",
+              "value": -275.0386
+            }
+          ]
+        }
+      ],
+      "note": "전 기간 영업손실. 사업부별 영업이익은 누적 공시되지만 총 손실 추세 비교를 우선 표시."
+    },
+    {
+      "id": "inventory",
+      "title": "재고",
+      "type": "lineChart",
+      "unit": "억원",
+      "series": [
+        {
+          "name": "원재료",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 21.5726
+            },
+            {
+              "period": "2025 Q4",
+              "value": 17.2623
+            },
+            {
+              "period": "2026 Q1",
+              "value": 18.6674
+            },
+            {
+              "period": "2026 Q2",
+              "value": 27.774
+            },
+            {
+              "period": "2026 Q3",
+              "value": 22.4873
+            }
+          ]
+        },
+        {
+          "name": "재공품",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 110.9326
+            },
+            {
+              "period": "2025 Q4",
+              "value": 51.4717
+            },
+            {
+              "period": "2026 Q1",
+              "value": 65.8846
+            },
+            {
+              "period": "2026 Q2",
+              "value": 97.0915
+            },
+            {
+              "period": "2026 Q3",
+              "value": 89.9273
+            }
+          ]
+        },
+        {
+          "name": "제품·상품",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 27.2363
+            },
+            {
+              "period": "2025 Q4",
+              "value": 32.0322
+            },
+            {
+              "period": "2026 Q1",
+              "value": 31.1612
+            },
+            {
+              "period": "2026 Q2",
+              "value": 39.0796
+            },
+            {
+              "period": "2026 Q3",
+              "value": 63.3241
+            }
+          ]
+        }
+      ],
+      "note": "각 분기말 연결 기준 취득원가. 제품과 상품은 합산."
+    },
+    {
+      "id": "cashFlow",
+      "title": "OCF · ICF · FCF",
+      "type": "lineChart",
+      "unit": "억원",
+      "formula": "FCF = OCF - CAPEX(유형자산 취득 + 무형자산 취득)",
+      "series": [
+        {
+          "name": "OCF",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": -110.8229
+            },
+            {
+              "period": "2025 Q4",
+              "value": -344.4169
+            },
+            {
+              "period": "2026 Q1",
+              "value": -177.4635
+            },
+            {
+              "period": "2026 Q2",
+              "value": -272.9448
+            },
+            {
+              "period": "2026 Q3",
+              "value": -116.5941
+            }
+          ]
+        },
+        {
+          "name": "ICF",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": -113.4296
+            },
+            {
+              "period": "2025 Q4",
+              "value": 21.4533
+            },
+            {
+              "period": "2026 Q1",
+              "value": 81.7856
+            },
+            {
+              "period": "2026 Q2",
+              "value": 19.2846
+            },
+            {
+              "period": "2026 Q3",
+              "value": -83.5996
+            }
+          ]
+        },
+        {
+          "name": "FCF",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": -194.2857
+            },
+            {
+              "period": "2025 Q4",
+              "value": -358.6761
+            },
+            {
+              "period": "2026 Q1",
+              "value": -183.6219
+            },
+            {
+              "period": "2026 Q2",
+              "value": -278.6415
+            },
+            {
+              "period": "2026 Q3",
+              "value": -120.0294
+            }
+          ]
+        }
+      ],
+      "note": "누적 현금흐름을 분기 단독으로 환산. 2025 Q3 무형자산 취득 누적값 변동은 연결범위/공시 기준 변화 영향이 포함될 수 있어 CAPEX 환산값 해석에 주의."
+    },
+    {
+      "id": "analysis",
+      "title": "분석",
+      "type": "text",
+      "text": "2026 Q3 매출은 259.8억원으로 전년 동기 대비 약 17.5% 증가했다. 바이오/헬스케어와 복합소재 매출은 늘었지만 영업손실은 -275.0억원으로 전년 동기 -230.3억원보다 확대됐다. 제품·상품 재고는 2025 Q3 27.2억원에서 2026 Q3 63.3억원으로 증가했다. 최근 5개 분기 OCF와 FCF가 모두 마이너스로, 현재 재무 흐름의 핵심은 매출 성장보다 신약개발 관련 고정비·R&D 부담과 현금소진 속도다."
+    }
+  ],
+  "sources": [
+    {
+      "label": "2025 H1 반기보고서",
+      "url": "https://samara.kr/disclosure/20250813001215"
+    },
+    {
+      "label": "2025 Q3 분기보고서",
+      "url": "https://samara.kr/disclosure/20251114001408"
+    },
+    {
+      "label": "2025 사업보고서",
+      "url": "https://samara.kr/disclosure/20260323001673"
+    },
+    {
+      "label": "2026 Q1 분기보고서",
+      "url": "https://samara.kr/disclosure/20260515001567"
+    },
+    {
+      "label": "2026 H1 반기보고서",
+      "url": "https://samara.kr/disclosure/20260814002713"
+    },
+    {
+      "label": "2026 Q3 분기보고서",
+      "url": "https://samara.kr/disclosure/20261112000429"
+    }
+  ]
+}
