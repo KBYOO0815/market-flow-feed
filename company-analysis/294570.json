@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "company": {
+    "code": "294570",
+    "name": "쿠콘"
+  },
+  "asOf": "2026-09-30",
+  "publishedAt": "2026-12-16T13:55:00+09:00",
+  "sourceBasis": "DART 정기보고서 기준. 매출·영업이익·현금흐름은 분기 단독으로 환산. 재고자산은 회사 공시상 해당사항 없음.",
+  "summary": {
+    "label": "안정 성장형·고수익성·현금흐름 변동형",
+    "text": "2026 Q3 매출과 영업이익은 최근 5개 분기 최고치이고 데이터·페이먼트가 함께 성장했다. 다만 Q3 단독 OCF와 FCF는 큰 폭의 마이너스로 전환돼 현금흐름 변동성을 확인할 필요가 있다."
+  },
+  "sections": [
+    {
+      "id": "revenue",
+      "title": "매출",
+      "type": "lineChart",
+      "unit": "억원",
+      "series": [
+        {
+          "name": "총매출",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 173.373
+            },
+            {
+              "period": "2025 Q4",
+              "value": 180.884
+            },
+            {
+              "period": "2026 Q1",
+              "value": 160.104
+            },
+            {
+              "period": "2026 Q2",
+              "value": 179.586
+            },
+            {
+              "period": "2026 Q3",
+              "value": 202.666
+            }
+          ]
+        },
+        {
+          "name": "데이터 서비스",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 85.56
+            },
+            {
+              "period": "2025 Q4",
+              "value": 91.62
+            },
+            {
+              "period": "2026 Q1",
+              "value": 78.03
+            },
+            {
+              "period": "2026 Q2",
+              "value": 86.49
+            },
+            {
+              "period": "2026 Q3",
+              "value": 96.1
+            }
+          ]
+        },
+        {
+          "name": "페이먼트 서비스",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 87.81
+            },
+            {
+              "period": "2025 Q4",
+              "value": 89.27
+            },
+            {
+              "period": "2026 Q1",
+              "value": 82.07
+            },
+            {
+              "period": "2026 Q2",
+              "value": 93.1
+            },
+            {
+              "period": "2026 Q3",
+              "value": 106.57
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "operatingProfit",
+      "title": "영업이익",
+      "type": "lineChart",
+      "unit": "억원",
+      "series": [
+        {
+          "name": "영업이익",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 47.938
+            },
+            {
+              "period": "2025 Q4",
+              "value": 50.126
+            },
+            {
+              "period": "2026 Q1",
+              "value": 44.703
+            },
+            {
+              "period": "2026 Q2",
+              "value": 49.578
+            },
+            {
+              "period": "2026 Q3",
+              "value": 51.096
+            }
+          ]
+        }
+      ],
+      "note": "데이터 서비스·페이먼트 서비스별 영업이익은 DART에서 별도 공시하지 않아 배분하지 않음."
+    },
+    {
+      "id": "inventory",
+      "title": "재고",
+      "type": "text",
+      "text": "재고자산: 해당사항 없음. 쿠콘은 데이터 API·페이먼트 서비스 중심 사업으로 제조업식 원재료·재공품·완제품 재고를 공시하지 않는다."
+    },
+    {
+      "id": "cashFlow",
+      "title": "OCF · ICF · FCF",
+      "type": "lineChart",
+      "unit": "억원",
+      "formula": "FCF = OCF - CAPEX(유형자산 취득 + 무형자산 취득)",
+      "series": [
+        {
+          "name": "OCF",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 81.336
+            },
+            {
+              "period": "2025 Q4",
+              "value": 173.951
+            },
+            {
+              "period": "2026 Q1",
+              "value": 122.763
+            },
+            {
+              "period": "2026 Q2",
+              "value": 257.157
+            },
+            {
+              "period": "2026 Q3",
+              "value": -589.181
+            }
+          ]
+        },
+        {
+          "name": "ICF",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": -38.027
+            },
+            {
+              "period": "2025 Q4",
+              "value": -25.789
+            },
+            {
+              "period": "2026 Q1",
+              "value": 4.651
+            },
+            {
+              "period": "2026 Q2",
+              "value": -22.833
+            },
+            {
+              "period": "2026 Q3",
+              "value": -29.463
+            }
+          ]
+        },
+        {
+          "name": "FCF",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 71.94
+            },
+            {
+              "period": "2025 Q4",
+              "value": 166.695
+            },
+            {
+              "period": "2026 Q1",
+              "value": 113.682
+            },
+            {
+              "period": "2026 Q2",
+              "value": 250.787
+            },
+            {
+              "period": "2026 Q3",
+              "value": -605.009
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "analysis",
+      "title": "분석",
+      "type": "text",
+      "text": "2026 Q3 매출은 202.7억원, 영업이익은 51.1억원으로 최근 5개 분기 최고다. 데이터 서비스 96.1억원, 페이먼트 서비스 106.6억원으로 양 사업이 함께 성장했다. 반면 2026 Q3 단독 OCF는 약 -589.2억원, FCF는 약 -605.0억원으로 급격히 악화했다. 손익은 안정적이지만 현금흐름 변동성이 커 Q4에서 OCF 정상화 여부 확인이 필요하다."
+    }
+  ],
+  "sources": [
+    {
+      "label": "2025 Q2 반기보고서",
+      "url": "https://samara.kr/disclosure/20250814002980"
+    },
+    {
+      "label": "2025 Q3 분기보고서",
+      "url": "https://samara.kr/disclosure/20251114002152"
+    },
+    {
+      "label": "2025 사업보고서",
+      "url": "https://samara.kr/disclosure/20260313000968"
+    },
+    {
+      "label": "2026 Q1 분기보고서",
+      "url": "https://samara.kr/disclosure/20260515002650"
+    },
+    {
+      "label": "2026 Q2 반기보고서",
+      "url": "https://samara.kr/disclosure/20260814002246"
+    },
+    {
+      "label": "2026 Q3 분기보고서",
+      "url": "https://samara.kr/disclosure/20261116001163"
+    }
+  ]
+}
