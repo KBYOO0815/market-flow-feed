@@ -3,6 +3,12 @@
   "updatedAt": "2026-12-16",
   "companies": [
     {
+      "code": "028300",
+      "name": "HLB",
+      "updatedAt": "2026-12-16",
+      "path": "company-analysis/028300.json"
+    },
+    {
       "code": "294570",
       "name": "쿠콘",
       "updatedAt": "2026-12-16T13:55:00+09:00",
