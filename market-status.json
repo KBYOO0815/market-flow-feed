@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T15:57:01+09:00",
+  "updatedAt": "2026-12-17T07:27:55+09:00",
   "navigation": {
     "previous": [
       {
@@ -32,9 +32,7 @@
         "date": "2026-12-15",
         "slot": "16:00",
         "state": "published"
-      }
-    ],
-    "today": [
+      },
       {
         "date": "2026-12-16",
         "slot": "07:11",
@@ -43,6 +41,13 @@
       {
         "date": "2026-12-16",
         "slot": "16:00",
+        "state": "published"
+      }
+    ],
+    "today": [
+      {
+        "date": "2026-12-17",
+        "slot": "07:11",
         "state": "published"
       }
     ],
@@ -2323,6 +2328,350 @@
             {
               "name": "브릿지경제 15:43 마감 보도",
               "url": "https://www.viva100.com/article/20261216500985"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "editions": {
+        "07:11": {
+          "date": "2026-12-17",
+          "slot": "07:11",
+          "marketDate": "2026-12-16",
+          "asOf": "2026-12-17T07:27:55+09:00",
+          "publishedAt": "2026-12-17T07:27:55+09:00",
+          "content": [
+            {
+              "type": "text",
+              "title": "마감 요약",
+              "value": "12월 16일 미국 정규장(한국 17일 06:00 마감)은 반도체 중심으로 반등했다. 마이크론·애플의 메모리 공급 협력과 대중국 반도체 수출 확대 가능성이 기술주 투자심리를 개선했다. 금리 인상 우려는 지속됐다."
+            },
+            {
+              "type": "table",
+              "title": "주요 지수 종가 (AP·Portfolio Terminal)",
+              "columns": [
+                "지수",
+                "종가",
+                "등락률(%)"
+              ],
+              "rows": [
+                [
+                  "S&P 500",
+                  6974.08,
+                  1.17
+                ],
+                [
+                  "나스닥 종합",
+                  23448.5,
+                  1.48
+                ],
+                [
+                  "다우",
+                  47916.42,
+                  0.43
+                ],
+                [
+                  "러셀 2000",
+                  2606.77,
+                  0.82
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "주요 업종 및 반도체지수 (Reuters 마감)",
+              "columns": [
+                "업종·지수",
+                "등락률(%)"
+              ],
+              "rows": [
+                [
+                  "정보기술",
+                  2.5
+                ],
+                [
+                  "필라델피아 반도체지수",
+                  6
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "title": "시장 재료 1: 미국산 메모리 공급",
+              "value": "마이크론과 애플이 약 85억 달러 규모의 구매 관련 약정을 발표했다. 애플 자체 5G 모뎀에 들어갈 LPDDR5X를 마이크론 미국 버지니아 공장에서 2028년부터 생산할 계획이다. 마이크론은 해당 공장 생산능력 확대에 10억 달러 이상 추가 투자할 예정이다. HBM 공급 계약과는 구분된다."
+            },
+            {
+              "type": "text",
+              "title": "시장 재료 2: AI 반도체 수출",
+              "value": "트럼프 대통령이 시진핑 주석에게 중국으로 컴퓨팅 반도체를 추가 수출할 의향을 밝혔다고 보도되면서 관련주가 강세였다. 실제 수출 허가 확대나 구체적인 제품별 규제 변경이 확정됐다는 의미는 아니다."
+            },
+            {
+              "type": "text",
+              "title": "시장 재료 3: 경기·금리·유가",
+              "value": "Reuters에 따르면 소매판매는 보합, 12월 잠정 PMI는 둔화했다. 다음 달 연준 금리 인상 예상은 유지됐다. 국채수익률과 유가는 상승했고 항공주는 약세였다(AP)."
+            },
+            {
+              "type": "table",
+              "title": "주요 미국 종목 정규장 등락률 (Portfolio Terminal)",
+              "columns": [
+                "종목",
+                "등락률(%)",
+                "관련 재료"
+              ],
+              "rows": [
+                [
+                  "AMD",
+                  9.3,
+                  "AI 반도체주 반등"
+                ],
+                [
+                  "마이크론",
+                  7.87,
+                  "애플 메모리 계약"
+                ],
+                [
+                  "엔비디아",
+                  3.41,
+                  "반도체 수출 확대 기대"
+                ],
+                [
+                  "브로드컴",
+                  3.07,
+                  "반도체주 동반 강세"
+                ],
+                [
+                  "메타",
+                  3.07,
+                  "기술주 반등"
+                ],
+                [
+                  "애플",
+                  -0.34,
+                  "마이크론 계약 발표에도 하락"
+                ],
+                [
+                  "테슬라",
+                  -0.72,
+                  "기술주 강세 속 약세"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "관련 한국 종목",
+              "columns": [
+                "당일 재료",
+                "미국 기업/산업",
+                "한국 종목",
+                "연관성",
+                "예상 영향",
+                "구체적 근거",
+                "출처"
+              ],
+              "rows": [
+                [
+                  "미국산 LPDDR5X 공급 확대",
+                  "마이크론·애플",
+                  "삼성전자",
+                  "경쟁 제품",
+                  "혼재",
+                  "모바일 LPDDR5X 제조사로 같은 제품군 경쟁에 노출. 메모리 업종 반등은 긍정적이나 애플의 미국산 공급 확대는 경쟁 부담이 될 수 있다. 실제 공급 점유율 변화는 미확인.",
+                  "삼성반도체 공식 자료·Apple"
+                ],
+                [
+                  "메모리 공급 및 설비투자 확대",
+                  "마이크론",
+                  "한미반도체",
+                  "기존 장비 공급 관계",
+                  "긍정적 관심/불확실",
+                  "마이크론에 HBM용 TC본더 등 공급 이력. 이번 계약은 LPDDR5X로 HBM용 장비 신규 발주와 동일하지 않으며 버지니아 공장 신규 수주 여부 미확인.",
+                  "연합뉴스·Apple"
+                ],
+                [
+                  "마이크론 미국 생산능력 확대",
+                  "마이크론",
+                  "씨엠티엑스",
+                  "기존 부품 공급 관계",
+                  "긍정적 관심/불확실",
+                  "마이크론의 2025년 최우수 협력사로 선정된 부품사. 해당 공장 관련 신규 발주·실적 영향 미확인.",
+                  "전자신문·Apple"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "title": "G7 정상 중요 발언",
+              "value": "트럼프 미국 대통령의 대중국 반도체 추가 수출 의향이 16일 미국 증시에 반영됐다. 발언 자체는 15일 회담 관련 보도이며 수출 제한 변경 확정은 아니다."
+            },
+            {
+              "type": "text",
+              "title": "빅테크 수장 중요 발언",
+              "value": "애플 CEO 존 터너스는 소비자용 메모리 공급 제약을 언급하며 미국 내 반도체 공급망 구축을 강조했다. 마이크론 CEO 산제이 메로트라는 향후 애플 제품을 위한 공동 개발 협력을 강조했다(12월 16일 공동 발표)."
+            },
+            {
+              "type": "link",
+              "label": "AP 미국 지수 마감",
+              "url": "https://apnews.com/article/06c2cab741b294aee574c10ebe5e6073"
+            },
+            {
+              "type": "link",
+              "label": "Reuters 미국 정규장 마감",
+              "url": "https://www.lse.co.uk/news/us-stocks-us-stocks-rally-powered-by-tech-shares-4fljn2n6oi9eybr.html"
+            },
+            {
+              "type": "link",
+              "label": "Portfolio Terminal 종목별 마감",
+              "url": "https://portfolio-terminal.com/markets/stock-market-close/december-16-2026"
+            },
+            {
+              "type": "link",
+              "label": "Apple·Micron 공식 발표",
+              "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+            },
+            {
+              "type": "link",
+              "label": "WSJ 미국 증시 마감",
+              "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2"
+            },
+            {
+              "type": "link",
+              "label": "삼성전자 LPDDR5X 공식 제품 자료",
+              "url": "https://semiconductor.samsung.com/kr/news-events/news/samsung-completes-validation-of-industrys-fastest-lpddr5x-for-use-with-mediateks-flagship-mobile-platform/"
+            },
+            {
+              "type": "link",
+              "label": "한미반도체 마이크론 공급 관계",
+              "url": "https://www.yna.co.kr/view/AKR20260303027800003"
+            },
+            {
+              "type": "link",
+              "label": "한미반도체·씨엠티엑스 마이크론 협력",
+              "url": "https://www.etnews.com/20260226000139"
+            }
+          ],
+          "display": {
+            "headline": "미국 시황",
+            "observedAt": "2026-12-17T07:27:55+09:00",
+            "badges": [
+              "최근 미국 정규장: 2026-12-16"
+            ],
+            "sections": [
+              {
+                "id": "content-0",
+                "title": "마감 요약",
+                "kind": "text",
+                "text": "12월 16일 미국 정규장(한국 17일 06:00 마감)은 반도체 중심으로 반등했다. 마이크론·애플의 메모리 공급 협력과 대중국 반도체 수출 확대 가능성이 기술주 투자심리를 개선했다. 금리 인상 우려는 지속됐다."
+              },
+              {
+                "id": "content-1",
+                "title": "주요 지수 종가 (AP·Portfolio Terminal)",
+                "kind": "bullets",
+                "items": [
+                  "지수: S&P 500 | 종가: 6974.08 | 등락률(%): 1.17",
+                  "지수: 나스닥 종합 | 종가: 23448.5 | 등락률(%): 1.48",
+                  "지수: 다우 | 종가: 47916.42 | 등락률(%): 0.43",
+                  "지수: 러셀 2000 | 종가: 2606.77 | 등락률(%): 0.82"
+                ]
+              },
+              {
+                "id": "content-2",
+                "title": "주요 업종 및 반도체지수 (Reuters 마감)",
+                "kind": "bullets",
+                "items": [
+                  "업종·지수: 정보기술 | 등락률(%): 2.5",
+                  "업종·지수: 필라델피아 반도체지수 | 등락률(%): 6"
+                ]
+              },
+              {
+                "id": "content-3",
+                "title": "시장 재료 1: 미국산 메모리 공급",
+                "kind": "text",
+                "text": "마이크론과 애플이 약 85억 달러 규모의 구매 관련 약정을 발표했다. 애플 자체 5G 모뎀에 들어갈 LPDDR5X를 마이크론 미국 버지니아 공장에서 2028년부터 생산할 계획이다. 마이크론은 해당 공장 생산능력 확대에 10억 달러 이상 추가 투자할 예정이다. HBM 공급 계약과는 구분된다."
+              },
+              {
+                "id": "content-4",
+                "title": "시장 재료 2: AI 반도체 수출",
+                "kind": "text",
+                "text": "트럼프 대통령이 시진핑 주석에게 중국으로 컴퓨팅 반도체를 추가 수출할 의향을 밝혔다고 보도되면서 관련주가 강세였다. 실제 수출 허가 확대나 구체적인 제품별 규제 변경이 확정됐다는 의미는 아니다."
+              },
+              {
+                "id": "content-5",
+                "title": "시장 재료 3: 경기·금리·유가",
+                "kind": "text",
+                "text": "Reuters에 따르면 소매판매는 보합, 12월 잠정 PMI는 둔화했다. 다음 달 연준 금리 인상 예상은 유지됐다. 국채수익률과 유가는 상승했고 항공주는 약세였다(AP)."
+              },
+              {
+                "id": "content-6",
+                "title": "주요 미국 종목 정규장 등락률 (Portfolio Terminal)",
+                "kind": "bullets",
+                "items": [
+                  "종목: AMD | 등락률(%): 9.3 | 관련 재료: AI 반도체주 반등",
+                  "종목: 마이크론 | 등락률(%): 7.87 | 관련 재료: 애플 메모리 계약",
+                  "종목: 엔비디아 | 등락률(%): 3.41 | 관련 재료: 반도체 수출 확대 기대",
+                  "종목: 브로드컴 | 등락률(%): 3.07 | 관련 재료: 반도체주 동반 강세",
+                  "종목: 메타 | 등락률(%): 3.07 | 관련 재료: 기술주 반등",
+                  "종목: 애플 | 등락률(%): -0.34 | 관련 재료: 마이크론 계약 발표에도 하락",
+                  "종목: 테슬라 | 등락률(%): -0.72 | 관련 재료: 기술주 강세 속 약세"
+                ]
+              },
+              {
+                "id": "content-7",
+                "title": "관련 한국 종목",
+                "kind": "bullets",
+                "items": [
+                  "당일 재료: 미국산 LPDDR5X 공급 확대 | 미국 기업/산업: 마이크론·애플 | 한국 종목: 삼성전자 | 연관성: 경쟁 제품 | 예상 영향: 혼재 | 구체적 근거: 모바일 LPDDR5X 제조사로 같은 제품군 경쟁에 노출. 메모리 업종 반등은 긍정적이나 애플의 미국산 공급 확대는 경쟁 부담이 될 수 있다. 실제 공급 점유율 변화는 미확인. | 출처: 삼성반도체 공식 자료·Apple",
+                  "당일 재료: 메모리 공급 및 설비투자 확대 | 미국 기업/산업: 마이크론 | 한국 종목: 한미반도체 | 연관성: 기존 장비 공급 관계 | 예상 영향: 긍정적 관심/불확실 | 구체적 근거: 마이크론에 HBM용 TC본더 등 공급 이력. 이번 계약은 LPDDR5X로 HBM용 장비 신규 발주와 동일하지 않으며 버지니아 공장 신규 수주 여부 미확인. | 출처: 연합뉴스·Apple",
+                  "당일 재료: 마이크론 미국 생산능력 확대 | 미국 기업/산업: 마이크론 | 한국 종목: 씨엠티엑스 | 연관성: 기존 부품 공급 관계 | 예상 영향: 긍정적 관심/불확실 | 구체적 근거: 마이크론의 2025년 최우수 협력사로 선정된 부품사. 해당 공장 관련 신규 발주·실적 영향 미확인. | 출처: 전자신문·Apple"
+                ]
+              },
+              {
+                "id": "content-8",
+                "title": "G7 정상 중요 발언",
+                "kind": "text",
+                "text": "트럼프 미국 대통령의 대중국 반도체 추가 수출 의향이 16일 미국 증시에 반영됐다. 발언 자체는 15일 회담 관련 보도이며 수출 제한 변경 확정은 아니다."
+              },
+              {
+                "id": "content-9",
+                "title": "빅테크 수장 중요 발언",
+                "kind": "text",
+                "text": "애플 CEO 존 터너스는 소비자용 메모리 공급 제약을 언급하며 미국 내 반도체 공급망 구축을 강조했다. 마이크론 CEO 산제이 메로트라는 향후 애플 제품을 위한 공동 개발 협력을 강조했다(12월 16일 공동 발표)."
+              }
+            ]
+          },
+          "sources": [
+            {
+              "name": "AP 미국 지수 마감",
+              "url": "https://apnews.com/article/06c2cab741b294aee574c10ebe5e6073"
+            },
+            {
+              "name": "Reuters 미국 정규장 마감",
+              "url": "https://www.lse.co.uk/news/us-stocks-us-stocks-rally-powered-by-tech-shares-4fljn2n6oi9eybr.html"
+            },
+            {
+              "name": "Portfolio Terminal 종목별 마감",
+              "url": "https://portfolio-terminal.com/markets/stock-market-close/december-16-2026"
+            },
+            {
+              "name": "Apple·Micron 공식 발표",
+              "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+            },
+            {
+              "name": "WSJ 미국 증시 마감",
+              "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2"
+            },
+            {
+              "name": "삼성전자 LPDDR5X 공식 제품 자료",
+              "url": "https://semiconductor.samsung.com/kr/news-events/news/samsung-completes-validation-of-industrys-fastest-lpddr5x-for-use-with-mediateks-flagship-mobile-platform/"
+            },
+            {
+              "name": "한미반도체 마이크론 공급 관계",
+              "url": "https://www.yna.co.kr/view/AKR20260303027800003"
+            },
+            {
+              "name": "한미반도체·씨엠티엑스 마이크론 협력",
+              "url": "https://www.etnews.com/20260226000139"
             }
           ]
         }
