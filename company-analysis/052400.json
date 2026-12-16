@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "company": {
+    "code": "052400",
+    "name": "코나아이"
+  },
+  "asOf": "2026-09-30",
+  "publishedAt": "2026-12-16",
+  "sourceBasis": "DART 정기보고서 연결 기준. 매출·영업이익·현금흐름은 분기 단독값. 2025년 사업별 매출은 스마트카드+COB를 DID, SI 등은 기타로 재분류해 2026년 공시 구분과 연결. 재고는 주요 계정 취득원가 기준.",
+  "summary": {
+    "label": "고수익성·현금창출 우수·매출 둔화형",
+    "text": "2026 Q3 매출과 영업이익은 전년 동기 대비 각각 23.6%, 32.5% 감소했지만 영업이익률은 28.6%이고 FCF는 약 367.7억원으로 플러스를 유지했다."
+  },
+  "sections": [
+    {
+      "id": "revenue",
+      "title": "매출",
+      "type": "lineChart",
+      "unit": "억원",
+      "series": [
+        {
+          "name": "총매출",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 932.503
+            },
+            {
+              "period": "2025 Q4",
+              "value": 903.84
+            },
+            {
+              "period": "2026 Q1",
+              "value": 769.605
+            },
+            {
+              "period": "2026 Q2",
+              "value": 845.964
+            },
+            {
+              "period": "2026 Q3",
+              "value": 712.666
+            }
+          ]
+        },
+        {
+          "name": "DID",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 671.32
+            },
+            {
+              "period": "2025 Q4",
+              "value": 585.81
+            },
+            {
+              "period": "2026 Q1",
+              "value": 509.13
+            },
+            {
+              "period": "2026 Q2",
+              "value": 481.61
+            },
+            {
+              "period": "2026 Q3",
+              "value": 400.56
+            }
+          ]
+        },
+        {
+          "name": "플랫폼",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 191
+            },
+            {
+              "period": "2025 Q4",
+              "value": 218.65
+            },
+            {
+              "period": "2026 Q1",
+              "value": 178.47
+            },
+            {
+              "period": "2026 Q2",
+              "value": 239.22
+            },
+            {
+              "period": "2026 Q3",
+              "value": 209.57
+            }
+          ]
+        },
+        {
+          "name": "기타",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 70.19
+            },
+            {
+              "period": "2025 Q4",
+              "value": 99.38
+            },
+            {
+              "period": "2026 Q1",
+              "value": 82
+            },
+            {
+              "period": "2026 Q2",
+              "value": 120.06
+            },
+            {
+              "period": "2026 Q3",
+              "value": 102.53
+            }
+          ]
+        }
+      ],
+      "note": "2025년 공시 분류를 비교 가능하도록 스마트카드+COB=DID, SI 외=기타로 재분류."
+    },
+    {
+      "id": "operatingProfit",
+      "title": "영업이익",
+      "type": "lineChart",
+      "unit": "억원",
+      "series": [
+        {
+          "name": "영업이익",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 301.772
+            },
+            {
+              "period": "2025 Q4",
+              "value": 288.322
+            },
+            {
+              "period": "2026 Q1",
+              "value": 247.8
+            },
+            {
+              "period": "2026 Q2",
+              "value": 213.963
+            },
+            {
+              "period": "2026 Q3",
+              "value": 203.634
+            }
+          ]
+        }
+      ],
+      "note": "사업부별 영업이익은 별도 공시하지 않아 미공시."
+    },
+    {
+      "id": "inventory",
+      "title": "재고",
+      "type": "lineChart",
+      "unit": "억원",
+      "series": [
+        {
+          "name": "원재료",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 393.497
+            },
+            {
+              "period": "2025 Q4",
+              "value": 375.928
+            },
+            {
+              "period": "2026 Q1",
+              "value": 359.916
+            },
+            {
+              "period": "2026 Q2",
+              "value": 314.2
+            },
+            {
+              "period": "2026 Q3",
+              "value": 348.3
+            }
+          ]
+        },
+        {
+          "name": "반제품·재공품",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 34.388
+            },
+            {
+              "period": "2025 Q4",
+              "value": 21.688
+            },
+            {
+              "period": "2026 Q1",
+              "value": 40.786
+            },
+            {
+              "period": "2026 Q2",
+              "value": 21.457
+            },
+            {
+              "period": "2026 Q3",
+              "value": 25.212
+            }
+          ]
+        },
+        {
+          "name": "제품·상품",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 71.617
+            },
+            {
+              "period": "2025 Q4",
+              "value": 69.651
+            },
+            {
+              "period": "2026 Q1",
+              "value": 57.118
+            },
+            {
+              "period": "2026 Q2",
+              "value": 64.225
+            },
+            {
+              "period": "2026 Q3",
+              "value": 56.332
+            }
+          ]
+        }
+      ],
+      "note": "각 분기말 취득원가. 부재료·저장품은 그래프에서 제외."
+    },
+    {
+      "id": "cashFlow",
+      "title": "OCF · ICF · FCF",
+      "type": "lineChart",
+      "unit": "억원",
+      "formula": "FCF = OCF - CAPEX(유형자산 취득 + 무형자산 취득)",
+      "series": [
+        {
+          "name": "OCF",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 479.61
+            },
+            {
+              "period": "2025 Q4",
+              "value": 662.989
+            },
+            {
+              "period": "2026 Q1",
+              "value": 65.573
+            },
+            {
+              "period": "2026 Q2",
+              "value": 536.532
+            },
+            {
+              "period": "2026 Q3",
+              "value": 403.733
+            }
+          ]
+        },
+        {
+          "name": "ICF",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": -104.787
+            },
+            {
+              "period": "2025 Q4",
+              "value": -106.109
+            },
+            {
+              "period": "2026 Q1",
+              "value": -63.917
+            },
+            {
+              "period": "2026 Q2",
+              "value": -159.999
+            },
+            {
+              "period": "2026 Q3",
+              "value": -113.082
+            }
+          ]
+        },
+        {
+          "name": "FCF",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 435.39
+            },
+            {
+              "period": "2025 Q4",
+              "value": 564.391
+            },
+            {
+              "period": "2026 Q1",
+              "value": 28.403
+            },
+            {
+              "period": "2026 Q2",
+              "value": 482.293
+            },
+            {
+              "period": "2026 Q3",
+              "value": 367.715
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "analysis",
+      "title": "분석",
+      "type": "text",
+      "text": "2026 Q3 매출 712.7억원, 영업이익 203.6억원으로 각각 YoY -23.6%, -32.5%. 영업이익률은 약 28.6%로 여전히 높고 Q3 FCF도 +367.7억원. DID 매출이 최근 5개 분기 하락세여서 핵심은 DID 매출 회복 여부다. 완제품 재고는 Q2 64.2억원에서 Q3 56.3억원으로 감소해 재고 부담 급증 신호는 크지 않다."
+    }
+  ],
+  "sources": [
+    {
+      "label": "2025 H1 반기보고서",
+      "url": "https://samara.kr/disclosure/20250813000861"
+    },
+    {
+      "label": "2025 Q3 분기보고서",
+      "url": "https://samara.kr/disclosure/20251113000351"
+    },
+    {
+      "label": "2025 사업보고서",
+      "url": "https://samara.kr/disclosure/20260311003779"
+    },
+    {
+      "label": "2026 Q1 분기보고서",
+      "url": "https://samara.kr/disclosure/20260514000696"
+    },
+    {
+      "label": "2026 H1 반기보고서",
+      "url": "https://samara.kr/disclosure/20260813000976"
+    },
+    {
+      "label": "2026 Q3 분기보고서",
+      "url": "https://samara.kr/disclosure/20261113000529"
+    }
+  ]
+}
