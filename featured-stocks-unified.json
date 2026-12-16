@@ -1,13 +1,8 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-15T11:31:02.948Z",
+  "updatedAt": "2026-12-16T11:37:58.214Z",
   "navigation": {
     "previous": [
-      {
-        "date": "2026-12-09",
-        "slot": "15:55",
-        "state": "published"
-      },
       {
         "date": "2026-12-10",
         "slot": "15:55",
@@ -17,14 +12,19 @@
         "date": "2026-12-14",
         "slot": "16:00",
         "state": "published"
+      },
+      {
+        "date": "2026-12-15",
+        "slot": "16:00",
+        "state": "published"
       }
     ],
     "today": [
       {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "slot": "16:00",
         "state": "published",
-        "reason": "KRX 정규장 확인 표본 · 전체 순위 미확정"
+        "reason": "웹 검색 기준 수동 발행 · 사용자 검토 필요"
       }
     ],
     "next": []
@@ -1606,6 +1606,371 @@
             "462860",
             "000700",
             "0161M0"
+          ],
+          "unclassified": []
+        }
+      }
+    },
+    "2026-12-16": {
+      "date": "2026-12-16",
+      "editions": {
+        "16:00": {
+          "schemaVersion": 3,
+          "date": "2026-12-16",
+          "slot": "16:00",
+          "asOf": "2026-12-16T15:30:00+09:00",
+          "publishedAt": "2026-12-16T11:37:58.214Z",
+          "releaseAt": "2026-12-16T11:37:58.214Z",
+          "turnoverBasis": "KRX",
+          "priceSession": "SOURCE_LABELED_MARKET_CLOSE_UNVERIFIED",
+          "verificationStatus": "web_search_unverified_user_review",
+          "publicationMethod": "manual_web_search_unverified",
+          "dataSource": "surgescanner.kr 2026-12-16 장마감 표시 급등종목 상위 10개, 거래대금 억원 반올림 표시값",
+          "sourceUrls": [
+            "https://surgescanner.kr/",
+            "https://lunchbrief.co.kr/report/2026-12-16/top-gainers/"
+          ],
+          "analysis": {
+            "marketSummary": "2026-12-16 검색 결과 기반 10종목 수동 부분 발행. 출처: 급등스캐너 장마감 자동스캔, 종목별 상승률·거래대금(억원 단위 반올림) 그대로 사용. 출처별 수치 불일치가 있으며 별도 교차검증은 하지 않음. 시장 전체 상위 50개 및 주도 테마 순위 확정치 아님.",
+            "themes": [
+              {
+                "name": "자율주행·차량용 센서",
+                "reason": "스마트레이더시스템·넥스트칩·퓨런티어 관련 사업 유사성 기준 묶음. 검색 출처 기준 수치를 발행한 것으로, 공통 상승 재료·마감 확정 여부의 교차검증은 생략함.",
+                "stocks": [
+                  {
+                    "code": "424960",
+                    "name": "스마트레이더시스템",
+                    "changeRate": 31.15,
+                    "tradingValueEokKRW": 12
+                  },
+                  {
+                    "code": "396270",
+                    "name": "넥스트칩",
+                    "changeRate": 25.97,
+                    "tradingValueEokKRW": 118
+                  },
+                  {
+                    "code": "370090",
+                    "name": "퓨런티어",
+                    "changeRate": 22.87,
+                    "tradingValueEokKRW": 85
+                  }
+                ],
+                "sources": [
+                  "https://surgescanner.kr/"
+                ],
+                "tradingValueEokKRW": 215,
+                "weightedChangeRatePct": 25.03,
+                "coverage": "검색된 표본 분류 · 사용자 직접 검토 필요"
+              },
+              {
+                "name": "산업재·설비",
+                "reason": "KBI동양철관·영광와이케이엠씨·화성밸브 관련 산업재 범주 묶음. 단일 상승 재료 확인 안 됨. 검색 출처 기준 수치를 발행한 것으로, 공통 상승 재료·마감 확정 여부의 교차검증은 생략함.",
+                "stocks": [
+                  {
+                    "code": "008970",
+                    "name": "KBI동양철관",
+                    "changeRate": 29.66,
+                    "tradingValueEokKRW": 766
+                  },
+                  {
+                    "code": "345290",
+                    "name": "영광와이케이엠씨",
+                    "changeRate": 28.17,
+                    "tradingValueEokKRW": 1171
+                  },
+                  {
+                    "code": "039610",
+                    "name": "화성밸브",
+                    "changeRate": 23.82,
+                    "tradingValueEokKRW": 469
+                  }
+                ],
+                "sources": [
+                  "https://surgescanner.kr/"
+                ],
+                "tradingValueEokKRW": 2406,
+                "weightedChangeRatePct": 27.8,
+                "coverage": "검색된 표본 분류 · 사용자 직접 검토 필요"
+              }
+            ],
+            "individualStocks": [
+              {
+                "code": "038060",
+                "name": "루멘스바이오스",
+                "changeRate": 683.81,
+                "tradingValueEokKRW": 10,
+                "reason": "당일 상승률 상위 검색 종목. 개별 상승 재료 미확정.",
+                "sources": [
+                  "https://surgescanner.kr/"
+                ]
+              },
+              {
+                "code": "088340",
+                "name": "유라클",
+                "changeRate": 30.6,
+                "tradingValueEokKRW": 111,
+                "reason": "당일 상승률 상위 검색 종목. 개별 상승 재료 미확정.",
+                "sources": [
+                  "https://surgescanner.kr/"
+                ]
+              },
+              {
+                "code": "448710",
+                "name": "코츠테크놀로지",
+                "changeRate": 27.85,
+                "tradingValueEokKRW": 58,
+                "reason": "당일 상승률 상위 검색 종목. 개별 상승 재료 미확정.",
+                "sources": [
+                  "https://surgescanner.kr/"
+                ]
+              },
+              {
+                "code": "000700",
+                "name": "유수홀딩스",
+                "changeRate": 20.68,
+                "tradingValueEokKRW": 478,
+                "reason": "당일 상승률 상위 검색 종목. 개별 상승 재료 미확정.",
+                "sources": [
+                  "https://surgescanner.kr/"
+                ]
+              }
+            ],
+            "outlook": "검색 기반 미검증 자료. 종목별 시세·상승 재료·테마 분류를 사용자가 검토할 것."
+          },
+          "stocks": [
+            {
+              "code": "038060",
+              "name": "루멘스바이오스",
+              "changeRate": 683.81,
+              "tradeAmount": 1000000000,
+              "krxTradeAmount": 1000000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-16T15:30:00+09:00",
+              "priceSourceUrl": "https://surgescanner.kr/"
+            },
+            {
+              "code": "424960",
+              "name": "스마트레이더시스템",
+              "changeRate": 31.15,
+              "tradeAmount": 1200000000,
+              "krxTradeAmount": 1200000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-16T15:30:00+09:00",
+              "priceSourceUrl": "https://surgescanner.kr/"
+            },
+            {
+              "code": "088340",
+              "name": "유라클",
+              "changeRate": 30.6,
+              "tradeAmount": 11100000000,
+              "krxTradeAmount": 11100000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-16T15:30:00+09:00",
+              "priceSourceUrl": "https://surgescanner.kr/"
+            },
+            {
+              "code": "008970",
+              "name": "KBI동양철관",
+              "changeRate": 29.66,
+              "tradeAmount": 76600000000,
+              "krxTradeAmount": 76600000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-16T15:30:00+09:00",
+              "priceSourceUrl": "https://surgescanner.kr/"
+            },
+            {
+              "code": "345290",
+              "name": "영광와이케이엠씨",
+              "changeRate": 28.17,
+              "tradeAmount": 117100000000,
+              "krxTradeAmount": 117100000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-16T15:30:00+09:00",
+              "priceSourceUrl": "https://surgescanner.kr/"
+            },
+            {
+              "code": "448710",
+              "name": "코츠테크놀로지",
+              "changeRate": 27.85,
+              "tradeAmount": 5800000000,
+              "krxTradeAmount": 5800000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-16T15:30:00+09:00",
+              "priceSourceUrl": "https://surgescanner.kr/"
+            },
+            {
+              "code": "396270",
+              "name": "넥스트칩",
+              "changeRate": 25.97,
+              "tradeAmount": 11800000000,
+              "krxTradeAmount": 11800000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-16T15:30:00+09:00",
+              "priceSourceUrl": "https://surgescanner.kr/"
+            },
+            {
+              "code": "039610",
+              "name": "화성밸브",
+              "changeRate": 23.82,
+              "tradeAmount": 46900000000,
+              "krxTradeAmount": 46900000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-16T15:30:00+09:00",
+              "priceSourceUrl": "https://surgescanner.kr/"
+            },
+            {
+              "code": "370090",
+              "name": "퓨런티어",
+              "changeRate": 22.87,
+              "tradeAmount": 8500000000,
+              "krxTradeAmount": 8500000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-16T15:30:00+09:00",
+              "priceSourceUrl": "https://surgescanner.kr/"
+            },
+            {
+              "code": "000700",
+              "name": "유수홀딩스",
+              "changeRate": 20.68,
+              "tradeAmount": 47800000000,
+              "krxTradeAmount": 47800000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": "2026-12-16T15:30:00+09:00",
+              "priceSourceUrl": "https://surgescanner.kr/"
+            }
+          ],
+          "themes": [
+            {
+              "id": "coverage-note",
+              "name": "검색 기반 부분 발행 · 사용자 검토 필요",
+              "stockCodes": [],
+              "reason": {
+                "summary": "당일 공개 검색 결과 10종목. 제공자 출처 수치를 그대로 채택했고 KRX 공식 수치 교차검증을 생략함.",
+                "sourceUrl": "https://surgescanner.kr/",
+                "checkedAt": "2026-12-16T11:37:58.214Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "id": "automotive-radar-20261216",
+              "name": "자율주행·차량용 센서",
+              "stockCodes": [
+                "424960",
+                "396270",
+                "370090"
+              ],
+              "tradingValueEokKRW": 215,
+              "weightedChangeRatePct": 25.03,
+              "reason": {
+                "summary": "스마트레이더시스템·넥스트칩·퓨런티어 관련 사업 유사성 기준 묶음. 검색 출처 기준 수치를 발행한 것으로, 공통 상승 재료·마감 확정 여부의 교차검증은 생략함.",
+                "sourceUrl": "https://surgescanner.kr/",
+                "checkedAt": "2026-12-16T11:37:58.214Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "id": "industrial-materials-20261216",
+              "name": "산업재·설비",
+              "stockCodes": [
+                "008970",
+                "345290",
+                "039610"
+              ],
+              "tradingValueEokKRW": 2406,
+              "weightedChangeRatePct": 27.8,
+              "reason": {
+                "summary": "KBI동양철관·영광와이케이엠씨·화성밸브 관련 산업재 범주 묶음. 단일 상승 재료 확인 안 됨. 검색 출처 기준 수치를 발행한 것으로, 공통 상승 재료·마감 확정 여부의 교차검증은 생략함.",
+                "sourceUrl": "https://surgescanner.kr/",
+                "checkedAt": "2026-12-16T11:37:58.214Z",
+                "causality": "related_fact_only"
+              }
+            }
+          ],
+          "individualStocks": [
+            {
+              "code": "038060",
+              "reason": {
+                "summary": "검색 출처에 나타난 당일 급등 종목. 개별 상승 재료는 확인되지 않음.",
+                "sourceUrl": "https://surgescanner.kr/",
+                "checkedAt": "2026-12-16T11:37:58.214Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "088340",
+              "reason": {
+                "summary": "검색 출처에 나타난 당일 급등 종목. 개별 상승 재료는 확인되지 않음.",
+                "sourceUrl": "https://surgescanner.kr/",
+                "checkedAt": "2026-12-16T11:37:58.214Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "448710",
+              "reason": {
+                "summary": "검색 출처에 나타난 당일 급등 종목. 개별 상승 재료는 확인되지 않음.",
+                "sourceUrl": "https://surgescanner.kr/",
+                "checkedAt": "2026-12-16T11:37:58.214Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "000700",
+              "reason": {
+                "summary": "검색 출처에 나타난 당일 급등 종목. 개별 상승 재료는 확인되지 않음.",
+                "sourceUrl": "https://surgescanner.kr/",
+                "checkedAt": "2026-12-16T11:37:58.214Z",
+                "causality": "related_fact_only"
+              }
+            }
+          ],
+          "universeSize": 10,
+          "selectedStockCodes": [
+            "038060",
+            "424960",
+            "088340",
+            "008970",
+            "345290",
+            "448710",
+            "396270",
+            "039610",
+            "370090",
+            "000700"
+          ],
+          "byTurnover": [
+            "345290",
+            "008970",
+            "000700",
+            "039610",
+            "396270",
+            "088340",
+            "370090",
+            "448710",
+            "424960",
+            "038060"
+          ],
+          "byChangeRate": [
+            "038060",
+            "424960",
+            "088340",
+            "008970",
+            "345290",
+            "448710",
+            "396270",
+            "039610",
+            "370090",
+            "000700"
           ],
           "unclassified": []
         }
