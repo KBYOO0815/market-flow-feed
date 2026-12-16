@@ -15,6 +15,12 @@
       "path": "company-analysis/052400.json"
     },
     {
+      "code": "053580",
+      "name": "웹케시",
+      "updatedAt": "2026-12-16",
+      "path": "company-analysis/053580.json"
+    },
+    {
       "code": "005930",
       "name": "삼성전자",
       "updatedAt": "2026-11-25T23:20:00+09:00",
