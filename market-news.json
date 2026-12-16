@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T07:33:10+09:00",
+  "updatedAt": "2026-12-17T07:33:38+09:00",
   "navigation": {
     "previous": [
       {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "slot": "08:00",
         "state": "published"
       }
     ],
     "today": [
       {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "slot": "08:00",
         "state": "published"
       }
@@ -19,374 +19,6 @@
     "next": []
   },
   "days": [
-    {
-      "date": "2026-12-15",
-      "displaySlots": [
-        "08:00"
-      ],
-      "sessions": [
-        {
-          "slot": "08:00",
-          "asOf": "2026-12-15T07:33:27+09:00",
-          "publishedAt": "2026-12-15T07:33:40+09:00",
-          "foreignNews": [
-            {
-              "checkedAt": "2026-12-15T07:33:27+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "CNBC",
-                  "url": "https://cnbc.com/2026/12/13/stock-market-today-live-updates.html"
-                },
-                {
-                  "name": "Investing.com",
-                  "url": "https://www.investing.com/news/stock-market-news/why-is-jpmorgan-chase-stock-sliding-today-93CH-5085720"
-                },
-                {
-                  "name": "WHEC(AP)",
-                  "url": "https://www.whec.com/ap-top-news/wall-street-wobbles-as-bank-stocks-fall-and-tech-stocks-swing/"
-                },
-                {
-                  "name": "The Company Chronicle",
-                  "url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026"
-                }
-              ],
-              "relatedThemes": [
-                "기술주",
-                "은행"
-              ],
-              "relatedStocks": [
-                "JP모건"
-              ],
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "id": "20261215-us-close-1214",
-              "impactRank": 1,
-              "region": "foreign",
-              "title": "뉴욕증시 하락: S&P500 -1.2%(6,984.58) 고점 대비 10.7% 하락으로 조정 구간 재진입, 다우 -494.33p(48,499.55), 나스닥 -1.2%(23,308.75)",
-              "summary": "12/14 장 초반 상승 후 기술주·은행주 약세로 하락 마감. S&P500 종가가 기록 대비 10% 이상 낮아진 것은 11/20 이후 처음. JP모건 -2.1%~약 -3%(매체·시점별 상이, CNBC 약 3%, AP 2.1~2.3%). 은행주 약세 배경으로 매체는 12/9 연준 인상·추가 인상 전망, 제프리스의 대형은행 이익 전망 하향, 금융시스템 사이버공격 우려를 거론.",
-              "issuer": "뉴욕증권거래소·나스닥(시세)",
-              "announcedAt": "2026-12-14T16:00:00-05:00",
-              "publishedAt": "2026-12-14",
-              "sourceName": "AP(The Herald Review 게재)",
-              "sourceUrl": "https://www.theheraldreview.com/business/article/how-major-us-stock-indexes-fared-monday-12-14-2026-22580983.php",
-              "category": "지수",
-              "market": "US,KR",
-              "reaction": {
-                "us": "S&P500 -1.2%, 다우 -1.0%, 나스닥 -1.2%(12/14 종가, 12/14 보도)",
-                "kr": "확인 안 됨(12/15 개장 전)"
-              },
-              "eventKey": "us-close-1214",
-              "factKey": "sp500-correction-6984"
-            },
-            {
-              "checkedAt": "2026-12-15T07:33:27+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "Yahoo Finance",
-                  "url": "https://finance.yahoo.com/markets/stocks/article/oracle-beats-on-earnings-and-revenue-210729373.html"
-                },
-                {
-                  "name": "TipRanks",
-                  "url": "https://www.tipranks.com/news/oracle-stock-orcl-jumps-after-q2-earnings-impress-investors"
-                },
-                {
-                  "name": "investingLive",
-                  "url": "https://investinglive.com/stocks/four-things-oracle-s-results-tell-markets-about-a-bruised-ai-trade/"
-                },
-                {
-                  "name": "Investing.com",
-                  "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-orcl-net-rlay-play-432SI-5085979"
-                }
-              ],
-              "relatedThemes": [
-                "AI 인프라",
-                "클라우드",
-                "데이터센터"
-              ],
-              "relatedStocks": [
-                "오라클"
-              ],
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "id": "20261215-oracle-fq2",
-              "impactRank": 3,
-              "region": "foreign",
-              "title": "오라클 FY2Q: 조정 EPS 2.04달러·매출 220.9억달러로 예상 상회, 클라우드 +80%. 잉여현금흐름 -244억달러. 시간외 약 +3~4%",
-              "summary": "12/14 장 마감 후 발표. 조정 EPS 2.04달러(예상 약 1.89), 매출 220.9억달러(예상 약 213억). 클라우드 매출 +80%, 클라우드 인프라 +146%(약 100억달러). RPO 6,380억달러(전년비 +22%, 전분기비 -260억달러). 잉여현금흐름 -244억달러, FY27 설비투자 전망 900억~950억달러 유지. 3분기 조정 EPS 가이던스 2.07~2.15달러, FY27 매출 900억달러 초과·조정 EPS 8.10달러 초과(예상 904.4억달러·8.15달러). 시간외 상승률은 매체별 +2.81%(101.37달러)~약 +4%로 상이.",
-              "issuer": "오라클",
-              "announcedAt": "2026-12-14",
-              "publishedAt": "2026-12-14",
-              "sourceName": "Benzinga",
-              "sourceUrl": "https://www.benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80",
-              "category": "실적",
-              "market": "US,KR",
-              "reaction": {
-                "us": "오라클 시간외 +2.81%~약 +4%(12/14 보도, 매체별 상이)",
-                "kr": "확인 안 됨(12/15 개장 전)"
-              },
-              "eventKey": "oracle-fq2-fy27",
-              "factKey": "orcl-eps204-fcf-neg244"
-            },
-            {
-              "checkedAt": "2026-12-15T07:33:27+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "Investing.com(Reuters)",
-                  "url": "https://www.investing.com/news/economy-news/feds-musalem-tells-cnbc-that-interest-rates-need-to-rise-5085556"
-                },
-                {
-                  "name": "Yahoo Finance",
-                  "url": "https://finance.yahoo.com/economy/policy/articles/fed-musalem-sees-few-more-153515076.html"
-                },
-                {
-                  "name": "Quartz",
-                  "url": "https://qz.com/musalem-st-louis-fed-rate-hikes-spring-121426"
-                }
-              ],
-              "relatedThemes": [
-                "금리"
-              ],
-              "relatedStocks": [],
-              "causalityNote": "매체 해석",
-              "status": "출처불일치",
-              "id": "20261215-fed-musalem",
-              "impactRank": 4,
-              "region": "foreign",
-              "title": "무살렘 세인트루이스 연은 총재 \"추가 금리 인상 몇 차례 필요\", 봄까지 긴축 시사",
-              "summary": "12/14 CNBC 인터뷰. 금융여건이 아직 긴축적이지 않으며 인플레이션이 지속적·광범위하다고 평가, 2028년 하반기까지 2% 도달을 목표로 몇 차례 추가 인상 예상. 12/9 FOMC 0.25%p 인상(9월 이후 두 번째) 후 발언. 시장은 1월·3월 0.25%p 인상을 예상(로이터). 무살렘은 2026·2027년 투표권 없음. 근원 물가 수치는 매체별 상이(야후 근원 2.9%, Qz 인용 약 3.5%).",
-              "issuer": "세인트루이스 연방준비은행",
-              "announcedAt": "2026-12-14",
-              "publishedAt": "2026-12-14",
-              "sourceName": "CNBC",
-              "sourceUrl": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-              "category": "통화정책",
-              "market": "US,KR",
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "확인 안 됨(12/15 개장 전)"
-              },
-              "eventKey": "fed-musalem-1214",
-              "factKey": "musalem-few-more-hikes"
-            },
-            {
-              "checkedAt": "2026-12-15T07:33:27+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "Polyester Time",
-                  "url": "https://www.polyestertime.com/oil-prices-iran-brent-wti-update/"
-                }
-              ],
-              "relatedThemes": [
-                "에너지",
-                "정유",
-                "항공"
-              ],
-              "relatedStocks": [],
-              "causalityNote": "매체 해석",
-              "status": "단일출처",
-              "id": "20261215-oil-1214",
-              "impactRank": 5,
-              "region": "foreign",
-              "title": "유가 보합: WTI 77.52달러(+0.4%), 브렌트 84.78달러(+0.01%), 4개월 저점권",
-              "summary": "12/14 WTI 1월물 +0.4% 77.52달러, 브렌트 2월물 +0.01% 84.78달러 마감(Rigzone). 12/11 약 6% 급락 후 이란 긴장 완화 기대 속 보합. 호르무즈 해협 공격 지속이 공급과잉 전망 규모에 불확실성을 더한다는 분석. 일부 매체 수치는 장중 기준으로 상이.",
-              "issuer": "NYMEX·ICE(시세)",
-              "announcedAt": "2026-12-14",
-              "publishedAt": "2026-12-14",
-              "sourceName": "Rigzone",
-              "sourceUrl": "https://www.rigzone.com/news/oil_rises_as_supply_risks_cloud_surplus_outlook-14-dec-2026-185311-article",
-              "category": "원자재",
-              "market": "US,KR",
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "확인 안 됨(12/15 개장 전)"
-              },
-              "eventKey": "oil-1214",
-              "factKey": "wti-7752-brent-8478"
-            }
-          ],
-          "domesticNews": [
-            {
-              "checkedAt": "2026-12-15T07:33:27+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "아시아경제",
-                  "url": "https://view.asiae.co.kr/article/2026121415365244795"
-                },
-                {
-                  "name": "천지일보",
-                  "url": "https://www.newscj.com/news/articleView.html?idxno=3457402"
-                },
-                {
-                  "name": "인베스팅닷컴(인포스탁데일리)",
-                  "url": "https://kr.investing.com/news/stock-market-news/article-2208871"
-                }
-              ],
-              "relatedThemes": [
-                "반도체",
-                "2차전지",
-                "바이오",
-                "외국인 수급"
-              ],
-              "relatedStocks": [
-                "LG에너지솔루션",
-                "삼성바이오로직스",
-                "셀트리온",
-                "SK하이닉스"
-              ],
-              "causalityNote": "매체 해석",
-              "status": "출처불일치",
-              "id": "20261215-kospi-1214",
-              "impactRank": 2,
-              "region": "domestic",
-              "title": "코스피 1.32% 반등 5,131.24, 코스닥 3.71% 상승 734.17. 외국인 7거래일 연속 순매도, 원·달러 1,322.3원(-5.4원)",
-              "summary": "12/14 코스피 +66.92p(1.32%) 5,131.24, 코스닥 +3.71% 734.17. LG에너지솔루션·삼성바이오로직스·셀트리온·SK하이닉스 상승. 외국인 유가증권시장 약 9,600억원 순매도(7거래일 연속, 다른 보도는 약 1.8조원으로 집계 기준 상이), 기관 약 4,185억원 순매수. 원·달러 15:30 기준 1,322.3원(-5.4원), 다른 보도 1,320.73원. 외국인 매도 배경으로 오라클·마이크론 실적 경계감 거론.",
-              "issuer": "한국거래소(시세)",
-              "announcedAt": "2026-12-14T15:30:00+09:00",
-              "publishedAt": "2026-12-14",
-              "sourceName": "서울신문",
-              "sourceUrl": "https://www.seoul.co.kr/news/economy/securities/2026/12/14/20261214500235",
-              "category": "지수",
-              "market": "KR",
-              "reaction": {
-                "us": "해당 없음",
-                "kr": "코스피 +1.32%, 코스닥 +3.71%(12/14 종가, 12/14 보도)"
-              },
-              "eventKey": "kospi-close-1214",
-              "factKey": "kospi-5131-rebound"
-            },
-            {
-              "checkedAt": "2026-12-15T07:33:27+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [],
-              "relatedThemes": [
-                "반도체",
-                "산업단지"
-              ],
-              "relatedStocks": [],
-              "causalityNote": "매체 해석",
-              "status": "단일출처",
-              "id": "20261215-semicon-cluster",
-              "impactRank": 6,
-              "region": "domestic",
-              "title": "산업통상부, 반도체클러스터 지정계획 공고. 2027년 1월 27일까지 지정 신청 접수",
-              "summary": "12/14 공고. 지정 대상은 산업단지, 국가첨단전략산업 특화단지, 경제자유구역, 소부장 특화단지, 연구개발특구, 기회발전특구 등. 반도체 산업 집적화 목적.",
-              "issuer": "산업통상부",
-              "announcedAt": "2026-12-14",
-              "publishedAt": "2026-12-14",
-              "sourceName": "글로벌이코노믹",
-              "sourceUrl": "https://www.g-enews.com/article/Economy/2026/12/20261214095545709627fa31d75c_1",
-              "category": "정책",
-              "market": "KR",
-              "reaction": {
-                "us": "해당 없음",
-                "kr": "확인 안 됨"
-              },
-              "eventKey": "semicon-cluster-designation",
-              "factKey": "cluster-apply-20270127"
-            },
-            {
-              "checkedAt": "2026-12-15T07:33:27+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [],
-              "relatedThemes": [
-                "소프트웨어"
-              ],
-              "relatedStocks": [
-                "세중"
-              ],
-              "causalityNote": "공식 확인",
-              "status": "단일출처",
-              "id": "20261215-sejoong-siemens",
-              "impactRank": 7,
-              "region": "domestic",
-              "title": "세중, 링커코리아와 239.78억원 규모 지멘스 소프트웨어 라이선스 공급계약",
-              "summary": "계약금액 239억7,771만원, 계약기간 2029년 12월 31일까지. 공시 접수 시각 확인 안 됨(12/15 07:00 입력 개장 전 주요 공시 기사 기준).",
-              "issuer": "세중",
-              "announcedAt": "2026-12-15",
-              "publishedAt": "2026-12-15T07:00:00+09:00",
-              "sourceName": "서울파이낸스",
-              "sourceUrl": "https://www.seoulfn.com/news/articleView.html?idxno=645783",
-              "category": "공시",
-              "market": "KR",
-              "reaction": {
-                "us": "해당 없음",
-                "kr": "확인 안 됨(12/15 개장 전)"
-              },
-              "eventKey": "sejoong-siemens-license",
-              "factKey": "sejoong-23978"
-            },
-            {
-              "checkedAt": "2026-12-15T07:33:27+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [],
-              "relatedThemes": [
-                "자동차부품"
-              ],
-              "relatedStocks": [
-                "인지컨트롤스"
-              ],
-              "causalityNote": "공식 확인",
-              "status": "단일출처",
-              "id": "20261215-inzi-alabama",
-              "impactRank": 8,
-              "region": "domestic",
-              "title": "인지컨트롤스, 미국 자회사 INZI CONTROLS ALABAMA 주식 133.15억원 취득 결정",
-              "summary": "주식 100만주를 133억1,500만원(자기자본 대비 5.51%)에 취득, 대금 분할 납입, 목적은 신규 수주 대응 투자재원 마련. 공시 접수 시각 확인 안 됨(12/15 개장 전 주요 공시 기사 기준).",
-              "issuer": "인지컨트롤스",
-              "announcedAt": "2026-12-15",
-              "publishedAt": "2026-12-15T07:00:00+09:00",
-              "sourceName": "서울파이낸스",
-              "sourceUrl": "https://www.seoulfn.com/news/articleView.html?idxno=645783",
-              "category": "공시",
-              "market": "KR",
-              "reaction": {
-                "us": "해당 없음",
-                "kr": "확인 안 됨(12/15 개장 전)"
-              },
-              "eventKey": "inzi-alabama-investment",
-              "factKey": "inzi-13315"
-            },
-            {
-              "checkedAt": "2026-12-15T07:33:27+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [],
-              "relatedThemes": [
-                "바이오",
-                "유상증자"
-              ],
-              "relatedStocks": [
-                "젬백스"
-              ],
-              "causalityNote": "공식 확인",
-              "status": "단일출처",
-              "id": "20261215-gemvax-rights",
-              "impactRank": 9,
-              "region": "domestic",
-              "title": "젬백스, 59.99억원 규모 제3자배정 유상증자 결정(발행가 8,500원)",
-              "summary": "신주 70만5,881주를 기준주가 9,047원에서 6.0462% 할인한 8,500원에 발행, 총 59억9,998만원. 공시 접수 시각 확인 안 됨(12/15 개장 전 주요 공시 기사 기준).",
-              "issuer": "젬백스",
-              "announcedAt": "2026-12-15",
-              "publishedAt": "2026-12-15T07:00:00+09:00",
-              "sourceName": "서울파이낸스",
-              "sourceUrl": "https://www.seoulfn.com/news/articleView.html?idxno=645783",
-              "category": "공시",
-              "market": "KR",
-              "reaction": {
-                "us": "해당 없음",
-                "kr": "확인 안 됨(12/15 개장 전)"
-              },
-              "eventKey": "gemvax-rights-offering-1215",
-              "factKey": "gemvax-5999-8500"
-            }
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-12-16",
       "displaySlots": [
@@ -622,6 +254,392 @@
               },
               "eventKey": "lginnotek-fcbga-investment",
               "factKey": "lginnotek-22686"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "displaySlots": [
+        "08:00"
+      ],
+      "sessions": [
+        {
+          "slot": "08:00",
+          "asOf": "2026-12-17T07:33:23+09:00",
+          "publishedAt": "2026-12-17T07:33:38+09:00",
+          "foreignNews": [
+            {
+              "checkedAt": "2026-12-17T07:33:23+09:00",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "Kiplinger",
+                  "url": "https://kiplinger.com/investing/stocks/nasdaq-adds-342-points-in-tech-stock-relief-rally-stock-market-today"
+                },
+                {
+                  "name": "WHDH(AP)",
+                  "url": "https://whdh.com/news/wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way/"
+                },
+                {
+                  "name": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html"
+                }
+              ],
+              "relatedThemes": [
+                "반도체",
+                "AI"
+              ],
+              "relatedStocks": [
+                "엔비디아",
+                "마이크론",
+                "AMD",
+                "브로드컴",
+                "인텔"
+              ],
+              "causalityNote": "매체 해석",
+              "status": "출처불일치",
+              "id": "20261217-us-close-1216",
+              "impactRank": 1,
+              "region": "foreign",
+              "title": "뉴욕증시 반등: 다우 +202.91p(+0.43%) 47,916.42, S&P500 +1.17% 6,974.08, 나스닥 +1.48% 23,448.50. 필라델피아 반도체지수 약 +6%",
+              "summary": "12/16 반도체주 주도 반등. 필라델피아 반도체지수 약 +6%. 상승 종목보다 하락 종목이 많은 좁은 반등이라는 보도. 다우 연속 하락 종료 기간은 매체별 상이(CNBC 5거래일, 다른 보도 12거래일). S&P500은 연초 대비 상승 유지.",
+              "issuer": "뉴욕증권거래소·나스닥(시세)",
+              "announcedAt": "2026-12-16T16:00:00-05:00",
+              "publishedAt": "2026-12-16",
+              "sourceName": "CNBC",
+              "sourceUrl": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
+              "category": "지수",
+              "market": "US,KR",
+              "reaction": {
+                "us": "다우 +0.43%, S&P500 +1.17%, 나스닥 +1.48%(12/16 종가, 12/16 보도)",
+                "kr": "확인 안 됨(12/17 개장 전)"
+              },
+              "eventKey": "us-close-1216",
+              "factKey": "sox-6pct-rebound"
+            },
+            {
+              "checkedAt": "2026-12-17T07:33:23+09:00",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "Grafa",
+                  "url": "https://grafa.com/en/news/united-states/semiconductor-stocks-rally-us-china-chip-export-cooperation"
+                },
+                {
+                  "name": "WHDH(AP)",
+                  "url": "https://whdh.com/news/wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way/"
+                }
+              ],
+              "relatedThemes": [
+                "AI 반도체",
+                "미중"
+              ],
+              "relatedStocks": [
+                "엔비디아",
+                "AMD",
+                "브로드컴",
+                "인텔"
+              ],
+              "causalityNote": "매체 해석",
+              "status": "단일출처",
+              "id": "20261217-us-china-ai-chip-export",
+              "impactRank": 2,
+              "region": "foreign",
+              "title": "중국 관영매체 \"트럼프, 시진핑과 회담 후 대중 AI 칩 수출 확대 의향\" 보도에 미국 반도체주 상승",
+              "summary": "12/16 중국 관영매체가 트럼프 대통령이 시진핑 주석과 회담 후 중국에 AI 칩을 더 수출할 의향이 있다고 보도. 미국 측 공식 확인은 검색 범위에서 확인 안 됨. 보도 후 AMD +5%, 인텔 +5%, 브로드컴 +4% 이상, 엔비디아 +3% 이상(한 보도는 +3.4%, 123.28달러). 엔비디아는 전일 2025년 5월 이후 최저 종가.",
+              "issuer": "중국 관영매체(트럼프 발언 보도)",
+              "announcedAt": "2026-12-16",
+              "publishedAt": "2026-12-16",
+              "sourceName": "Stocks Down Under",
+              "sourceUrl": "https://stocksdownunder.com/why-are-ai-chip-stocks-rising-today/",
+              "category": "반도체·수출통제",
+              "market": "US,KR",
+              "reaction": {
+                "us": "AMD +5%, 인텔 +5%, 브로드컴 +4% 이상, 엔비디아 +3% 이상(12/16 보도)",
+                "kr": "확인 안 됨(12/17 개장 전)"
+              },
+              "eventKey": "us-china-ai-chip-export-1216",
+              "factKey": "trump-more-ai-chips-china"
+            },
+            {
+              "checkedAt": "2026-12-17T07:33:23+09:00",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/economy/articles/retail-sales-november-were-unchanged-133727328.html"
+                },
+                {
+                  "name": "ABC News",
+                  "url": "https://abcnews.com/US/wireStory/retail-sales-flatten-november-october-shoppers-spent-gas-138970349"
+                },
+                {
+                  "name": "Benzinga",
+                  "url": "https://www.benzinga.com/markets/market-summary/26/12/64202463/us-stocks-mixed-retail-sales-unchanged-for-november"
+                }
+              ],
+              "relatedThemes": [
+                "소비",
+                "금리"
+              ],
+              "relatedStocks": [],
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "id": "20261217-us-retail-nov",
+              "impactRank": 4,
+              "region": "foreign",
+              "title": "미국 11월 소매판매 전월비 보합(예상 부합), 주유소 제외 +0.5%",
+              "summary": "12/16 상무부 발표. 11월 소매판매 7,487억달러로 전월비 보합, 10월은 +0.3%로 상향 수정. 주유소 판매 -5.3%, 주유소 제외 +0.5%, 자동차·휘발유 제외 +0.7%(블룸버그 인용 보도). 의류 +1.8%, 전자·가전 +1.1%, 온라인 +0.9%, 건자재 감소. 전년비 +6.2%. 물가 미조정 수치.",
+              "issuer": "미국 상무부",
+              "announcedAt": "2026-12-16T08:30:00-05:00",
+              "publishedAt": "2026-12-16",
+              "sourceName": "UPI",
+              "sourceUrl": "https://www.upi.com/Top_News/US/2026/12/16/november-2026-retail-sales-flat-falling-gas-prices/5821797445935",
+              "category": "경제지표",
+              "market": "US,KR",
+              "reaction": {
+                "us": "발표 후 오전 혼조(다우 약세, 나스닥 +0.79%), Benzinga 장중 보도",
+                "kr": "확인 안 됨(12/17 개장 전)"
+              },
+              "eventKey": "us-retail-sales-2026-11",
+              "factKey": "retail-flat-exgas-05"
+            },
+            {
+              "checkedAt": "2026-12-17T07:33:23+09:00",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "World Today News",
+                  "url": "https://www.world-today-news.com/u-s-stocks-end-losing-streak-as-chipmakers-surge-on-micron-apple-deal-tsmc-plan/"
+                }
+              ],
+              "relatedThemes": [
+                "메모리 반도체"
+              ],
+              "relatedStocks": [
+                "마이크론",
+                "애플",
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "causalityNote": "매체 해석",
+              "status": "출처불일치",
+              "id": "20261217-micron-apple",
+              "impactRank": 5,
+              "region": "foreign",
+              "title": "마이크론, 애플과 미국 메모리 생산 지원 85억달러 계약. 주가 약 +7~7.9%",
+              "summary": "12/16 마이크론이 미국 내 메모리 칩 생산 지원을 위한 85억달러 규모 애플과의 계약 발표, 파트너십 확대 포함. 상승률은 매체별 약 7%(Invezz)~7.9%(AP), 다른 보도는 6% 이상.",
+              "issuer": "마이크론·애플",
+              "announcedAt": "2026-12-16",
+              "publishedAt": "2026-12-16",
+              "sourceName": "Finwire",
+              "sourceUrl": "https://finwire.io/news/stock-markets-news/nasdaq-closes-14-higher-as-chipmakers-rally-micron-jumps-on-apple-deal",
+              "category": "계약",
+              "market": "US,KR",
+              "reaction": {
+                "us": "마이크론 약 +7~7.9%(12/16 보도, 매체별 상이)",
+                "kr": "확인 안 됨(12/17 개장 전)"
+              },
+              "eventKey": "micron-apple-85bn",
+              "factKey": "mu-aapl-us-memory-85bn"
+            },
+            {
+              "checkedAt": "2026-12-17T07:33:23+09:00",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "TipRanks",
+                  "url": "https://www.tipranks.com/news/4238650-2"
+                },
+                {
+                  "name": "Zacks",
+                  "url": "https://www.zacks.com/stock/research/MU/earnings-calendar"
+                },
+                {
+                  "name": "heygotrade",
+                  "url": "https://www.heygotrade.com/en/news/micron-earnings-preview-revenue-margin-guidance/"
+                }
+              ],
+              "relatedThemes": [
+                "메모리 반도체"
+              ],
+              "relatedStocks": [
+                "마이크론",
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "causalityNote": "매체 해석",
+              "status": "출처불일치",
+              "id": "20261217-micron-fq1-schedule",
+              "impactRank": 7,
+              "region": "foreign",
+              "title": "마이크론 FY1Q 실적 12/17 장 마감 후 발표. 가이던스 매출 615억달러·EPS 38.15달러",
+              "summary": "12/17 장 마감 후 발표, 컨퍼런스콜 16:30 ET. 회사 가이던스 매출 615억달러(±15억), 비GAAP 총마진 약 86.25%, 비GAAP EPS 38.15달러(±1.00). 컨센서스는 매체별 EPS 38.29~38.49달러, 매출 618.3억~622.8억달러. 옵션 내재 변동폭 약 ±10.55%(TipRanks)~11.5%. 최근 8개 분기 연속 EPS 컨센서스 상회. 번스타인 12/7 시장수익률로 하향.",
+              "issuer": "마이크론(일정)",
+              "announcedAt": "2026-12-17",
+              "publishedAt": "2026-12-16",
+              "sourceName": "Benzinga",
+              "sourceUrl": "https://www.benzinga.com/trading-ideas/movers/26/12/64037162/micron-earnings-preview-street-expects-61-8-billion-revenue-up-355",
+              "category": "실적 일정",
+              "market": "US,KR",
+              "reaction": {
+                "us": "확인 안 됨(발표 전)",
+                "kr": "확인 안 됨(12/17 개장 전)"
+              },
+              "eventKey": "micron-fq1-fy27",
+              "factKey": "mu-guide-615-eps3815"
+            }
+          ],
+          "domesticNews": [
+            {
+              "checkedAt": "2026-12-17T07:33:23+09:00",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "디지털타임스",
+                  "url": "https://www.dt.co.kr/article/12100990"
+                },
+                {
+                  "name": "비즈니스코리아",
+                  "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283936"
+                },
+                {
+                  "name": "한양경제",
+                  "url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80232"
+                }
+              ],
+              "relatedThemes": [
+                "반도체",
+                "외국인 수급",
+                "환율"
+              ],
+              "relatedStocks": [
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "causalityNote": "매체 해석",
+              "status": "출처불일치",
+              "id": "20261217-kospi-1216",
+              "impactRank": 3,
+              "region": "domestic",
+              "title": "코스피 0.59% 반등 5,039.69(장중 4,862.12), 코스닥 -1.08%. 외국인 9거래일 연속 순매도, 원·달러 1,350.0원(+5.6원)",
+              "summary": "12/16 코스피 4,883.31(-2.53%) 출발, 장중 4,862.12(-2.95%)까지 하락 후 반도체 대형주 반등으로 +29.65p(0.59%) 5,039.69 마감. 코스닥 -8.00p(1.08%) 732.52. 외국인 9,413억원 순매도(다른 보도 9,418억원), 9거래일 연속. 개인 1,980억원 순매도. 원·달러 15:30 기준 1,350.0원(+5.6원), 연말 수출업체 네고 감소·달러 강세·외국인 매도 영향이라는 분석.",
+              "issuer": "한국거래소(시세)",
+              "announcedAt": "2026-12-16T15:30:00+09:00",
+              "publishedAt": "2026-12-16",
+              "sourceName": "라이센스뉴스",
+              "sourceUrl": "https://www.lcnews.co.kr/news/articleView.html?idxno=213213",
+              "category": "지수",
+              "market": "KR",
+              "reaction": {
+                "us": "해당 없음",
+                "kr": "코스피 +0.59%, 코스닥 -1.08%(12/16 종가, 12/16 보도)"
+              },
+              "eventKey": "kospi-close-1216",
+              "factKey": "kospi-5039-fx-1350"
+            },
+            {
+              "checkedAt": "2026-12-17T07:33:23+09:00",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "네이트 뉴스",
+                  "url": "https://m.news.nate.com/view/20261216n33806"
+                },
+                {
+                  "name": "서울경제",
+                  "url": "https://m.sedaily.com/article/20126540"
+                }
+              ],
+              "relatedThemes": [
+                "정책",
+                "내수"
+              ],
+              "relatedStocks": [],
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "id": "20261217-kr-econ-policy-2027",
+              "impactRank": 6,
+              "region": "domestic",
+              "title": "재정경제부, 다음 주 2027년 경제정책방향 발표 예정. 내년 성장률 3% 후반 가닥",
+              "summary": "12/16 관계부처에 따르면 재정경제부가 다음 주 중 2027년 경제정책방향 발표 예정. 핵심 키워드 '모두의 성장', 일자리·주거·서민금융 '3대 민생 프로젝트', 잠재성장률 3% 달성 방안 포함 예정 보도. 성장률은 7월 전망 2.2%에서 3% 후반으로 상향 가닥, 4%대 제시는 신중(정부 관계자). 발표 전으로 최종 내용은 변경될 수 있음.",
+              "issuer": "재정경제부(보도)",
+              "announcedAt": "2026-12-16",
+              "publishedAt": "2026-12-16",
+              "sourceName": "뉴스1",
+              "sourceUrl": "https://www.news1.kr/economy/trend/6387858",
+              "category": "정책 일정",
+              "market": "KR",
+              "reaction": {
+                "us": "해당 없음",
+                "kr": "확인 안 됨"
+              },
+              "eventKey": "kr-econ-policy-direction-2027",
+              "factKey": "growth-3pct-late-next-week"
+            },
+            {
+              "checkedAt": "2026-12-17T07:33:23+09:00",
+              "sourceType": "secondary",
+              "additionalSources": [],
+              "relatedThemes": [
+                "자금조달"
+              ],
+              "relatedStocks": [
+                "CJ CGV"
+              ],
+              "causalityNote": "공식 확인",
+              "status": "단일출처",
+              "id": "20261217-cjcgv-4dplex-rcps",
+              "impactRank": 8,
+              "region": "domestic",
+              "title": "CJ CGV 종속회사 CJ포디플렉스, 제3자배정 전환상환우선주 발행으로 약 1,750억원 조달",
+              "summary": "16일 장 마감 후~17일 개장 전 공시. 주금 납입일 12/18, 신주 상장 예정일 2027년 1월 4일. 공시 접수 시각 확인 안 됨(서울파이낸스 개장 전 주요 공시 기준).",
+              "issuer": "CJ CGV",
+              "announcedAt": "2026-12-16",
+              "publishedAt": "2026-12-17",
+              "sourceName": "서울파이낸스",
+              "sourceUrl": "https://www.seoulfn.com/news/articleView.html?idxno=646030",
+              "category": "공시",
+              "market": "KR",
+              "reaction": {
+                "us": "해당 없음",
+                "kr": "확인 안 됨(12/17 개장 전)"
+              },
+              "eventKey": "cjcgv-4dplex-rcps",
+              "factKey": "4dplex-rcps-1750"
+            },
+            {
+              "checkedAt": "2026-12-17T07:33:23+09:00",
+              "sourceType": "secondary",
+              "additionalSources": [],
+              "relatedThemes": [
+                "유상증자"
+              ],
+              "relatedStocks": [
+                "비엘팜텍"
+              ],
+              "causalityNote": "공식 확인",
+              "status": "단일출처",
+              "id": "20261217-blpharmtech-rights",
+              "impactRank": 9,
+              "region": "domestic",
+              "title": "비엘팜텍, 약 9억7천만원 규모 제3자배정 유상증자 결정(보통주 48만5,000주)",
+              "summary": "16일 장 마감 후~17일 개장 전 공시. 공시 접수 시각 확인 안 됨(서울파이낸스 개장 전 주요 공시 기준).",
+              "issuer": "비엘팜텍",
+              "announcedAt": "2026-12-16",
+              "publishedAt": "2026-12-17",
+              "sourceName": "서울파이낸스",
+              "sourceUrl": "https://www.seoulfn.com/news/articleView.html?idxno=646030",
+              "category": "공시",
+              "market": "KR",
+              "reaction": {
+                "us": "해당 없음",
+                "kr": "확인 안 됨(12/17 개장 전)"
+              },
+              "eventKey": "blpharmtech-rights-1216",
+              "factKey": "blpharmtech-97-485k"
             }
           ]
         }
