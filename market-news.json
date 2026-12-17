@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T07:33:38+09:00",
+  "updatedAt": "2026-12-18T07:33:29+09:00",
   "navigation": {
     "previous": [
       {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "slot": "08:00",
         "state": "published"
       }
     ],
     "today": [
       {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "slot": "08:00",
         "state": "published"
       }
@@ -19,246 +19,6 @@
     "next": []
   },
   "days": [
-    {
-      "date": "2026-12-16",
-      "displaySlots": [
-        "08:00"
-      ],
-      "sessions": [
-        {
-          "slot": "08:00",
-          "asOf": "2026-12-16T07:32:57+09:00",
-          "publishedAt": "2026-12-16T07:33:10+09:00",
-          "foreignNews": [
-            {
-              "checkedAt": "2026-12-16T07:32:57+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "CNBC",
-                  "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
-                },
-                {
-                  "name": "Proactive Investors",
-                  "url": "https://www.proactiveinvestors.com/companies/news/1103547/markets-live-ftse-falls-to-two-week-low-wall-street-retreats-into-the-red-after-sticky-ppi-1103547.html"
-                }
-              ],
-              "relatedThemes": [
-                "기술주",
-                "금리",
-                "AI 인프라"
-              ],
-              "relatedStocks": [
-                "오라클",
-                "엔비디아"
-              ],
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "id": "20261216-us-close-1215",
-              "impactRank": 1,
-              "region": "foreign",
-              "title": "뉴욕증시 하락: 다우 -786.04p(-1.62%) 47,713.51, S&P500 -1.30% 6,893.46, 나스닥 -0.87% 23,106.43",
-              "summary": "12/15 장 초반 오라클 실적에 따른 상승(나스닥 개장 직후 약 +1%) 후 근원 PPI 상회에 따른 연준 인상 우려로 하락 전환. 매체는 오라클 상승분 소멸, AI 지출 우려를 거론. S&P500 정보기술 업종은 최근 고점 대비 20% 이상 하락해 약세장. 나스닥은 연초 대비 마이너스 전환, 다우도 연초 수준 하회, S&P500은 연초 대비 소폭 상승 유지.",
-              "issuer": "뉴욕증권거래소·나스닥(시세)",
-              "announcedAt": "2026-12-15T16:00:00-05:00",
-              "publishedAt": "2026-12-15",
-              "sourceName": "Investing.com",
-              "sourceUrl": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-162-5088342",
-              "category": "지수",
-              "market": "US,KR",
-              "reaction": {
-                "us": "다우 -1.62%, S&P500 -1.30%, 나스닥 -0.87%(12/15 종가, 12/15 보도)",
-                "kr": "확인 안 됨(12/16 개장 전)"
-              },
-              "eventKey": "us-close-1215",
-              "factKey": "dow-47713-ppi-selloff"
-            },
-            {
-              "checkedAt": "2026-12-16T07:32:57+09:00",
-              "sourceType": "primary",
-              "additionalSources": [
-                {
-                  "name": "CNBC",
-                  "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
-                },
-                {
-                  "name": "FXStreet",
-                  "url": "https://www.fxstreet.com/news/us-producer-price-index-rises-57-yoy-in-november-vs-59-expected-202612151335"
-                },
-                {
-                  "name": "Yahoo Finance",
-                  "url": "https://finance.yahoo.com/economy/articles/us-producer-prices-fall-0-142755815.html"
-                }
-              ],
-              "relatedThemes": [
-                "금리",
-                "인플레이션"
-              ],
-              "relatedStocks": [],
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "id": "20261216-us-ppi-nov",
-              "impactRank": 2,
-              "region": "foreign",
-              "title": "미국 11월 PPI 전월비 -0.1%(예상 -0.2%), 전년비 5.7%. 근원 +0.4%로 예상(0.2%)의 2배",
-              "summary": "12/15 BLS 발표. 최종수요 PPI 전월비 -0.1%, 상품 -1.4%, 서비스 +0.5%. 휘발유 지수 -15.6%가 헤드라인 하락의 80% 이상. 전년비 5.7%(10월 6.3%, 예상 5.8~5.9%로 매체별 상이). 식품·에너지 제외 근원 전월비 +0.4%(예상 0.2%), 전년비 4.9%. 10월 전월비는 +0.3%에서 +0.1%로 하향 수정.",
-              "issuer": "미국 노동통계국(BLS)",
-              "announcedAt": "2026-12-15T08:30:00-05:00",
-              "publishedAt": "2026-12-15",
-              "sourceName": "BLS",
-              "sourceUrl": "https://www.bls.gov/news.release/ppi.nr0.htm",
-              "category": "경제지표",
-              "market": "US,KR",
-              "reaction": {
-                "us": "발표 후 장 초반 상승, 이후 근원 PPI 상회에 따른 인상 우려로 다우 -1.62% 마감(12/15 보도)",
-                "kr": "확인 안 됨(12/16 개장 전)"
-              },
-              "eventKey": "us-ppi-2026-11",
-              "factKey": "ppi-core-04-yoy-57"
-            },
-            {
-              "checkedAt": "2026-12-16T07:32:57+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "GuruFocus",
-                  "url": "https://gurufocus.com/news/9257551/nvidia-stocks-fall-269-after-reuters-reports-halt-to-chinacompliant-ai-chip-shipments"
-                },
-                {
-                  "name": "StockAnalysis",
-                  "url": "https://stockanalysis.com/news/nvidia-halts-china-shipments-export-compliant-chips/"
-                }
-              ],
-              "relatedThemes": [
-                "AI 반도체",
-                "미중"
-              ],
-              "relatedStocks": [
-                "엔비디아"
-              ],
-              "causalityNote": "매체 해석",
-              "status": "출처불일치",
-              "id": "20261216-nvidia-china-halt",
-              "impactRank": 4,
-              "region": "foreign",
-              "title": "엔비디아, 미 수출규정 충족 AI 칩 중국 출하 중단(로이터). 주가 -3.56%, 연중 최저",
-              "summary": "로이터 12/15 단독: 엔비디아가 미국 수출규정상 판매 가능한 L20, RTX Pro 5000, RTX Pro 6000D의 중국 고객 출하를 중단, RTX Pro 5500은 취소. 중단 이유와 기간은 미공개, 엔비디아 공식 설명 없음. 트럼프·시진핑의 G20(플로리다) 회동 주간. 엔비디아 가이던스는 중국 데이터센터 매출을 반영하지 않아 재무 영향이 제한적일 수 있다는 보도. 장중 저가는 매체별 119.11달러/119.46달러로 상이.",
-              "issuer": "엔비디아(로이터 보도)",
-              "announcedAt": "2026-12-15",
-              "publishedAt": "2026-12-15",
-              "sourceName": "Investing.com(Reuters)",
-              "sourceUrl": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400",
-              "category": "반도체·수출통제",
-              "market": "US,KR",
-              "reaction": {
-                "us": "엔비디아 장중 -2.69%(10:15 ET), 종가 -3.56%·연중 최저(12/15 보도)",
-                "kr": "확인 안 됨(12/16 개장 전)"
-              },
-              "eventKey": "nvidia-china-shipment-halt",
-              "factKey": "nvda-l20-rtxpro-halt"
-            }
-          ],
-          "domesticNews": [
-            {
-              "checkedAt": "2026-12-16T07:32:57+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "아시아투데이",
-                  "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261215010006164"
-                },
-                {
-                  "name": "파이낸셜뉴스",
-                  "url": "https://www.fnnews.com/news/202612151633539974"
-                },
-                {
-                  "name": "이투데이",
-                  "url": "https://www.etoday.co.kr/news/view/2661084"
-                },
-                {
-                  "name": "전국매일신문(jkn)",
-                  "url": "https://news.jkn.co.kr/post/1167836"
-                }
-              ],
-              "relatedThemes": [
-                "반도체",
-                "외국인 수급",
-                "환율"
-              ],
-              "relatedStocks": [
-                "삼성전자",
-                "SK하이닉스"
-              ],
-              "causalityNote": "매체 해석",
-              "status": "출처불일치",
-              "id": "20261216-kospi-1215",
-              "impactRank": 3,
-              "region": "domestic",
-              "title": "코스피 2.36% 하락 5,010.04, 장중 4,899.99. 외국인 약 2.8조원 순매도(8거래일 연속), 원·달러 1,344.4원(+22.1원)",
-              "summary": "12/15 코스피 -121.20p(2.36%) 5,010.04 마감, 장중 4,899.99 후 저가 매수로 낙폭 축소. 외국인 유가증권시장 2조7,784억원 순매도(다른 보도 2조8,029억원). 삼성전자 -2.17%(17만1,700원), 장중 시총 1,000조원 하회. SK하이닉스 -3.02%(이투데이는 5%대 급락으로 보도, 시점 차이). 외국인 순매도 삼성전자 7,881억원, SK하이닉스 8,504억원. 원·달러 15:30 기준 1,344.4원(+22.1원), 다른 집계 1,341.70원. 매체는 미국 증시 하락, 오라클 이후 AI 인프라 현금 부담 우려, 연준 추가 인상 가능성, SK하이닉스 자사주 매입 종료에 따른 수급 공백을 거론.",
-              "issuer": "한국거래소(시세)",
-              "announcedAt": "2026-12-15T15:30:00+09:00",
-              "publishedAt": "2026-12-15",
-              "sourceName": "중앙이코노미뉴스",
-              "sourceUrl": "https://www.joongangenews.com/news/articleView.html?idxno=571258",
-              "category": "지수",
-              "market": "KR",
-              "reaction": {
-                "us": "해당 없음",
-                "kr": "코스피 -2.36%, 삼성전자 -2.17%, SK하이닉스 -3.02%(12/15 종가, 12/15 보도)"
-              },
-              "eventKey": "kospi-close-1215",
-              "factKey": "kospi-5010-foreign-28tn"
-            },
-            {
-              "checkedAt": "2026-12-16T07:32:57+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "서울파이낸스",
-                  "url": "https://www.seoulfn.com/news/articleView.html?idxno=645905"
-                },
-                {
-                  "name": "EBN",
-                  "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734610"
-                },
-                {
-                  "name": "SBS Biz",
-                  "url": "https://biz.sbs.co.kr/article/20000352959"
-                }
-              ],
-              "relatedThemes": [
-                "반도체 기판",
-                "AI 서버"
-              ],
-              "relatedStocks": [
-                "LG이노텍"
-              ],
-              "causalityNote": "공식 확인",
-              "status": "확인",
-              "id": "20261216-lginnotek-fcbga",
-              "impactRank": 5,
-              "region": "domestic",
-              "title": "LG이노텍, 국내·베트남 FC-BGA 생산시설에 총 2조2,686억원 투자 결정",
-              "summary": "12/15 공시. 본사 서버·네트워크용 FC-BGA 국내 생산시설 증설 1조492억원(자기자본 대비 18.2%, 기간 2029년 12월 31일까지), 베트남 하이퐁 종속회사 FC-BGA 생산설비·인프라 1조2,194억원. SBS는 반올림해 2조3천억원으로 보도하고 별도로 기존 국내 사업장 설비 개선 7,000억원(2030년까지)을 전해 일부 매체는 약 3조원으로 표기. 회사는 투자금액·일정이 변경될 수 있다고 밝힘.",
-              "issuer": "LG이노텍",
-              "announcedAt": "2026-12-15",
-              "publishedAt": "2026-12-15",
-              "sourceName": "CBC뉴스",
-              "sourceUrl": "https://www.cbci.co.kr/news/articleView.html?idxno=636410",
-              "category": "공시",
-              "market": "KR",
-              "reaction": {
-                "us": "해당 없음",
-                "kr": "확인 안 됨(12/16 개장 전)"
-              },
-              "eventKey": "lginnotek-fcbga-investment",
-              "factKey": "lginnotek-22686"
-            }
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-12-17",
       "displaySlots": [
@@ -640,6 +400,335 @@
               },
               "eventKey": "blpharmtech-rights-1216",
               "factKey": "blpharmtech-97-485k"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "displaySlots": [
+        "08:00"
+      ],
+      "sessions": [
+        {
+          "slot": "08:00",
+          "asOf": "2026-12-18T07:33:13+09:00",
+          "publishedAt": "2026-12-18T07:33:29+09:00",
+          "foreignNews": [
+            {
+              "checkedAt": "2026-12-18T07:33:13+09:00",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "Around Prague",
+                  "url": "https://aroundprague.cz/en/news/us/why-the-stock-market-rose-today-nasdaq-surges-4-14-s-p-500-gains-3-19-and-dow"
+                },
+                {
+                  "name": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+                }
+              ],
+              "relatedThemes": [
+                "반도체",
+                "AI"
+              ],
+              "relatedStocks": [
+                "엔비디아",
+                "마이크론"
+              ],
+              "causalityNote": "매체 해석",
+              "status": "출처불일치",
+              "id": "20261218-us-close-1217",
+              "impactRank": 1,
+              "region": "foreign",
+              "title": "뉴욕증시 급등: 나스닥 +4.14%(24,420.18), S&P500 +3.19%(7,196.60), 다우 +1,057.37p(+2.21%, 48,973.79). 반도체주 주도",
+              "summary": "12/17 반도체주 주도 상승, 엔비디아 약 +12%(종가 기준 보도). 종가 수치는 단일 보도 기준이며 다른 페이지는 장중 S&P500 +3.06%, 나스닥 +4.02%, 다우 +2.10%로 표기. CNBC는 다우 1,000포인트 상승·나스닥 +4%로 보도, S&P500은 기록 대비 약 8% 아래.",
+              "issuer": "뉴욕증권거래소·나스닥(시세)",
+              "announcedAt": "2026-12-17T16:00:00-05:00",
+              "publishedAt": "2026-12-17",
+              "sourceName": "CNBC",
+              "sourceUrl": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+              "category": "지수",
+              "market": "US,KR",
+              "reaction": {
+                "us": "나스닥 +4.14%, S&P500 +3.19%, 다우 +2.21%(12/17 종가, 12/17 보도, 매체별 상이)",
+                "kr": "확인 안 됨(12/18 개장 전)"
+              },
+              "eventKey": "us-close-1217",
+              "factKey": "nasdaq-414-rally"
+            },
+            {
+              "checkedAt": "2026-12-18T07:33:13+09:00",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-adds-300-billion-lutnick-151619598.html"
+                },
+                {
+                  "name": "IBTimes",
+                  "url": "https://www.ibtimes.com/nvidia-shares-surge-lutnick-defends-overseas-chip-sales-3810999"
+                },
+                {
+                  "name": "MS NOW",
+                  "url": "https://www.ms.now/liveblog/howard-lutnick-senate-hearing-nvidia-china-live-updates"
+                }
+              ],
+              "relatedThemes": [
+                "AI 반도체",
+                "미중"
+              ],
+              "relatedStocks": [
+                "엔비디아"
+              ],
+              "causalityNote": "매체 해석",
+              "status": "출처불일치",
+              "id": "20261218-lutnick-nvidia-hearing",
+              "impactRank": 2,
+              "region": "foreign",
+              "title": "러트닉 상무장관 상원 청문회서 대중 칩 통제 옹호, \"젠슨 황 국가안보 위협 안 해\". 엔비디아 약 +10%",
+              "summary": "12/17 상원 은행위 청문회. 러트닉은 수출통제를 옹호하며 젠슨 황이 국가안보를 위협했거나 고객사 메가스피드의 밀수 의혹을 알았다고 보지 않으며 기소 대상이 아니라고 발언. 상무부 승인하에 중국 기관에 H200 약 12만7,000개 판매, 엔비디아의 중국 직접 판매 가능성은 낮다고 언급. 베선트 재무장관은 신형 칩 개발에 따라 수출 상한이 올라갈 것이라고 언급. 팀 스콧 위원장은 베선트·그리어 증언 추진. 청문회 전 앤트로픽 칩 구매 가능성 보도로 엔비디아 5% 이상 상승. 상승률은 로이터 10%, 다른 보도 8%~13.55%(135.27달러)로 시점별 상이.",
+              "issuer": "미국 상무부·상원 은행위원회",
+              "announcedAt": "2026-12-17",
+              "publishedAt": "2026-12-17",
+              "sourceName": "Investing.com(Reuters)",
+              "sourceUrl": "https://www.investing.com/news/stock-market-news/nvidia-shares-jump-aslutnick-defends-china-chip-controls-5093197",
+              "category": "반도체·수출통제",
+              "market": "US,KR",
+              "reaction": {
+                "us": "엔비디아 +10%(로이터), 다른 보도 +8%~+13.55%(12/17 보도)",
+                "kr": "확인 안 됨(12/18 개장 전)"
+              },
+              "eventKey": "lutnick-senate-hearing-1217",
+              "factKey": "lutnick-h200-127k-huang-cleared"
+            },
+            {
+              "checkedAt": "2026-12-18T07:33:13+09:00",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "StockAnalysis",
+                  "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+                },
+                {
+                  "name": "Quartz",
+                  "url": "https://qz.com/micron-record-revenue-guidance-ai-memory-demand-121726"
+                },
+                {
+                  "name": "Longbridge",
+                  "url": "https://longbridge.com/en/news/309104031"
+                }
+              ],
+              "relatedThemes": [
+                "메모리 반도체"
+              ],
+              "relatedStocks": [
+                "마이크론",
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "causalityNote": "매체 해석",
+              "status": "출처불일치",
+              "id": "20261218-micron-fq1-results",
+              "impactRank": 4,
+              "region": "foreign",
+              "title": "마이크론 FY1Q 매출 636.1억달러(+366%)·조정 EPS 39.93달러로 예상 상회, 2Q 가이던스 680억달러, 360억달러 자사주 매입 추가. 시간외 약 -4~5%",
+              "summary": "12/17 장 마감 후 발표. 매출 636.1억달러(예상 약 622억~623억달러), 조정 EPS 39.93달러. FY2Q 매출 가이던스 680억달러(±15억), 한 보도 기준 컨센서스 약 674억달러 상회. 이사회 자사주 매입 한도 360억달러 추가. 정규장 약 +7% 859.81달러 마감 후 시간외 약 -4~5%(817~820.64달러, 매체별 상이). 매체는 높은 기대가 선반영된 것으로 해석.",
+              "issuer": "마이크론",
+              "announcedAt": "2026-12-17",
+              "publishedAt": "2026-12-17",
+              "sourceName": "StockTitan(보도자료)",
+              "sourceUrl": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html",
+              "category": "실적",
+              "market": "US,KR",
+              "reaction": {
+                "us": "정규장 약 +7%, 시간외 약 -4~5%(12/17 보도, 매체별 상이)",
+                "kr": "확인 안 됨(12/18 개장 전)"
+              },
+              "eventKey": "micron-fq1-fy27-results",
+              "factKey": "mu-rev-6361-guide-680-buyback-36bn"
+            },
+            {
+              "checkedAt": "2026-12-18T07:33:13+09:00",
+              "sourceType": "primary",
+              "additionalSources": [
+                {
+                  "name": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+                }
+              ],
+              "relatedThemes": [
+                "금리",
+                "환율"
+              ],
+              "relatedStocks": [],
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "id": "20261218-ecb-hike",
+              "impactRank": 5,
+              "region": "foreign",
+              "title": "ECB, 정책금리 0.25%p 인상. 예금금리 2.75%(12/23 적용)",
+              "summary": "12/17 ECB 3대 정책금리 25bp 인상: 예금금리 2.75%, 주요 재융자금리 2.90%, 한계대출금리 3.15%, 12/23 적용. 직원 전망 2026·2027년 물가 평균 3.1%, 2029년 2% 복귀. CNBC는 올해 세 번째이자 마지막 인상으로 표현, 예상 부합.",
+              "issuer": "유럽중앙은행(ECB)",
+              "announcedAt": "2026-12-17",
+              "publishedAt": "2026-12-17",
+              "sourceName": "ECB",
+              "sourceUrl": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+              "category": "통화정책",
+              "market": "US,KR",
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "확인 안 됨(12/18 개장 전)"
+              },
+              "eventKey": "ecb-decision-1217",
+              "factKey": "ecb-depo-275"
+            },
+            {
+              "checkedAt": "2026-12-18T07:33:13+09:00",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "World Today Journal",
+                  "url": "https://world-today-journal.com/ecb-set-to-hike-after-boe-holds-rates-at-4/"
+                }
+              ],
+              "relatedThemes": [
+                "금리"
+              ],
+              "relatedStocks": [],
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "id": "20261218-boe-hold",
+              "impactRank": 6,
+              "region": "foreign",
+              "title": "영란은행, 기준금리 4% 동결(5대4). 시장 인상 예상과 달라",
+              "summary": "12/17 MPC 5명 동결, 4명 25bp 인상 투표. 트레이더는 인상 확률 약 80% 반영(보도). 사전 전망은 4.25% 인상.",
+              "issuer": "영란은행(BOE)",
+              "announcedAt": "2026-12-17",
+              "publishedAt": "2026-12-17",
+              "sourceName": "CNBC",
+              "sourceUrl": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+              "category": "통화정책",
+              "market": "US,KR",
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "확인 안 됨(12/18 개장 전)"
+              },
+              "eventKey": "boe-decision-1217",
+              "factKey": "boe-hold-4-5to4"
+            }
+          ],
+          "domesticNews": [
+            {
+              "checkedAt": "2026-12-18T07:33:13+09:00",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "중앙이코노미뉴스",
+                  "url": "https://www.joongangenews.com/news/articleView.html?idxno=571865"
+                },
+                {
+                  "name": "뉴스1",
+                  "url": "https://www.news1.kr/finance/market-exr/6390544"
+                },
+                {
+                  "name": "매일일보",
+                  "url": "https://www.m-i.kr/news/articleView.html?idxno=2032457"
+                }
+              ],
+              "relatedThemes": [
+                "반도체",
+                "외국인 수급",
+                "환율"
+              ],
+              "relatedStocks": [
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "causalityNote": "매체 해석",
+              "status": "출처불일치",
+              "id": "20261218-kospi-1217",
+              "impactRank": 3,
+              "region": "domestic",
+              "title": "코스피 2.26% 상승 5,153.66. 기관 8,375억원 순매수, 외국인 약 4,830억원 순매도, 원·달러 1,344.8원(-5.2원)",
+              "summary": "12/17 코스피 +113.97p(2.26%) 5,153.66. 기관 8,375억원 순매수, 개인 3,762억원 순매도, 외국인 순매도(4,828억원/4,836억원, 매체별 상이). 원·달러 15:30 기준 1,344.8원(-5.2원), 3거래일 만에 하락. 매체는 애플·마이크론 메모리 계약과 미중 반도체 협력 기대를 배경으로 거론.",
+              "issuer": "한국거래소(시세)",
+              "announcedAt": "2026-12-17T15:30:00+09:00",
+              "publishedAt": "2026-12-17",
+              "sourceName": "비즈니스코리아",
+              "sourceUrl": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284045",
+              "category": "지수",
+              "market": "KR",
+              "reaction": {
+                "us": "해당 없음",
+                "kr": "코스피 +2.26%(12/17 종가, 12/17 보도)"
+              },
+              "eventKey": "kospi-close-1217",
+              "factKey": "kospi-5153-fx-13448"
+            },
+            {
+              "checkedAt": "2026-12-18T07:33:13+09:00",
+              "sourceType": "secondary",
+              "additionalSources": [],
+              "relatedThemes": [
+                "건설",
+                "인프라"
+              ],
+              "relatedStocks": [
+                "HJ중공업"
+              ],
+              "causalityNote": "공식 확인",
+              "status": "단일출처",
+              "id": "20261218-hj-heavy-expressway",
+              "impactRank": 7,
+              "region": "domestic",
+              "title": "HJ중공업, 한국도로공사 서산~영덕선 제4공구 공사 계약. 회사 몫 1,590.47억원(매출 대비 8.00%)",
+              "summary": "17일 장 마감 후~18일 개장 전 공시 정리 기사 기준. 회사 몫 계약금액 1,590억4,706만원, 최근 매출액 대비 8.00%. 기사 발행 시각·공시 접수 시각 확인 안 됨.",
+              "issuer": "HJ중공업",
+              "announcedAt": "2026-12-17",
+              "publishedAt": "2026-12-18",
+              "sourceName": "서울파이낸스",
+              "sourceUrl": "https://www.seoulfn.com/news/articleView.html?idxno=646157",
+              "category": "공시",
+              "market": "KR",
+              "reaction": {
+                "us": "해당 없음",
+                "kr": "확인 안 됨(12/18 개장 전)"
+              },
+              "eventKey": "hj-heavy-seosan-yeongdeok-4",
+              "factKey": "hj-15905"
+            },
+            {
+              "checkedAt": "2026-12-18T07:33:13+09:00",
+              "sourceType": "secondary",
+              "additionalSources": [],
+              "relatedThemes": [
+                "보안"
+              ],
+              "relatedStocks": [
+                "엔키화이트햇"
+              ],
+              "causalityNote": "공식 확인",
+              "status": "단일출처",
+              "id": "20261218-enki-whitehat",
+              "impactRank": 8,
+              "region": "domestic",
+              "title": "엔키화이트햇, 해외 보안업체와 18.91억원 규모 취약점 발굴 보안연구 용역 계약",
+              "summary": "계약금액 18억9,112만원. 17일 장 마감 후~18일 개장 전 공시 정리 기사 기준, 공시 접수 시각 확인 안 됨.",
+              "issuer": "엔키화이트햇",
+              "announcedAt": "2026-12-17",
+              "publishedAt": "2026-12-18",
+              "sourceName": "서울파이낸스",
+              "sourceUrl": "https://www.seoulfn.com/news/articleView.html?idxno=646157",
+              "category": "공시",
+              "market": "KR",
+              "reaction": {
+                "us": "해당 없음",
+                "kr": "확인 안 됨(12/18 개장 전)"
+              },
+              "eventKey": "enki-whitehat-contract-1217",
+              "factKey": "enki-1891"
             }
           ]
         }
