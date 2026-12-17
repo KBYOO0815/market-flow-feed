@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T07:27:55+09:00",
+  "updatedAt": "2026-12-17T15:58:49+09:00",
   "navigation": {
     "previous": [
       {
@@ -48,6 +48,11 @@
       {
         "date": "2026-12-17",
         "slot": "07:11",
+        "state": "published"
+      },
+      {
+        "date": "2026-12-17",
+        "slot": "16:00",
         "state": "published"
       }
     ],
@@ -2672,6 +2677,111 @@
             {
               "name": "한미반도체·씨엠티엑스 마이크론 협력",
               "url": "https://www.etnews.com/20260226000139"
+            }
+          ]
+        },
+        "16:00": {
+          "date": "2026-12-17",
+          "slot": "16:00",
+          "marketDate": "2026-12-17",
+          "asOf": "2026-12-17T15:58:49+09:00",
+          "publishedAt": "2026-12-17T15:58:49+09:00",
+          "content": [
+            {
+              "type": "text",
+              "title": "마감 시황",
+              "value": "12월 17일 정상 거래일. 정규장 확정 종가 및 마감 수급은 검색에서 확보하지 못했다. 아래는 오전 10:40 장중 자료이며 종가가 아니다."
+            },
+            {
+              "type": "metric",
+              "label": "코스피 (10:40 장중)",
+              "value": 5141.7,
+              "changePct": 2.02
+            },
+            {
+              "type": "metric",
+              "label": "코스닥 (10:40 장중)",
+              "value": 740.98,
+              "changePct": 1.15
+            },
+            {
+              "type": "text",
+              "title": "장중 수급",
+              "value": "코스피 외국인 2,451억원 순매도, 기관 3,037억원 순매수, 개인 782억원 순매도. 단일 출처 미검증."
+            },
+            {
+              "type": "text",
+              "title": "장중 업종 및 시장 재료",
+              "value": "대표 ETF 기준 보험 +6.49%, 반도체 +2.67%, 건설 +2.18%. 미국 반도체 협력 기대감이 개장 전 주요 재료로 보도됐다. 마감 업종 등락률 미확인."
+            },
+            {
+              "type": "link",
+              "label": "MINJINE 10:40 장중 집계",
+              "url": "https://kospi.minjine.kr/?go=fate"
+            },
+            {
+              "type": "link",
+              "label": "인포스탁데일리 개장체크",
+              "url": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219498"
+            }
+          ],
+          "display": {
+            "headline": "한국 시황",
+            "observedAt": "2026-12-17T15:58:49+09:00",
+            "badges": [],
+            "sections": [
+              {
+                "id": "content-0",
+                "title": "마감 시황",
+                "kind": "text",
+                "text": "12월 17일 정상 거래일. 정규장 확정 종가 및 마감 수급은 검색에서 확보하지 못했다. 아래는 오전 10:40 장중 자료이며 종가가 아니다."
+              },
+              {
+                "id": "content-1",
+                "title": "",
+                "kind": "metrics",
+                "items": [
+                  {
+                    "label": "코스피 (10:40 장중)",
+                    "value": 5141.7,
+                    "changePct": 2.02
+                  }
+                ]
+              },
+              {
+                "id": "content-2",
+                "title": "",
+                "kind": "metrics",
+                "items": [
+                  {
+                    "label": "코스닥 (10:40 장중)",
+                    "value": 740.98,
+                    "changePct": 1.15
+                  }
+                ]
+              },
+              {
+                "id": "content-3",
+                "title": "장중 수급",
+                "kind": "text",
+                "text": "코스피 외국인 2,451억원 순매도, 기관 3,037억원 순매수, 개인 782억원 순매도. 단일 출처 미검증."
+              },
+              {
+                "id": "content-4",
+                "title": "장중 업종 및 시장 재료",
+                "kind": "text",
+                "text": "대표 ETF 기준 보험 +6.49%, 반도체 +2.67%, 건설 +2.18%. 미국 반도체 협력 기대감이 개장 전 주요 재료로 보도됐다. 마감 업종 등락률 미확인."
+              }
+            ]
+          },
+          "sources": [
+            {
+              "name": "MINJINE 10:40 장중 집계",
+              "url": "https://kospi.minjine.kr/?go=fate"
+            },
+            {
+              "name": "인포스탁데일리 개장체크",
+              "url": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219498"
             }
           ]
         }
