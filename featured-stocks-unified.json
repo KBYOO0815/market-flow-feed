@@ -1,13 +1,8 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-16T11:37:58.214Z",
+  "updatedAt": "2026-12-17T06:57:03.327Z",
   "navigation": {
     "previous": [
-      {
-        "date": "2026-12-10",
-        "slot": "15:55",
-        "state": "published"
-      },
       {
         "date": "2026-12-14",
         "slot": "16:00",
@@ -17,14 +12,19 @@
         "date": "2026-12-15",
         "slot": "16:00",
         "state": "published"
+      },
+      {
+        "date": "2026-12-16",
+        "slot": "16:00",
+        "state": "published"
       }
     ],
     "today": [
       {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "slot": "16:00",
         "state": "published",
-        "reason": "웹 검색 기준 수동 발행 · 사용자 검토 필요"
+        "reason": "KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
       }
     ],
     "next": []
@@ -1971,6 +1971,2084 @@
             "039610",
             "370090",
             "000700"
+          ],
+          "unclassified": []
+        }
+      }
+    },
+    "2026-12-17": {
+      "date": "2026-12-17",
+      "editions": {
+        "16:00": {
+          "schemaVersion": 3,
+          "date": "2026-12-17",
+          "slot": "16:00",
+          "asOf": "2026-12-17T06:57:03.327Z",
+          "publishedAt": "2026-12-17T06:57:03.327Z",
+          "releaseAt": "2026-12-17T06:57:03.327Z",
+          "turnoverBasis": "KRX",
+          "priceSession": "DELAYED_UNVERIFIED",
+          "publicationMethod": "scheduled_web_search_unverified",
+          "verificationStatus": "web_search_unverified_user_review",
+          "sourceUrls": [
+            "https://www.kokstock.com/stock/rise.asp",
+            "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+            "https://www.etoday.co.kr/news/view/2662004",
+            "https://www.ajunews.com/view/20261217092704177",
+            "https://www.viva100.com/article/20261217500174"
+          ],
+          "dataSource": "콕스톡 2026-12-17 KRX 10분 지연 표시",
+          "analysis": {
+            "marketSummary": "KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산. 상승률 표 20개 및 거래대금 표 확인분 30개 중 중복 제거 46개. 실제 시세 갱신 시각 및 DART/KIND 공시 미확인. 0억원 표시 2개는 실제 거래대금 필드 생략.",
+            "themes": [
+              {
+                "id": "security",
+                "name": "정보보안",
+                "stockCodes": [
+                  "136540",
+                  "053800",
+                  "0091L0",
+                  "170790",
+                  "263860",
+                  "042510",
+                  "356680"
+                ],
+                "stockCount": 7,
+                "tradingValueEokKRW": 18495,
+                "weightedChangeRatePct": 21.44,
+                "reason": "보안주 반등 보도; AI 해킹 우려 관련 업종 동반 강세. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrls": [
+                  "https://www.etoday.co.kr/news/view/2662004",
+                  "https://www.kokstock.com/stock/rise.asp",
+                  "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                ],
+                "stocks": [
+                  {
+                    "code": "136540",
+                    "name": "윈스테크넷",
+                    "price": 23700,
+                    "changeRate": 26.6,
+                    "tradeAmount": 158500000000,
+                    "krxTradeAmount": 158500000000,
+                    "rateMarket": "KRX",
+                    "priceMarket": "KRX",
+                    "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                    "sourceUrls": [
+                      "https://www.kokstock.com/stock/rise.asp"
+                    ],
+                    "sourceDate": "2026-12-17",
+                    "priceSession": "DELAYED_UNVERIFIED"
+                  },
+                  {
+                    "code": "053800",
+                    "name": "안랩",
+                    "price": 308000,
+                    "changeRate": 25.71,
+                    "tradeAmount": 380500000000,
+                    "krxTradeAmount": 380500000000,
+                    "rateMarket": "KRX",
+                    "priceMarket": "KRX",
+                    "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                    "sourceUrls": [
+                      "https://www.kokstock.com/stock/rise.asp"
+                    ],
+                    "sourceDate": "2026-12-17",
+                    "priceSession": "DELAYED_UNVERIFIED"
+                  },
+                  {
+                    "code": "0091L0",
+                    "name": "엔키화이트햇",
+                    "price": 79800,
+                    "changeRate": 23.34,
+                    "tradeAmount": 982700000000,
+                    "krxTradeAmount": 982700000000,
+                    "rateMarket": "KRX",
+                    "priceMarket": "KRX",
+                    "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                    "sourceUrls": [
+                      "https://www.kokstock.com/stock/rise.asp"
+                    ],
+                    "sourceDate": "2026-12-17",
+                    "priceSession": "DELAYED_UNVERIFIED"
+                  },
+                  {
+                    "code": "170790",
+                    "name": "파이오링크",
+                    "price": 22750,
+                    "changeRate": 16.73,
+                    "tradeAmount": 14200000000,
+                    "krxTradeAmount": 14200000000,
+                    "rateMarket": "KRX",
+                    "priceMarket": "KRX",
+                    "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                    "sourceUrls": [
+                      "https://www.kokstock.com/stock/rise.asp"
+                    ],
+                    "sourceDate": "2026-12-17",
+                    "priceSession": "DELAYED_UNVERIFIED"
+                  },
+                  {
+                    "code": "263860",
+                    "name": "지니언스",
+                    "price": 64700,
+                    "changeRate": 6.94,
+                    "tradeAmount": 203900000000,
+                    "krxTradeAmount": 203900000000,
+                    "rateMarket": "KRX",
+                    "priceMarket": "KRX",
+                    "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                    "sourceUrls": [
+                      "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                    ],
+                    "sourceDate": "2026-12-17",
+                    "priceSession": "DELAYED_UNVERIFIED"
+                  },
+                  {
+                    "code": "042510",
+                    "name": "라온시큐어",
+                    "price": 27300,
+                    "changeRate": 13.04,
+                    "tradeAmount": 62000000000,
+                    "krxTradeAmount": 62000000000,
+                    "rateMarket": "KRX",
+                    "priceMarket": "KRX",
+                    "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                    "sourceUrls": [
+                      "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                    ],
+                    "sourceDate": "2026-12-17",
+                    "priceSession": "DELAYED_UNVERIFIED"
+                  },
+                  {
+                    "code": "356680",
+                    "name": "엑스게이트",
+                    "price": 28950,
+                    "changeRate": 5.27,
+                    "tradeAmount": 47700000000,
+                    "krxTradeAmount": 47700000000,
+                    "rateMarket": "KRX",
+                    "priceMarket": "KRX",
+                    "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                    "sourceUrls": [
+                      "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                    ],
+                    "sourceDate": "2026-12-17",
+                    "priceSession": "DELAYED_UNVERIFIED"
+                  }
+                ]
+              },
+              {
+                "id": "insurance",
+                "name": "보험",
+                "stockCodes": [
+                  "000810",
+                  "001450",
+                  "032830"
+                ],
+                "stockCount": 3,
+                "tradingValueEokKRW": 2023,
+                "weightedChangeRatePct": 10.07,
+                "reason": "해약환급금준비금 제도 완화 기대 및 외국인·기관 매수세 보도. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrls": [
+                  "https://www.ajunews.com/view/20261217092704177",
+                  "https://www.kokstock.com/stock/rise.asp",
+                  "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                ],
+                "stocks": [
+                  {
+                    "code": "000810",
+                    "name": "삼성화재",
+                    "price": 562000,
+                    "changeRate": 8.49,
+                    "tradeAmount": 72400000000,
+                    "krxTradeAmount": 72400000000,
+                    "rateMarket": "KRX",
+                    "priceMarket": "KRX",
+                    "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                    "sourceUrls": [
+                      "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                    ],
+                    "sourceDate": "2026-12-17",
+                    "priceSession": "DELAYED_UNVERIFIED"
+                  },
+                  {
+                    "code": "001450",
+                    "name": "현대해상",
+                    "price": 44500,
+                    "changeRate": 15.14,
+                    "tradeAmount": 65200000000,
+                    "krxTradeAmount": 65200000000,
+                    "rateMarket": "KRX",
+                    "priceMarket": "KRX",
+                    "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                    "sourceUrls": [
+                      "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                    ],
+                    "sourceDate": "2026-12-17",
+                    "priceSession": "DELAYED_UNVERIFIED"
+                  },
+                  {
+                    "code": "032830",
+                    "name": "삼성생명",
+                    "price": 262000,
+                    "changeRate": 6.72,
+                    "tradeAmount": 64700000000,
+                    "krxTradeAmount": 64700000000,
+                    "rateMarket": "KRX",
+                    "priceMarket": "KRX",
+                    "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                    "sourceUrls": [
+                      "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                    ],
+                    "sourceDate": "2026-12-17",
+                    "priceSession": "DELAYED_UNVERIFIED"
+                  }
+                ]
+              },
+              {
+                "id": "semiconductor",
+                "name": "반도체",
+                "stockCodes": [
+                  "005930",
+                  "005935",
+                  "122640",
+                  "059090",
+                  "240810",
+                  "092870",
+                  "232140",
+                  "403870"
+                ],
+                "stockCount": 8,
+                "tradingValueEokKRW": 38489,
+                "weightedChangeRatePct": 3.75,
+                "reason": "미국 반도체주 급등에 국내 반도체 업종 강세 보도. 소부장 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrls": [
+                  "https://www.viva100.com/article/20261217500174",
+                  "https://www.kokstock.com/stock/rise.asp",
+                  "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                ],
+                "stocks": [
+                  {
+                    "code": "122640",
+                    "name": "예스티",
+                    "price": 30650,
+                    "changeRate": 19.49,
+                    "tradeAmount": 31300000000,
+                    "krxTradeAmount": 31300000000,
+                    "rateMarket": "KRX",
+                    "priceMarket": "KRX",
+                    "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                    "sourceUrls": [
+                      "https://www.kokstock.com/stock/rise.asp"
+                    ],
+                    "sourceDate": "2026-12-17",
+                    "priceSession": "DELAYED_UNVERIFIED"
+                  },
+                  {
+                    "code": "059090",
+                    "name": "미코",
+                    "price": 25400,
+                    "changeRate": 18.97,
+                    "tradeAmount": 65400000000,
+                    "krxTradeAmount": 65400000000,
+                    "rateMarket": "KRX",
+                    "priceMarket": "KRX",
+                    "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                    "sourceUrls": [
+                      "https://www.kokstock.com/stock/rise.asp"
+                    ],
+                    "sourceDate": "2026-12-17",
+                    "priceSession": "DELAYED_UNVERIFIED"
+                  },
+                  {
+                    "code": "005930",
+                    "name": "삼성전자",
+                    "price": 179000,
+                    "changeRate": 2.87,
+                    "tradeAmount": 2965000000000,
+                    "krxTradeAmount": 2965000000000,
+                    "rateMarket": "KRX",
+                    "priceMarket": "KRX",
+                    "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                    "sourceUrls": [
+                      "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                    ],
+                    "sourceDate": "2026-12-17",
+                    "priceSession": "DELAYED_UNVERIFIED"
+                  },
+                  {
+                    "code": "005935",
+                    "name": "삼성전자우",
+                    "price": 152500,
+                    "changeRate": 3.67,
+                    "tradeAmount": 534500000000,
+                    "krxTradeAmount": 534500000000,
+                    "rateMarket": "KRX",
+                    "priceMarket": "KRX",
+                    "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                    "sourceUrls": [
+                      "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                    ],
+                    "sourceDate": "2026-12-17",
+                    "priceSession": "DELAYED_UNVERIFIED"
+                  },
+                  {
+                    "code": "240810",
+                    "name": "원익IPS",
+                    "price": 77400,
+                    "changeRate": 8.71,
+                    "tradeAmount": 84000000000,
+                    "krxTradeAmount": 84000000000,
+                    "rateMarket": "KRX",
+                    "priceMarket": "KRX",
+                    "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                    "sourceUrls": [
+                      "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                    ],
+                    "sourceDate": "2026-12-17",
+                    "priceSession": "DELAYED_UNVERIFIED"
+                  },
+                  {
+                    "code": "092870",
+                    "name": "엑시콘",
+                    "price": 71200,
+                    "changeRate": 11.95,
+                    "tradeAmount": 66000000000,
+                    "krxTradeAmount": 66000000000,
+                    "rateMarket": "KRX",
+                    "priceMarket": "KRX",
+                    "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                    "sourceUrls": [
+                      "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                    ],
+                    "sourceDate": "2026-12-17",
+                    "priceSession": "DELAYED_UNVERIFIED"
+                  },
+                  {
+                    "code": "232140",
+                    "name": "와이씨",
+                    "price": 16960,
+                    "changeRate": 7.07,
+                    "tradeAmount": 51800000000,
+                    "krxTradeAmount": 51800000000,
+                    "rateMarket": "KRX",
+                    "priceMarket": "KRX",
+                    "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                    "sourceUrls": [
+                      "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                    ],
+                    "sourceDate": "2026-12-17",
+                    "priceSession": "DELAYED_UNVERIFIED"
+                  },
+                  {
+                    "code": "403870",
+                    "name": "HPSP",
+                    "price": 43600,
+                    "changeRate": 4.18,
+                    "tradeAmount": 50900000000,
+                    "krxTradeAmount": 50900000000,
+                    "rateMarket": "KRX",
+                    "priceMarket": "KRX",
+                    "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                    "sourceUrls": [
+                      "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                    ],
+                    "sourceDate": "2026-12-17",
+                    "priceSession": "DELAYED_UNVERIFIED"
+                  }
+                ]
+              }
+            ],
+            "individualStocks": [
+              {
+                "code": "021045",
+                "name": "대호특수강우",
+                "price": 3380,
+                "changeRate": 30,
+                "tradeAmountNote": "출처 억원 표시 0, 실제 원 단위 미확인",
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "123840",
+                "name": "뉴온",
+                "price": 1521,
+                "changeRate": 30,
+                "tradeAmount": 400000000,
+                "krxTradeAmount": 400000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "122350",
+                "name": "삼기",
+                "price": 2165,
+                "changeRate": 29.87,
+                "tradeAmount": 8700000000,
+                "krxTradeAmount": 8700000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "021040",
+                "name": "대호특수강",
+                "price": 2285,
+                "changeRate": 29.83,
+                "tradeAmount": 800000000,
+                "krxTradeAmount": 800000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "033240",
+                "name": "자화전자",
+                "price": 21500,
+                "changeRate": 29.83,
+                "tradeAmount": 25200000000,
+                "krxTradeAmount": 25200000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "418620",
+                "name": "E8",
+                "price": 2115,
+                "changeRate": 29.83,
+                "tradeAmount": 4000000000,
+                "krxTradeAmount": 4000000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "005745",
+                "name": "크라운해태홀딩스우",
+                "price": 8210,
+                "changeRate": 28.89,
+                "tradeAmount": 700000000,
+                "krxTradeAmount": 700000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "273060",
+                "name": "와이즈버즈",
+                "price": 8770,
+                "changeRate": 26.55,
+                "tradeAmount": 11400000000,
+                "krxTradeAmount": 11400000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "016800",
+                "name": "퍼시스",
+                "price": 29000,
+                "changeRate": 23.4,
+                "tradeAmountNote": "출처 억원 표시 0, 실제 원 단위 미확인",
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "196700",
+                "name": "웹스",
+                "price": 1622,
+                "changeRate": 21.77,
+                "tradeAmount": 1500000000,
+                "krxTradeAmount": 1500000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "257370",
+                "name": "피엔티엠에스",
+                "price": 1685,
+                "changeRate": 20.36,
+                "tradeAmount": 2100000000,
+                "krxTradeAmount": 2100000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "0147B0",
+                "name": "래블업",
+                "price": 17870,
+                "changeRate": 17.88,
+                "tradeAmount": 66600000000,
+                "krxTradeAmount": 66600000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "118000",
+                "name": "메타케어",
+                "price": 1069,
+                "changeRate": 17.86,
+                "tradeAmount": 600000000,
+                "krxTradeAmount": 600000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "101000",
+                "name": "KS인더스트리",
+                "price": 836,
+                "changeRate": 16.43,
+                "tradeAmount": 100000000,
+                "krxTradeAmount": 100000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "064400",
+                "name": "LG씨엔에스",
+                "price": 98500,
+                "changeRate": 6.72,
+                "tradeAmount": 295300000000,
+                "krxTradeAmount": 295300000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "018260",
+                "name": "삼성에스디에스",
+                "price": 291500,
+                "changeRate": 6.97,
+                "tradeAmount": 207500000000,
+                "krxTradeAmount": 207500000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "066570",
+                "name": "LG전자",
+                "price": 161500,
+                "changeRate": 7.81,
+                "tradeAmount": 165600000000,
+                "krxTradeAmount": 165600000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "028050",
+                "name": "삼성E&A",
+                "price": 68400,
+                "changeRate": 5.23,
+                "tradeAmount": 133300000000,
+                "krxTradeAmount": 133300000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "267260",
+                "name": "HD현대일렉트릭",
+                "price": 551000,
+                "changeRate": 4.16,
+                "tradeAmount": 128700000000,
+                "krxTradeAmount": 128700000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "025770",
+                "name": "한국정보통신",
+                "price": 11840,
+                "changeRate": 15.63,
+                "tradeAmount": 124000000000,
+                "krxTradeAmount": 124000000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "090710",
+                "name": "휴림로봇",
+                "price": 7490,
+                "changeRate": 7.31,
+                "tradeAmount": 103000000000,
+                "krxTradeAmount": 103000000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "271160",
+                "name": "하나에어로",
+                "price": 7450,
+                "changeRate": 11.36,
+                "tradeAmount": 85800000000,
+                "krxTradeAmount": 85800000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "027360",
+                "name": "아주IB투자",
+                "price": 4150,
+                "changeRate": 3.49,
+                "tradeAmount": 74000000000,
+                "krxTradeAmount": 74000000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "010120",
+                "name": "LS ELECTRIC",
+                "price": 151300,
+                "changeRate": 2.79,
+                "tradeAmount": 69600000000,
+                "krxTradeAmount": 69600000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "000270",
+                "name": "기아",
+                "price": 95200,
+                "changeRate": 0.94,
+                "tradeAmount": 57300000000,
+                "krxTradeAmount": 57300000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "294570",
+                "name": "쿠콘",
+                "price": 37100,
+                "changeRate": 6.15,
+                "tradeAmount": 55900000000,
+                "krxTradeAmount": 55900000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "028260",
+                "name": "삼성물산",
+                "price": 293000,
+                "changeRate": 4.09,
+                "tradeAmount": 54000000000,
+                "krxTradeAmount": 54000000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              },
+              {
+                "code": "347850",
+                "name": "디앤디파마텍",
+                "price": 37350,
+                "changeRate": 10.18,
+                "tradeAmount": 49600000000,
+                "krxTradeAmount": 49600000000,
+                "rateMarket": "KRX",
+                "priceMarket": "KRX",
+                "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "sourceUrls": [
+                  "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+                ],
+                "sourceDate": "2026-12-17",
+                "priceSession": "DELAYED_UNVERIFIED",
+                "reason": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+              }
+            ],
+            "outlook": "사용자 직접 검토 필요."
+          },
+          "stocks": [
+            {
+              "code": "021045",
+              "name": "대호특수강우",
+              "price": 3380,
+              "changeRate": 30,
+              "tradeAmountNote": "출처 억원 표시 0, 실제 원 단위 미확인",
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/rise.asp"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "123840",
+              "name": "뉴온",
+              "price": 1521,
+              "changeRate": 30,
+              "tradeAmount": 400000000,
+              "krxTradeAmount": 400000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/rise.asp"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "122350",
+              "name": "삼기",
+              "price": 2165,
+              "changeRate": 29.87,
+              "tradeAmount": 8700000000,
+              "krxTradeAmount": 8700000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/rise.asp"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "021040",
+              "name": "대호특수강",
+              "price": 2285,
+              "changeRate": 29.83,
+              "tradeAmount": 800000000,
+              "krxTradeAmount": 800000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/rise.asp"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "033240",
+              "name": "자화전자",
+              "price": 21500,
+              "changeRate": 29.83,
+              "tradeAmount": 25200000000,
+              "krxTradeAmount": 25200000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/rise.asp"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "418620",
+              "name": "E8",
+              "price": 2115,
+              "changeRate": 29.83,
+              "tradeAmount": 4000000000,
+              "krxTradeAmount": 4000000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/rise.asp"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "005745",
+              "name": "크라운해태홀딩스우",
+              "price": 8210,
+              "changeRate": 28.89,
+              "tradeAmount": 700000000,
+              "krxTradeAmount": 700000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/rise.asp"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "136540",
+              "name": "윈스테크넷",
+              "price": 23700,
+              "changeRate": 26.6,
+              "tradeAmount": 158500000000,
+              "krxTradeAmount": 158500000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/rise.asp"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "273060",
+              "name": "와이즈버즈",
+              "price": 8770,
+              "changeRate": 26.55,
+              "tradeAmount": 11400000000,
+              "krxTradeAmount": 11400000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/rise.asp"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "053800",
+              "name": "안랩",
+              "price": 308000,
+              "changeRate": 25.71,
+              "tradeAmount": 380500000000,
+              "krxTradeAmount": 380500000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/rise.asp"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "016800",
+              "name": "퍼시스",
+              "price": 29000,
+              "changeRate": 23.4,
+              "tradeAmountNote": "출처 억원 표시 0, 실제 원 단위 미확인",
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/rise.asp"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "0091L0",
+              "name": "엔키화이트햇",
+              "price": 79800,
+              "changeRate": 23.34,
+              "tradeAmount": 982700000000,
+              "krxTradeAmount": 982700000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/rise.asp"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "196700",
+              "name": "웹스",
+              "price": 1622,
+              "changeRate": 21.77,
+              "tradeAmount": 1500000000,
+              "krxTradeAmount": 1500000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/rise.asp"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "257370",
+              "name": "피엔티엠에스",
+              "price": 1685,
+              "changeRate": 20.36,
+              "tradeAmount": 2100000000,
+              "krxTradeAmount": 2100000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/rise.asp"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "122640",
+              "name": "예스티",
+              "price": 30650,
+              "changeRate": 19.49,
+              "tradeAmount": 31300000000,
+              "krxTradeAmount": 31300000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/rise.asp"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "059090",
+              "name": "미코",
+              "price": 25400,
+              "changeRate": 18.97,
+              "tradeAmount": 65400000000,
+              "krxTradeAmount": 65400000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/rise.asp"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "0147B0",
+              "name": "래블업",
+              "price": 17870,
+              "changeRate": 17.88,
+              "tradeAmount": 66600000000,
+              "krxTradeAmount": 66600000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/rise.asp"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "118000",
+              "name": "메타케어",
+              "price": 1069,
+              "changeRate": 17.86,
+              "tradeAmount": 600000000,
+              "krxTradeAmount": 600000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/rise.asp"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "170790",
+              "name": "파이오링크",
+              "price": 22750,
+              "changeRate": 16.73,
+              "tradeAmount": 14200000000,
+              "krxTradeAmount": 14200000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/rise.asp"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "101000",
+              "name": "KS인더스트리",
+              "price": 836,
+              "changeRate": 16.43,
+              "tradeAmount": 100000000,
+              "krxTradeAmount": 100000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/rise.asp"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "005930",
+              "name": "삼성전자",
+              "price": 179000,
+              "changeRate": 2.87,
+              "tradeAmount": 2965000000000,
+              "krxTradeAmount": 2965000000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "005935",
+              "name": "삼성전자우",
+              "price": 152500,
+              "changeRate": 3.67,
+              "tradeAmount": 534500000000,
+              "krxTradeAmount": 534500000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "064400",
+              "name": "LG씨엔에스",
+              "price": 98500,
+              "changeRate": 6.72,
+              "tradeAmount": 295300000000,
+              "krxTradeAmount": 295300000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "018260",
+              "name": "삼성에스디에스",
+              "price": 291500,
+              "changeRate": 6.97,
+              "tradeAmount": 207500000000,
+              "krxTradeAmount": 207500000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "263860",
+              "name": "지니언스",
+              "price": 64700,
+              "changeRate": 6.94,
+              "tradeAmount": 203900000000,
+              "krxTradeAmount": 203900000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "066570",
+              "name": "LG전자",
+              "price": 161500,
+              "changeRate": 7.81,
+              "tradeAmount": 165600000000,
+              "krxTradeAmount": 165600000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "028050",
+              "name": "삼성E&A",
+              "price": 68400,
+              "changeRate": 5.23,
+              "tradeAmount": 133300000000,
+              "krxTradeAmount": 133300000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "267260",
+              "name": "HD현대일렉트릭",
+              "price": 551000,
+              "changeRate": 4.16,
+              "tradeAmount": 128700000000,
+              "krxTradeAmount": 128700000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "025770",
+              "name": "한국정보통신",
+              "price": 11840,
+              "changeRate": 15.63,
+              "tradeAmount": 124000000000,
+              "krxTradeAmount": 124000000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "090710",
+              "name": "휴림로봇",
+              "price": 7490,
+              "changeRate": 7.31,
+              "tradeAmount": 103000000000,
+              "krxTradeAmount": 103000000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "271160",
+              "name": "하나에어로",
+              "price": 7450,
+              "changeRate": 11.36,
+              "tradeAmount": 85800000000,
+              "krxTradeAmount": 85800000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "240810",
+              "name": "원익IPS",
+              "price": 77400,
+              "changeRate": 8.71,
+              "tradeAmount": 84000000000,
+              "krxTradeAmount": 84000000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "027360",
+              "name": "아주IB투자",
+              "price": 4150,
+              "changeRate": 3.49,
+              "tradeAmount": 74000000000,
+              "krxTradeAmount": 74000000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "000810",
+              "name": "삼성화재",
+              "price": 562000,
+              "changeRate": 8.49,
+              "tradeAmount": 72400000000,
+              "krxTradeAmount": 72400000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "010120",
+              "name": "LS ELECTRIC",
+              "price": 151300,
+              "changeRate": 2.79,
+              "tradeAmount": 69600000000,
+              "krxTradeAmount": 69600000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "092870",
+              "name": "엑시콘",
+              "price": 71200,
+              "changeRate": 11.95,
+              "tradeAmount": 66000000000,
+              "krxTradeAmount": 66000000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "001450",
+              "name": "현대해상",
+              "price": 44500,
+              "changeRate": 15.14,
+              "tradeAmount": 65200000000,
+              "krxTradeAmount": 65200000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "032830",
+              "name": "삼성생명",
+              "price": 262000,
+              "changeRate": 6.72,
+              "tradeAmount": 64700000000,
+              "krxTradeAmount": 64700000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "042510",
+              "name": "라온시큐어",
+              "price": 27300,
+              "changeRate": 13.04,
+              "tradeAmount": 62000000000,
+              "krxTradeAmount": 62000000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "000270",
+              "name": "기아",
+              "price": 95200,
+              "changeRate": 0.94,
+              "tradeAmount": 57300000000,
+              "krxTradeAmount": 57300000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "294570",
+              "name": "쿠콘",
+              "price": 37100,
+              "changeRate": 6.15,
+              "tradeAmount": 55900000000,
+              "krxTradeAmount": 55900000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "028260",
+              "name": "삼성물산",
+              "price": 293000,
+              "changeRate": 4.09,
+              "tradeAmount": 54000000000,
+              "krxTradeAmount": 54000000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "232140",
+              "name": "와이씨",
+              "price": 16960,
+              "changeRate": 7.07,
+              "tradeAmount": 51800000000,
+              "krxTradeAmount": 51800000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "403870",
+              "name": "HPSP",
+              "price": 43600,
+              "changeRate": 4.18,
+              "tradeAmount": 50900000000,
+              "krxTradeAmount": 50900000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "347850",
+              "name": "디앤디파마텍",
+              "price": 37350,
+              "changeRate": 10.18,
+              "tradeAmount": 49600000000,
+              "krxTradeAmount": 49600000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            },
+            {
+              "code": "356680",
+              "name": "엑스게이트",
+              "price": 28950,
+              "changeRate": 5.27,
+              "tradeAmount": 47700000000,
+              "krxTradeAmount": 47700000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+              "sourceUrls": [
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ],
+              "sourceDate": "2026-12-17",
+              "priceSession": "DELAYED_UNVERIFIED"
+            }
+          ],
+          "themes": [
+            {
+              "id": "security",
+              "name": "정보보안",
+              "stockCodes": [
+                "136540",
+                "053800",
+                "0091L0",
+                "170790",
+                "263860",
+                "042510",
+                "356680"
+              ],
+              "stockCount": 7,
+              "tradingValueEokKRW": 18495,
+              "weightedChangeRatePct": 21.44,
+              "reason": {
+                "summary": "보안주 반등 보도; AI 해킹 우려 관련 업종 동반 강세. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.etoday.co.kr/news/view/2662004",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              },
+              "sourceUrls": [
+                "https://www.etoday.co.kr/news/view/2662004",
+                "https://www.kokstock.com/stock/rise.asp",
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ]
+            },
+            {
+              "id": "insurance",
+              "name": "보험",
+              "stockCodes": [
+                "000810",
+                "001450",
+                "032830"
+              ],
+              "stockCount": 3,
+              "tradingValueEokKRW": 2023,
+              "weightedChangeRatePct": 10.07,
+              "reason": {
+                "summary": "해약환급금준비금 제도 완화 기대 및 외국인·기관 매수세 보도. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.ajunews.com/view/20261217092704177",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              },
+              "sourceUrls": [
+                "https://www.ajunews.com/view/20261217092704177",
+                "https://www.kokstock.com/stock/rise.asp",
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ]
+            },
+            {
+              "id": "semiconductor",
+              "name": "반도체",
+              "stockCodes": [
+                "005930",
+                "005935",
+                "122640",
+                "059090",
+                "240810",
+                "092870",
+                "232140",
+                "403870"
+              ],
+              "stockCount": 8,
+              "tradingValueEokKRW": 38489,
+              "weightedChangeRatePct": 3.75,
+              "reason": {
+                "summary": "미국 반도체주 급등에 국내 반도체 업종 강세 보도. 소부장 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.viva100.com/article/20261217500174",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              },
+              "sourceUrls": [
+                "https://www.viva100.com/article/20261217500174",
+                "https://www.kokstock.com/stock/rise.asp",
+                "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0"
+              ]
+            }
+          ],
+          "individualStocks": [
+            {
+              "code": "021045",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "123840",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "122350",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "021040",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "033240",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "418620",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "005745",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "273060",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "016800",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "196700",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "257370",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "0147B0",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "118000",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "101000",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "064400",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "018260",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "066570",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "028050",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "267260",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "025770",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "090710",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "271160",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "027360",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "010120",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "000270",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "294570",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "028260",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "347850",
+              "reason": {
+                "summary": "당일 검색 순위표 수록 종목. 개별 재료 미확인. KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산.",
+                "sourceUrl": "https://www.kokstock.com/stock/amount.asp?page=1&pagesize=100&search_quant=6&search_sort=5&view_quant=0",
+                "checkedAt": "2026-12-17T06:57:03.327Z",
+                "causality": "related_fact_only"
+              }
+            }
+          ],
+          "universeSize": 46,
+          "selectedStockCodes": [
+            "021045",
+            "123840",
+            "122350",
+            "021040",
+            "033240",
+            "418620",
+            "005745",
+            "136540",
+            "273060",
+            "053800",
+            "016800",
+            "0091L0",
+            "196700",
+            "257370",
+            "122640",
+            "059090",
+            "0147B0",
+            "118000",
+            "170790",
+            "101000",
+            "005930",
+            "005935",
+            "064400",
+            "018260",
+            "263860",
+            "066570",
+            "028050",
+            "267260",
+            "025770",
+            "090710",
+            "271160",
+            "240810",
+            "027360",
+            "000810",
+            "010120",
+            "092870",
+            "001450",
+            "032830",
+            "042510",
+            "000270",
+            "294570",
+            "028260",
+            "232140",
+            "403870",
+            "347850",
+            "356680"
+          ],
+          "byTurnover": [
+            "005930",
+            "0091L0",
+            "005935",
+            "053800",
+            "064400",
+            "018260",
+            "263860",
+            "066570",
+            "136540",
+            "028050",
+            "267260",
+            "025770",
+            "090710",
+            "271160",
+            "240810",
+            "027360",
+            "000810",
+            "010120",
+            "0147B0",
+            "092870",
+            "059090",
+            "001450",
+            "032830",
+            "042510",
+            "000270",
+            "294570",
+            "028260",
+            "232140",
+            "403870",
+            "347850",
+            "356680",
+            "122640",
+            "033240",
+            "170790",
+            "273060",
+            "122350",
+            "418620",
+            "257370",
+            "196700",
+            "021040",
+            "005745",
+            "118000",
+            "123840",
+            "101000"
+          ],
+          "byChangeRate": [
+            "021045",
+            "123840",
+            "122350",
+            "021040",
+            "033240",
+            "418620",
+            "005745",
+            "136540",
+            "273060",
+            "053800",
+            "016800",
+            "0091L0",
+            "196700",
+            "257370",
+            "122640",
+            "059090",
+            "0147B0",
+            "118000",
+            "170790",
+            "101000",
+            "025770",
+            "001450",
+            "042510",
+            "092870",
+            "271160",
+            "347850",
+            "240810",
+            "000810",
+            "066570",
+            "090710",
+            "232140",
+            "018260",
+            "263860",
+            "064400",
+            "032830",
+            "294570",
+            "356680",
+            "028050",
+            "403870",
+            "267260",
+            "028260",
+            "005935",
+            "027360",
+            "005930",
+            "010120",
+            "000270"
           ],
           "unclassified": []
         }
