@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T15:58:49+09:00",
+  "updatedAt": "2026-12-18T06:56:18+09:00",
   "navigation": {
     "previous": [
       {
@@ -42,9 +42,7 @@
         "date": "2026-12-16",
         "slot": "16:00",
         "state": "published"
-      }
-    ],
-    "today": [
+      },
       {
         "date": "2026-12-17",
         "slot": "07:11",
@@ -56,7 +54,20 @@
         "state": "published"
       }
     ],
-    "next": []
+    "today": [
+      {
+        "date": "2026-12-18",
+        "slot": "07:11",
+        "state": "published"
+      }
+    ],
+    "next": [
+      {
+        "date": "2026-12-18",
+        "slot": "16:00",
+        "state": "pending"
+      }
+    ]
   },
   "days": [
     {
@@ -2782,6 +2793,135 @@
             {
               "name": "인포스탁데일리 개장체크",
               "url": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219498"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "editions": {
+        "07:11": {
+          "date": "2026-12-18",
+          "slot": "07:11",
+          "marketDate": "2026-12-17",
+          "asOf": "2026-12-18T06:56:18+09:00",
+          "publishedAt": "2026-12-18T06:56:18+09:00",
+          "content": [
+            {
+              "type": "text",
+              "title": "미국 마감 시황",
+              "value": "12월 17일 미국 정규장 마감(한국 18일 06:00). AI 관련 기술주 중심으로 주요 지수 급등. Reuters 및 AP 마감 보도 기준."
+            },
+            {
+              "type": "table",
+              "title": "주요 지수 종가",
+              "columns": [
+                "지수",
+                "종가",
+                "등락률(%)"
+              ],
+              "rows": [
+                [
+                  "다우",
+                  48973.79,
+                  2.21
+                ],
+                [
+                  "S&P 500",
+                  7196.6,
+                  3.19
+                ],
+                [
+                  "나스닥 종합",
+                  24420.18,
+                  4.14
+                ],
+                [
+                  "러셀 2000",
+                  2667.86,
+                  2.3
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "title": "업종 및 시장 재료",
+              "value": "정보기술 업종이 상승을 주도했다. 엔비디아는 약 한 달 만에 가장 큰 일간 상승률을 기록했고 마이크론은 실적 발표를 앞두고 상승했다. 모더나는 암 백신 임상 긍정 결과로 상승했다. 개별 종목 확정 등락률 및 전체 거래대금 순위는 미확보."
+            },
+            {
+              "type": "text",
+              "title": "관련 한국 종목",
+              "value": "당일 재료와 국내 개별 기업의 구체적 사업 연결 근거를 신규 확보하지 못해 선정 종목 없음."
+            },
+            {
+              "type": "text",
+              "title": "G7 정상 및 빅테크 수장 발언",
+              "value": "당일 신규 중요 개인 발언 미확인."
+            },
+            {
+              "type": "link",
+              "label": "AP 지수 마감",
+              "url": "https://apnews.com/article/b2472dc7c7411c261a8b7c7834f58d33"
+            },
+            {
+              "type": "link",
+              "label": "Reuters 미국 증시 마감",
+              "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/"
+            }
+          ],
+          "display": {
+            "headline": "미국 시황",
+            "observedAt": "2026-12-18T06:56:18+09:00",
+            "badges": [
+              "최근 미국 정규장: 2026-12-17"
+            ],
+            "sections": [
+              {
+                "id": "content-0",
+                "title": "미국 마감 시황",
+                "kind": "text",
+                "text": "12월 17일 미국 정규장 마감(한국 18일 06:00). AI 관련 기술주 중심으로 주요 지수 급등. Reuters 및 AP 마감 보도 기준."
+              },
+              {
+                "id": "content-1",
+                "title": "주요 지수 종가",
+                "kind": "bullets",
+                "items": [
+                  "지수: 다우 | 종가: 48973.79 | 등락률(%): 2.21",
+                  "지수: S&P 500 | 종가: 7196.6 | 등락률(%): 3.19",
+                  "지수: 나스닥 종합 | 종가: 24420.18 | 등락률(%): 4.14",
+                  "지수: 러셀 2000 | 종가: 2667.86 | 등락률(%): 2.3"
+                ]
+              },
+              {
+                "id": "content-2",
+                "title": "업종 및 시장 재료",
+                "kind": "text",
+                "text": "정보기술 업종이 상승을 주도했다. 엔비디아는 약 한 달 만에 가장 큰 일간 상승률을 기록했고 마이크론은 실적 발표를 앞두고 상승했다. 모더나는 암 백신 임상 긍정 결과로 상승했다. 개별 종목 확정 등락률 및 전체 거래대금 순위는 미확보."
+              },
+              {
+                "id": "content-3",
+                "title": "관련 한국 종목",
+                "kind": "text",
+                "text": "당일 재료와 국내 개별 기업의 구체적 사업 연결 근거를 신규 확보하지 못해 선정 종목 없음."
+              },
+              {
+                "id": "content-4",
+                "title": "G7 정상 및 빅테크 수장 발언",
+                "kind": "text",
+                "text": "당일 신규 중요 개인 발언 미확인."
+              }
+            ]
+          },
+          "sources": [
+            {
+              "name": "AP 지수 마감",
+              "url": "https://apnews.com/article/b2472dc7c7411c261a8b7c7834f58d33"
+            },
+            {
+              "name": "Reuters 미국 증시 마감",
+              "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/"
             }
           ]
         }
