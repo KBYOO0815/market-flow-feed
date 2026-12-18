@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T06:56:18+09:00",
+  "updatedAt": "2026-12-18T16:00:20+09:00",
   "navigation": {
     "previous": [
       {
@@ -59,15 +59,14 @@
         "date": "2026-12-18",
         "slot": "07:11",
         "state": "published"
-      }
-    ],
-    "next": [
+      },
       {
         "date": "2026-12-18",
         "slot": "16:00",
-        "state": "pending"
+        "state": "published"
       }
-    ]
+    ],
+    "next": []
   },
   "days": [
     {
@@ -2922,6 +2921,135 @@
             {
               "name": "Reuters 미국 증시 마감",
               "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/"
+            }
+          ]
+        },
+        "16:00": {
+          "date": "2026-12-18",
+          "slot": "16:00",
+          "marketDate": "2026-12-18",
+          "asOf": "2026-12-18T15:55:00+09:00",
+          "publishedAt": "2026-12-18T16:00:20+09:00",
+          "content": [
+            {
+              "type": "text",
+              "title": "마감 요약",
+              "value": "미국 반도체주 급등에도 외국인 매도로 코스피는 약보합, 코스닥은 상승 마감했다. 머니투데이 15:55 마감 보도 기준."
+            },
+            {
+              "type": "metric",
+              "label": "코스피",
+              "value": 5150.48,
+              "changePct": -0.06
+            },
+            {
+              "type": "metric",
+              "label": "코스닥",
+              "value": 746.92,
+              "changePct": 0.47
+            },
+            {
+              "type": "table",
+              "title": "마감 수급 (억원)",
+              "columns": [
+                "시장",
+                "외국인",
+                "기관",
+                "개인"
+              ],
+              "rows": [
+                [
+                  "코스피",
+                  -9135,
+                  7524,
+                  626
+                ],
+                [
+                  "코스닥",
+                  745,
+                  1068,
+                  -1449
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "title": "업종",
+              "value": "코스피 운송장비·부품과 건설은 2%대 상승, 전기·가스는 4%대 하락. 코스닥 제약·일반서비스는 2%대 상승, 통신은 2%대 하락."
+            },
+            {
+              "type": "text",
+              "title": "시장 재료",
+              "value": "미국 AI 반도체 투자 기대에도 국내 외국인 매도 부담 지속. 원·달러 환율은 15:30 기준 1338.1원으로 6.7원 하락."
+            },
+            {
+              "type": "link",
+              "label": "머니투데이 마감 시황",
+              "url": "https://www.mt.co.kr/stock/2026/12/18/2026121815493550634"
+            }
+          ],
+          "display": {
+            "headline": "한국 시황",
+            "observedAt": "2026-12-18T15:55:00+09:00",
+            "badges": [],
+            "sections": [
+              {
+                "id": "content-0",
+                "title": "마감 요약",
+                "kind": "text",
+                "text": "미국 반도체주 급등에도 외국인 매도로 코스피는 약보합, 코스닥은 상승 마감했다. 머니투데이 15:55 마감 보도 기준."
+              },
+              {
+                "id": "content-1",
+                "title": "",
+                "kind": "metrics",
+                "items": [
+                  {
+                    "label": "코스피",
+                    "value": 5150.48,
+                    "changePct": -0.06
+                  }
+                ]
+              },
+              {
+                "id": "content-2",
+                "title": "",
+                "kind": "metrics",
+                "items": [
+                  {
+                    "label": "코스닥",
+                    "value": 746.92,
+                    "changePct": 0.47
+                  }
+                ]
+              },
+              {
+                "id": "content-3",
+                "title": "마감 수급 (억원)",
+                "kind": "bullets",
+                "items": [
+                  "시장: 코스피 | 외국인: -9135 | 기관: 7524 | 개인: 626",
+                  "시장: 코스닥 | 외국인: 745 | 기관: 1068 | 개인: -1449"
+                ]
+              },
+              {
+                "id": "content-4",
+                "title": "업종",
+                "kind": "text",
+                "text": "코스피 운송장비·부품과 건설은 2%대 상승, 전기·가스는 4%대 하락. 코스닥 제약·일반서비스는 2%대 상승, 통신은 2%대 하락."
+              },
+              {
+                "id": "content-5",
+                "title": "시장 재료",
+                "kind": "text",
+                "text": "미국 AI 반도체 투자 기대에도 국내 외국인 매도 부담 지속. 원·달러 환율은 15:30 기준 1338.1원으로 6.7원 하락."
+              }
+            ]
+          },
+          "sources": [
+            {
+              "name": "머니투데이 마감 시황",
+              "url": "https://www.mt.co.kr/stock/2026/12/18/2026121815493550634"
             }
           ]
         }
