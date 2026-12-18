@@ -1,13 +1,8 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-17T06:57:03.327Z",
+  "updatedAt": "2026-12-18T07:16:17.079Z",
   "navigation": {
     "previous": [
-      {
-        "date": "2026-12-14",
-        "slot": "16:00",
-        "state": "published"
-      },
       {
         "date": "2026-12-15",
         "slot": "16:00",
@@ -17,14 +12,19 @@
         "date": "2026-12-16",
         "slot": "16:00",
         "state": "published"
+      },
+      {
+        "date": "2026-12-17",
+        "slot": "16:00",
+        "state": "published"
       }
     ],
     "today": [
       {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "slot": "16:00",
         "state": "published",
-        "reason": "KRX 10분 지연 표기 검색 표본 / 전체 순위 미확정 / 마감 확정 여부 미검증. 거래대금 억원 표시값 환산."
+        "reason": "검색 기반·사용자 검토 필요"
       }
     ],
     "next": []
@@ -4051,6 +4051,996 @@
             "000270"
           ],
           "unclassified": []
+        }
+      }
+    },
+    "2026-12-18": {
+      "date": "2026-12-18",
+      "editions": {
+        "16:00": {
+          "schemaVersion": 3,
+          "date": "2026-12-18",
+          "slot": "16:00",
+          "asOf": "2026-12-18T07:16:17.079Z",
+          "publishedAt": "2026-12-18T07:16:17.079Z",
+          "releaseAt": "2026-12-18T07:16:17.079Z",
+          "turnoverBasis": "KRX",
+          "priceSession": "SOURCE_SNAPSHOT_UNVERIFIED",
+          "verificationStatus": "web_search_unverified_user_review",
+          "publicationMethod": "recovery_web_search_unverified",
+          "dataSource": "콕스톡 2026-12-18 상승종목 및 거래대금 상위 표 (10분 지연)",
+          "sourceUrls": [
+            "https://www.kokstock.com/stock/rise.asp",
+            "https://www.kokstock.com/stock/amount.asp",
+            "https://kospimap.com/movers/2026-12-18/1230"
+          ],
+          "analysis": {
+            "marketSummary": "2026-12-18 콕스톡 당일 상승률·거래대금 각 20개 표본. 10분 지연 표시, 정확한 시세 기준시각 및 마감 확정 여부 미확인. 검색 기반·사용자 검토 필요. 다비오 +180%는 출처 표시값이며 일반 종목과 비교 주의, 기준가격 별도 미확인. 거래대금 억원 표시값을 원으로 환산.",
+            "themes": [
+              {
+                "name": "정보보안",
+                "reason": "금융권 정보 유출 관련 보안주 강세 보도. 공통 재료의 인과관계는 미확정.",
+                "stocks": [
+                  {
+                    "code": "0015S0",
+                    "name": "페스카로",
+                    "changeRate": 29.93,
+                    "tradingValueEokKRW": 466
+                  },
+                  {
+                    "code": "032190",
+                    "name": "다우데이타",
+                    "changeRate": 29.85,
+                    "tradingValueEokKRW": 731
+                  }
+                ],
+                "sources": [
+                  "https://kospimap.com/movers/2026-12-18/1230"
+                ],
+                "tradingValueEokKRW": 1197,
+                "weightedChangeRatePct": 29.88,
+                "coverage": "검색 표본"
+              },
+              {
+                "name": "광통신·네트워크",
+                "reason": "사업 영역 기준 잠정 분류. 당일 공통 촉매 미확인.",
+                "stocks": [
+                  {
+                    "code": "115440",
+                    "name": "우리넷",
+                    "changeRate": 22.18,
+                    "tradingValueEokKRW": 950
+                  },
+                  {
+                    "code": "056360",
+                    "name": "코위버",
+                    "changeRate": 20.97,
+                    "tradingValueEokKRW": 274
+                  },
+                  {
+                    "code": "062970",
+                    "name": "한국첨단소재",
+                    "changeRate": 16.03,
+                    "tradingValueEokKRW": 464
+                  }
+                ],
+                "sources": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ],
+                "tradingValueEokKRW": 1688,
+                "weightedChangeRatePct": 20.29,
+                "coverage": "검색 표본"
+              },
+              {
+                "name": "바이오·진단",
+                "reason": "바이오·진단 관련 사업 기준 분류. 공통 재료 미확인.",
+                "stocks": [
+                  {
+                    "code": "498150",
+                    "name": "엠비디",
+                    "changeRate": 30,
+                    "tradingValueEokKRW": 89
+                  },
+                  {
+                    "code": "461030",
+                    "name": "아이엠비디엑스",
+                    "changeRate": 29.86,
+                    "tradingValueEokKRW": 12
+                  },
+                  {
+                    "code": "389030",
+                    "name": "지니너스",
+                    "changeRate": 16.19,
+                    "tradingValueEokKRW": 42
+                  },
+                  {
+                    "code": "464280",
+                    "name": "티디에스팜",
+                    "changeRate": 15.21,
+                    "tradingValueEokKRW": 5
+                  },
+                  {
+                    "code": "456160",
+                    "name": "지투지바이오",
+                    "changeRate": 14.99,
+                    "tradingValueEokKRW": 427
+                  },
+                  {
+                    "code": "397030",
+                    "name": "에이프릴바이오",
+                    "changeRate": 14.41,
+                    "tradingValueEokKRW": 142
+                  }
+                ],
+                "sources": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ],
+                "tradingValueEokKRW": 717,
+                "weightedChangeRatePct": 17.06,
+                "coverage": "검색 표본"
+              },
+              {
+                "name": "자동차",
+                "reason": "거래대금 상위 자동차 관련 종목 동반 상승. 공통 재료 미확인.",
+                "stocks": [
+                  {
+                    "code": "012330",
+                    "name": "현대모비스",
+                    "changeRate": 5.64,
+                    "tradingValueEokKRW": 3165
+                  },
+                  {
+                    "code": "005380",
+                    "name": "현대차",
+                    "changeRate": 2.83,
+                    "tradingValueEokKRW": 1727
+                  }
+                ],
+                "sources": [
+                  "https://www.kokstock.com/stock/amount.asp"
+                ],
+                "tradingValueEokKRW": 4892,
+                "weightedChangeRatePct": 4.65,
+                "coverage": "검색 표본"
+              }
+            ],
+            "individualStocks": [
+              {
+                "code": "0012G0",
+                "name": "다비오",
+                "changeRate": 180,
+                "tradingValueEokKRW": 16268,
+                "reason": "상승률 상위 검색 종목. 개별 재료 미확인.",
+                "sources": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ]
+              },
+              {
+                "code": "371950",
+                "name": "풍원정밀",
+                "changeRate": 29.9,
+                "tradingValueEokKRW": 37,
+                "reason": "상승률 상위 검색 종목. 개별 재료 미확인.",
+                "sources": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ]
+              },
+              {
+                "code": "021045",
+                "name": "대호특수강우",
+                "changeRate": 29.88,
+                "tradingValueEokKRW": 5,
+                "reason": "상승률 상위 검색 종목. 개별 재료 미확인.",
+                "sources": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ]
+              },
+              {
+                "code": "046120",
+                "name": "오르비텍",
+                "changeRate": 28.46,
+                "tradingValueEokKRW": 200,
+                "reason": "상승률 상위 검색 종목. 개별 재료 미확인.",
+                "sources": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ]
+              },
+              {
+                "code": "000157",
+                "name": "두산2우B",
+                "changeRate": 23.01,
+                "tradingValueEokKRW": 29,
+                "reason": "상승률 상위 검색 종목. 개별 재료 미확인.",
+                "sources": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ]
+              },
+              {
+                "code": "009240",
+                "name": "한샘",
+                "changeRate": 21.89,
+                "tradingValueEokKRW": 83,
+                "reason": "상승률 상위 검색 종목. 개별 재료 미확인.",
+                "sources": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ]
+              },
+              {
+                "code": "012210",
+                "name": "삼미금속",
+                "changeRate": 17.38,
+                "tradingValueEokKRW": 581,
+                "reason": "상승률 상위 검색 종목. 개별 재료 미확인.",
+                "sources": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ]
+              },
+              {
+                "code": "493410",
+                "name": "넥스아이",
+                "changeRate": 16.74,
+                "tradingValueEokKRW": 726,
+                "reason": "상승률 상위 검색 종목. 개별 재료 미확인.",
+                "sources": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ]
+              },
+              {
+                "code": "051780",
+                "name": "큐로홀딩스",
+                "changeRate": 16.52,
+                "tradingValueEokKRW": 6,
+                "reason": "상승률 상위 검색 종목. 개별 재료 미확인.",
+                "sources": [
+                  "https://www.kokstock.com/stock/rise.asp"
+                ]
+              }
+            ],
+            "outlook": "2026-12-18 콕스톡 당일 상승률·거래대금 각 20개 표본. 10분 지연 표시, 정확한 시세 기준시각 및 마감 확정 여부 미확인. 검색 기반·사용자 검토 필요. 다비오 +180%는 출처 표시값이며 일반 종목과 비교 주의, 기준가격 별도 미확인. 거래대금 억원 표시값을 원으로 환산."
+          },
+          "stocks": [
+            {
+              "code": "0012G0",
+              "name": "다비오",
+              "changeRate": 180,
+              "tradeAmount": 1626800000000,
+              "krxTradeAmount": 1626800000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "498150",
+              "name": "엠비디",
+              "changeRate": 30,
+              "tradeAmount": 8900000000,
+              "krxTradeAmount": 8900000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "0015S0",
+              "name": "페스카로",
+              "changeRate": 29.93,
+              "tradeAmount": 46600000000,
+              "krxTradeAmount": 46600000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "371950",
+              "name": "풍원정밀",
+              "changeRate": 29.9,
+              "tradeAmount": 3700000000,
+              "krxTradeAmount": 3700000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "021045",
+              "name": "대호특수강우",
+              "changeRate": 29.88,
+              "tradeAmount": 500000000,
+              "krxTradeAmount": 500000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "461030",
+              "name": "아이엠비디엑스",
+              "changeRate": 29.86,
+              "tradeAmount": 1200000000,
+              "krxTradeAmount": 1200000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "032190",
+              "name": "다우데이타",
+              "changeRate": 29.85,
+              "tradeAmount": 73100000000,
+              "krxTradeAmount": 73100000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "046120",
+              "name": "오르비텍",
+              "changeRate": 28.46,
+              "tradeAmount": 20000000000,
+              "krxTradeAmount": 20000000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "000157",
+              "name": "두산2우B",
+              "changeRate": 23.01,
+              "tradeAmount": 2900000000,
+              "krxTradeAmount": 2900000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "115440",
+              "name": "우리넷",
+              "changeRate": 22.18,
+              "tradeAmount": 95000000000,
+              "krxTradeAmount": 95000000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "009240",
+              "name": "한샘",
+              "changeRate": 21.89,
+              "tradeAmount": 8300000000,
+              "krxTradeAmount": 8300000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "056360",
+              "name": "코위버",
+              "changeRate": 20.97,
+              "tradeAmount": 27400000000,
+              "krxTradeAmount": 27400000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "012210",
+              "name": "삼미금속",
+              "changeRate": 17.38,
+              "tradeAmount": 58100000000,
+              "krxTradeAmount": 58100000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "493410",
+              "name": "넥스아이",
+              "changeRate": 16.74,
+              "tradeAmount": 72600000000,
+              "krxTradeAmount": 72600000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "051780",
+              "name": "큐로홀딩스",
+              "changeRate": 16.52,
+              "tradeAmount": 600000000,
+              "krxTradeAmount": 600000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "389030",
+              "name": "지니너스",
+              "changeRate": 16.19,
+              "tradeAmount": 4200000000,
+              "krxTradeAmount": 4200000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "062970",
+              "name": "한국첨단소재",
+              "changeRate": 16.03,
+              "tradeAmount": 46400000000,
+              "krxTradeAmount": 46400000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "464280",
+              "name": "티디에스팜",
+              "changeRate": 15.21,
+              "tradeAmount": 500000000,
+              "krxTradeAmount": 500000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "456160",
+              "name": "지투지바이오",
+              "changeRate": 14.99,
+              "tradeAmount": 42700000000,
+              "krxTradeAmount": 42700000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "397030",
+              "name": "에이프릴바이오",
+              "changeRate": 14.41,
+              "tradeAmount": 14200000000,
+              "krxTradeAmount": 14200000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/rise.asp"
+            },
+            {
+              "code": "000660",
+              "name": "SK하이닉스",
+              "changeRate": 0.08,
+              "tradeAmount": 3661500000000,
+              "krxTradeAmount": 3661500000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp"
+            },
+            {
+              "code": "005935",
+              "name": "삼성전자우",
+              "changeRate": 0,
+              "tradeAmount": 646800000000,
+              "krxTradeAmount": 646800000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp"
+            },
+            {
+              "code": "009150",
+              "name": "삼성전기",
+              "changeRate": 0.1,
+              "tradeAmount": 584600000000,
+              "krxTradeAmount": 584600000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp"
+            },
+            {
+              "code": "012330",
+              "name": "현대모비스",
+              "changeRate": 5.64,
+              "tradeAmount": 316500000000,
+              "krxTradeAmount": 316500000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp"
+            },
+            {
+              "code": "028050",
+              "name": "삼성E&A",
+              "changeRate": 4.97,
+              "tradeAmount": 217400000000,
+              "krxTradeAmount": 217400000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp"
+            },
+            {
+              "code": "086790",
+              "name": "하나금융지주",
+              "changeRate": 2.53,
+              "tradeAmount": 190800000000,
+              "krxTradeAmount": 190800000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp"
+            },
+            {
+              "code": "035420",
+              "name": "NAVER",
+              "changeRate": 1.14,
+              "tradeAmount": 189400000000,
+              "krxTradeAmount": 189400000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp"
+            },
+            {
+              "code": "034020",
+              "name": "두산에너빌리티",
+              "changeRate": 3.28,
+              "tradeAmount": 174800000000,
+              "krxTradeAmount": 174800000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp"
+            },
+            {
+              "code": "005380",
+              "name": "현대차",
+              "changeRate": 2.83,
+              "tradeAmount": 172700000000,
+              "krxTradeAmount": 172700000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp"
+            },
+            {
+              "code": "012450",
+              "name": "한화에어로스페이스",
+              "changeRate": 1.1,
+              "tradeAmount": 146200000000,
+              "krxTradeAmount": 146200000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp"
+            },
+            {
+              "code": "105560",
+              "name": "KB금융",
+              "changeRate": 0.15,
+              "tradeAmount": 144500000000,
+              "krxTradeAmount": 144500000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp"
+            },
+            {
+              "code": "068270",
+              "name": "셀트리온",
+              "changeRate": 0.94,
+              "tradeAmount": 143400000000,
+              "krxTradeAmount": 143400000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp"
+            },
+            {
+              "code": "277810",
+              "name": "레인보우로보틱스",
+              "changeRate": 4.53,
+              "tradeAmount": 137400000000,
+              "krxTradeAmount": 137400000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp"
+            },
+            {
+              "code": "010120",
+              "name": "LS ELECTRIC",
+              "changeRate": 2.38,
+              "tradeAmount": 132100000000,
+              "krxTradeAmount": 132100000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp"
+            },
+            {
+              "code": "017670",
+              "name": "SK텔레콤",
+              "changeRate": 0.83,
+              "tradeAmount": 129500000000,
+              "krxTradeAmount": 129500000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp"
+            },
+            {
+              "code": "329180",
+              "name": "HD현대중공업",
+              "changeRate": 6.18,
+              "tradeAmount": 127600000000,
+              "krxTradeAmount": 127600000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp"
+            },
+            {
+              "code": "207940",
+              "name": "삼성바이오로직스",
+              "changeRate": 1.99,
+              "tradeAmount": 127600000000,
+              "krxTradeAmount": 127600000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp"
+            },
+            {
+              "code": "034730",
+              "name": "SK",
+              "changeRate": 5.18,
+              "tradeAmount": 113700000000,
+              "krxTradeAmount": 113700000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp"
+            },
+            {
+              "code": "047050",
+              "name": "포스코인터내셔널",
+              "changeRate": 0.5,
+              "tradeAmount": 105500000000,
+              "krxTradeAmount": 105500000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp"
+            },
+            {
+              "code": "373220",
+              "name": "LG에너지솔루션",
+              "changeRate": 1.67,
+              "tradeAmount": 98100000000,
+              "krxTradeAmount": 98100000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://www.kokstock.com/stock/amount.asp"
+            }
+          ],
+          "themes": [
+            {
+              "id": "security",
+              "name": "정보보안",
+              "stockCodes": [
+                "0015S0",
+                "032190"
+              ],
+              "reason": {
+                "summary": "금융권 정보 유출 관련 보안주 강세 보도. 공통 재료의 인과관계는 미확정.",
+                "sourceUrl": "https://kospimap.com/movers/2026-12-18/1230",
+                "checkedAt": "2026-12-18T07:16:17.079Z",
+                "causality": "related_fact_only"
+              },
+              "tradingValueEokKRW": 1197,
+              "weightedChangeRatePct": 29.88
+            },
+            {
+              "id": "optical",
+              "name": "광통신·네트워크",
+              "stockCodes": [
+                "115440",
+                "056360",
+                "062970"
+              ],
+              "reason": {
+                "summary": "사업 영역 기준 잠정 분류. 당일 공통 촉매 미확인.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-18T07:16:17.079Z",
+                "causality": "related_fact_only"
+              },
+              "tradingValueEokKRW": 1688,
+              "weightedChangeRatePct": 20.29
+            },
+            {
+              "id": "bio",
+              "name": "바이오·진단",
+              "stockCodes": [
+                "498150",
+                "461030",
+                "389030",
+                "464280",
+                "456160",
+                "397030"
+              ],
+              "reason": {
+                "summary": "바이오·진단 관련 사업 기준 분류. 공통 재료 미확인.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-18T07:16:17.079Z",
+                "causality": "related_fact_only"
+              },
+              "tradingValueEokKRW": 717,
+              "weightedChangeRatePct": 17.06
+            },
+            {
+              "id": "auto",
+              "name": "자동차",
+              "stockCodes": [
+                "012330",
+                "005380"
+              ],
+              "reason": {
+                "summary": "거래대금 상위 자동차 관련 종목 동반 상승. 공통 재료 미확인.",
+                "sourceUrl": "https://www.kokstock.com/stock/amount.asp",
+                "checkedAt": "2026-12-18T07:16:17.079Z",
+                "causality": "related_fact_only"
+              },
+              "tradingValueEokKRW": 4892,
+              "weightedChangeRatePct": 4.65
+            }
+          ],
+          "individualStocks": [
+            {
+              "code": "0012G0",
+              "reason": {
+                "summary": "상승률 상위 검색 종목. 개별 재료 미확인.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-18T07:16:17.079Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "371950",
+              "reason": {
+                "summary": "상승률 상위 검색 종목. 개별 재료 미확인.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-18T07:16:17.079Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "021045",
+              "reason": {
+                "summary": "상승률 상위 검색 종목. 개별 재료 미확인.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-18T07:16:17.079Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "046120",
+              "reason": {
+                "summary": "상승률 상위 검색 종목. 개별 재료 미확인.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-18T07:16:17.079Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "000157",
+              "reason": {
+                "summary": "상승률 상위 검색 종목. 개별 재료 미확인.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-18T07:16:17.079Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "009240",
+              "reason": {
+                "summary": "상승률 상위 검색 종목. 개별 재료 미확인.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-18T07:16:17.079Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "012210",
+              "reason": {
+                "summary": "상승률 상위 검색 종목. 개별 재료 미확인.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-18T07:16:17.079Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "493410",
+              "reason": {
+                "summary": "상승률 상위 검색 종목. 개별 재료 미확인.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-18T07:16:17.079Z",
+                "causality": "related_fact_only"
+              }
+            },
+            {
+              "code": "051780",
+              "reason": {
+                "summary": "상승률 상위 검색 종목. 개별 재료 미확인.",
+                "sourceUrl": "https://www.kokstock.com/stock/rise.asp",
+                "checkedAt": "2026-12-18T07:16:17.079Z",
+                "causality": "related_fact_only"
+              }
+            }
+          ],
+          "universeSize": 40,
+          "selectedStockCodes": [
+            "0012G0",
+            "498150",
+            "0015S0",
+            "371950",
+            "021045",
+            "461030",
+            "032190",
+            "046120",
+            "000157",
+            "115440",
+            "009240",
+            "056360",
+            "012210",
+            "493410",
+            "051780",
+            "389030",
+            "062970",
+            "464280",
+            "456160",
+            "397030",
+            "000660",
+            "005935",
+            "009150",
+            "012330",
+            "028050",
+            "086790",
+            "035420",
+            "034020",
+            "005380",
+            "012450",
+            "105560",
+            "068270",
+            "277810",
+            "010120",
+            "017670",
+            "329180",
+            "207940",
+            "034730",
+            "047050",
+            "373220"
+          ],
+          "byTurnover": [
+            "000660",
+            "0012G0",
+            "005935",
+            "009150",
+            "012330",
+            "028050",
+            "086790",
+            "035420",
+            "034020",
+            "005380",
+            "012450",
+            "105560",
+            "068270",
+            "277810",
+            "010120",
+            "017670",
+            "329180",
+            "207940",
+            "034730",
+            "047050",
+            "373220",
+            "115440",
+            "032190",
+            "493410",
+            "012210",
+            "0015S0",
+            "062970",
+            "456160",
+            "056360",
+            "046120",
+            "397030",
+            "498150",
+            "009240",
+            "389030",
+            "371950",
+            "000157",
+            "461030",
+            "051780",
+            "021045",
+            "464280"
+          ],
+          "byChangeRate": [
+            "0012G0",
+            "498150",
+            "0015S0",
+            "371950",
+            "021045",
+            "461030",
+            "032190",
+            "046120",
+            "000157",
+            "115440",
+            "009240",
+            "056360",
+            "012210",
+            "493410",
+            "051780",
+            "389030",
+            "062970",
+            "464280",
+            "456160",
+            "397030",
+            "329180",
+            "012330",
+            "034730",
+            "028050",
+            "277810",
+            "034020",
+            "005380",
+            "086790",
+            "010120",
+            "207940",
+            "373220",
+            "035420",
+            "012450",
+            "068270",
+            "017670",
+            "047050",
+            "105560",
+            "009150",
+            "000660",
+            "005935"
+          ],
+          "unclassified": [
+            "000660",
+            "005935",
+            "009150",
+            "028050",
+            "086790",
+            "035420",
+            "034020",
+            "012450",
+            "105560",
+            "068270",
+            "277810",
+            "010120",
+            "017670",
+            "329180",
+            "207940",
+            "034730",
+            "047050",
+            "373220"
+          ]
         }
       }
     }
