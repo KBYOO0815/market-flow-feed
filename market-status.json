@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T16:00:20+09:00",
+  "updatedAt": "2026-12-19T06:52:45+09:00",
   "navigation": {
     "previous": [
       {
@@ -52,9 +52,7 @@
         "date": "2026-12-17",
         "slot": "16:00",
         "state": "published"
-      }
-    ],
-    "today": [
+      },
       {
         "date": "2026-12-18",
         "slot": "07:11",
@@ -63,6 +61,13 @@
       {
         "date": "2026-12-18",
         "slot": "16:00",
+        "state": "published"
+      }
+    ],
+    "today": [
+      {
+        "date": "2026-12-19",
+        "slot": "07:11",
         "state": "published"
       }
     ],
@@ -3050,6 +3055,144 @@
             {
               "name": "머니투데이 마감 시황",
               "url": "https://www.mt.co.kr/stock/2026/12/18/2026121815493550634"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "editions": {
+        "07:11": {
+          "date": "2026-12-19",
+          "slot": "07:11",
+          "marketDate": "2026-12-18",
+          "asOf": "2026-12-19T06:00:00+09:00",
+          "publishedAt": "2026-12-19T06:52:45+09:00",
+          "content": [
+            {
+              "type": "text",
+              "title": "미국 마감 시황",
+              "value": "12월 18일 미국 정규장 마감(한국 19일 06:00). 주요 지수 3거래일 연속 상승. 소비 관련 대형주 강세와 소비심리 개선에도 메모리 반도체는 약세."
+            },
+            {
+              "type": "table",
+              "title": "주요 지수 종가",
+              "columns": [
+                "지수",
+                "종가",
+                "등락률(%)"
+              ],
+              "rows": [
+                [
+                  "다우",
+                  49574.63,
+                  1.23
+                ],
+                [
+                  "S&P 500",
+                  7301.33,
+                  1.46
+                ],
+                [
+                  "나스닥 종합",
+                  24888.18,
+                  1.92
+                ],
+                [
+                  "러셀 2000",
+                  2687.17,
+                  0.7
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "title": "업종 및 시장 재료",
+              "value": "경기소비재 강세, 사이버보안·크루즈주 상승. 마이크론은 실적 예상 상회에도 수출규제와 중국 수요, 데이터센터 규제 부담을 제시해 6.2% 하락(WSJ 마감 보도). 나이키는 매출 부진으로 하락, 레딧은 구글 AI 데이터 계약 연장으로 상승. 일본은행 금리 1.5%로 인상. 전체 업종 종가 및 거래대금 순위 미확보."
+            },
+            {
+              "type": "text",
+              "title": "관련 한국 종목",
+              "value": "삼성전자·SK하이닉스는 메모리 경쟁사로 마이크론 수요 전망 및 수출규제의 간접 영향 가능성이 있으나 개별 실적 효과 및 주가 방향은 미확인. 신규 공급망 근거는 미확보."
+            },
+            {
+              "type": "text",
+              "title": "G7 정상 및 빅테크 수장 발언",
+              "value": "당일 신규 중요 개인 발언 미확인."
+            },
+            {
+              "type": "link",
+              "label": "AP 마감",
+              "url": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac"
+            },
+            {
+              "type": "link",
+              "label": "WSJ 마감",
+              "url": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b"
+            },
+            {
+              "type": "link",
+              "label": "Reuters 시장 동향",
+              "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
+            }
+          ],
+          "display": {
+            "headline": "미국 시황",
+            "observedAt": "2026-12-19T06:00:00+09:00",
+            "badges": [
+              "최근 미국 정규장: 2026-12-18"
+            ],
+            "sections": [
+              {
+                "id": "content-0",
+                "title": "미국 마감 시황",
+                "kind": "text",
+                "text": "12월 18일 미국 정규장 마감(한국 19일 06:00). 주요 지수 3거래일 연속 상승. 소비 관련 대형주 강세와 소비심리 개선에도 메모리 반도체는 약세."
+              },
+              {
+                "id": "content-1",
+                "title": "주요 지수 종가",
+                "kind": "bullets",
+                "items": [
+                  "지수: 다우 | 종가: 49574.63 | 등락률(%): 1.23",
+                  "지수: S&P 500 | 종가: 7301.33 | 등락률(%): 1.46",
+                  "지수: 나스닥 종합 | 종가: 24888.18 | 등락률(%): 1.92",
+                  "지수: 러셀 2000 | 종가: 2687.17 | 등락률(%): 0.7"
+                ]
+              },
+              {
+                "id": "content-2",
+                "title": "업종 및 시장 재료",
+                "kind": "text",
+                "text": "경기소비재 강세, 사이버보안·크루즈주 상승. 마이크론은 실적 예상 상회에도 수출규제와 중국 수요, 데이터센터 규제 부담을 제시해 6.2% 하락(WSJ 마감 보도). 나이키는 매출 부진으로 하락, 레딧은 구글 AI 데이터 계약 연장으로 상승. 일본은행 금리 1.5%로 인상. 전체 업종 종가 및 거래대금 순위 미확보."
+              },
+              {
+                "id": "content-3",
+                "title": "관련 한국 종목",
+                "kind": "text",
+                "text": "삼성전자·SK하이닉스는 메모리 경쟁사로 마이크론 수요 전망 및 수출규제의 간접 영향 가능성이 있으나 개별 실적 효과 및 주가 방향은 미확인. 신규 공급망 근거는 미확보."
+              },
+              {
+                "id": "content-4",
+                "title": "G7 정상 및 빅테크 수장 발언",
+                "kind": "text",
+                "text": "당일 신규 중요 개인 발언 미확인."
+              }
+            ]
+          },
+          "sources": [
+            {
+              "name": "AP 마감",
+              "url": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac"
+            },
+            {
+              "name": "WSJ 마감",
+              "url": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b"
+            },
+            {
+              "name": "Reuters 시장 동향",
+              "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
             }
           ]
         }
