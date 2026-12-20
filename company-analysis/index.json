@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-21",
   "companies": [
     {
       "code": "028300",
@@ -19,6 +19,12 @@
       "name": "코나아이",
       "updatedAt": "2026-12-16",
       "path": "company-analysis/052400.json"
+    },
+    {
+      "code": "457190",
+      "name": "이수스페셜티케미컬",
+      "updatedAt": "2026-12-21",
+      "path": "company-analysis/457190.json"
     },
     {
       "code": "053580",

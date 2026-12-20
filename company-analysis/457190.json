@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "company": {
+    "code": "457190",
+    "name": "이수스페셜티케미컬"
+  },
+  "asOf": "2026-09-30",
+  "publishedAt": "2026-12-21",
+  "sourceBasis": "DART 연결 기준. 분기 단독 실적과 분기말 재고 취득원가. 현금흐름은 누적 차감, 전년 비교 수치 적용.",
+  "summary": {
+    "label": "영업적자 전환·현금 유출 지속",
+    "text": "2026년 3분기 매출은 전 분기보다 14.8% 감소했고 영업손실은 44.9억원이었다. 영업현금흐름은 82.2억원에서 -139.8억원으로 전환했다. 유형자산 취득액은 73.9억원으로 줄었지만 잉여현금흐름은 -213.7억원으로 5분기 연속 적자였다."
+  },
+  "sections": [
+    {
+      "id": "revenue",
+      "title": "매출",
+      "type": "lineChart",
+      "unit": "억원",
+      "note": "공시상 매출 구분 기준",
+      "series": [
+        {
+          "name": "총매출",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 1039.86105
+            },
+            {
+              "period": "2025 Q4",
+              "value": 1088.7847
+            },
+            {
+              "period": "2026 Q1",
+              "value": 1085.7166
+            },
+            {
+              "period": "2026 Q2",
+              "value": 1080.2915
+            },
+            {
+              "period": "2026 Q3",
+              "value": 920.52876
+            }
+          ]
+        },
+        {
+          "name": "정밀화학 제품",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 544.20181
+            },
+            {
+              "period": "2025 Q4",
+              "value": 593.5036
+            },
+            {
+              "period": "2026 Q1",
+              "value": 637.64735
+            },
+            {
+              "period": "2026 Q2",
+              "value": 731.16865
+            },
+            {
+              "period": "2026 Q3",
+              "value": 655.95573
+            }
+          ]
+        },
+        {
+          "name": "정밀화학 상품",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 468.01489
+            },
+            {
+              "period": "2025 Q4",
+              "value": 465.79542
+            },
+            {
+              "period": "2026 Q1",
+              "value": 419.73323
+            },
+            {
+              "period": "2026 Q2",
+              "value": 324.12009
+            },
+            {
+              "period": "2026 Q3",
+              "value": 240.63661
+            }
+          ]
+        },
+        {
+          "name": "기타",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 27.64435
+            },
+            {
+              "period": "2025 Q4",
+              "value": 29.48568
+            },
+            {
+              "period": "2026 Q1",
+              "value": 28.33602
+            },
+            {
+              "period": "2026 Q2",
+              "value": 25.00276
+            },
+            {
+              "period": "2026 Q3",
+              "value": 23.93642
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "operatingProfit",
+      "title": "영업이익",
+      "type": "lineChart",
+      "unit": "억원",
+      "note": "연결 영업손익",
+      "series": [
+        {
+          "name": "영업이익",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": -14.60815
+            },
+            {
+              "period": "2025 Q4",
+              "value": 16.31515
+            },
+            {
+              "period": "2026 Q1",
+              "value": 34.80707
+            },
+            {
+              "period": "2026 Q2",
+              "value": 77.37005
+            },
+            {
+              "period": "2026 Q3",
+              "value": -44.89663
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inventory",
+      "title": "재고",
+      "type": "lineChart",
+      "unit": "억원",
+      "note": "주요 항목 취득원가. 촉매제·저장품 등 제외",
+      "series": [
+        {
+          "name": "원재료",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 166.02136
+            },
+            {
+              "period": "2025 Q4",
+              "value": 180.86094
+            },
+            {
+              "period": "2026 Q1",
+              "value": 104.13561
+            },
+            {
+              "period": "2026 Q2",
+              "value": 127.8397
+            },
+            {
+              "period": "2026 Q3",
+              "value": 160.17617
+            }
+          ]
+        },
+        {
+          "name": "재공품",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 0.76462
+            },
+            {
+              "period": "2025 Q4",
+              "value": 0.75302
+            },
+            {
+              "period": "2026 Q1",
+              "value": 0.37744
+            },
+            {
+              "period": "2026 Q2",
+              "value": 0.3743
+            },
+            {
+              "period": "2026 Q3",
+              "value": 0.38618
+            }
+          ]
+        },
+        {
+          "name": "제품·상품",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": 354.91711
+            },
+            {
+              "period": "2025 Q4",
+              "value": 389.40715
+            },
+            {
+              "period": "2026 Q1",
+              "value": 411.05907
+            },
+            {
+              "period": "2026 Q2",
+              "value": 509.30523
+            },
+            {
+              "period": "2026 Q3",
+              "value": 476.96855
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cashFlow",
+      "title": "OCF · ICF · FCF",
+      "type": "lineChart",
+      "unit": "억원",
+      "note": "FCF = OCF − 유형·무형자산 취득액",
+      "series": [
+        {
+          "name": "OCF",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": -48.03407
+            },
+            {
+              "period": "2025 Q4",
+              "value": -62.79227
+            },
+            {
+              "period": "2026 Q1",
+              "value": 76.70047
+            },
+            {
+              "period": "2026 Q2",
+              "value": 82.23933
+            },
+            {
+              "period": "2026 Q3",
+              "value": -139.80507
+            }
+          ]
+        },
+        {
+          "name": "ICF",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": -149.50523
+            },
+            {
+              "period": "2025 Q4",
+              "value": -144.93082
+            },
+            {
+              "period": "2026 Q1",
+              "value": -274.76417
+            },
+            {
+              "period": "2026 Q2",
+              "value": -232.12136
+            },
+            {
+              "period": "2026 Q3",
+              "value": -72.65845
+            }
+          ]
+        },
+        {
+          "name": "FCF",
+          "values": [
+            {
+              "period": "2025 Q3",
+              "value": -198.66768
+            },
+            {
+              "period": "2025 Q4",
+              "value": -207.27984
+            },
+            {
+              "period": "2026 Q1",
+              "value": -195.91099
+            },
+            {
+              "period": "2026 Q2",
+              "value": -128.80681
+            },
+            {
+              "period": "2026 Q3",
+              "value": -213.71402
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "analysis",
+      "title": "분석",
+      "type": "text",
+      "text": "2026년 3분기 매출은 전 분기보다 14.8% 감소했고 영업손실은 44.9억원이었다. 영업현금흐름은 82.2억원에서 -139.8억원으로 전환했다. 유형자산 취득액은 73.9억원으로 줄었지만 잉여현금흐름은 -213.7억원으로 5분기 연속 적자였다."
+    }
+  ],
+  "sources": [
+    {
+      "label": "2025 H1 반기보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250814004238"
+    },
+    {
+      "label": "2025 Q3 분기보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251114002967"
+    },
+    {
+      "label": "2025 사업보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001027"
+    },
+    {
+      "label": "2026 Q1 분기보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260515001513"
+    },
+    {
+      "label": "2026 H1 반기보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002108"
+    },
+    {
+      "label": "2026 Q3 분기보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116002202"
+    }
+  ]
+}
