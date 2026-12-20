@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T07:33:18+09:00",
+  "updatedAt": "2026-12-21T07:33:11+09:00",
   "navigation": {
     "previous": [
       {
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "slot": "08:00",
         "state": "published"
       }
     ],
     "today": [
       {
-        "date": "2026-12-19",
+        "date": "2026-12-21",
         "slot": "08:00",
         "state": "published"
       }
@@ -19,335 +19,6 @@
     "next": []
   },
   "days": [
-    {
-      "date": "2026-12-18",
-      "displaySlots": [
-        "08:00"
-      ],
-      "sessions": [
-        {
-          "slot": "08:00",
-          "asOf": "2026-12-18T07:33:13+09:00",
-          "publishedAt": "2026-12-18T07:33:29+09:00",
-          "foreignNews": [
-            {
-              "checkedAt": "2026-12-18T07:33:13+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "Around Prague",
-                  "url": "https://aroundprague.cz/en/news/us/why-the-stock-market-rose-today-nasdaq-surges-4-14-s-p-500-gains-3-19-and-dow"
-                },
-                {
-                  "name": "Yahoo Finance",
-                  "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
-                }
-              ],
-              "relatedThemes": [
-                "반도체",
-                "AI"
-              ],
-              "relatedStocks": [
-                "엔비디아",
-                "마이크론"
-              ],
-              "causalityNote": "매체 해석",
-              "status": "출처불일치",
-              "id": "20261218-us-close-1217",
-              "impactRank": 1,
-              "region": "foreign",
-              "title": "뉴욕증시 급등: 나스닥 +4.14%(24,420.18), S&P500 +3.19%(7,196.60), 다우 +1,057.37p(+2.21%, 48,973.79). 반도체주 주도",
-              "summary": "12/17 반도체주 주도 상승, 엔비디아 약 +12%(종가 기준 보도). 종가 수치는 단일 보도 기준이며 다른 페이지는 장중 S&P500 +3.06%, 나스닥 +4.02%, 다우 +2.10%로 표기. CNBC는 다우 1,000포인트 상승·나스닥 +4%로 보도, S&P500은 기록 대비 약 8% 아래.",
-              "issuer": "뉴욕증권거래소·나스닥(시세)",
-              "announcedAt": "2026-12-17T16:00:00-05:00",
-              "publishedAt": "2026-12-17",
-              "sourceName": "CNBC",
-              "sourceUrl": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
-              "category": "지수",
-              "market": "US,KR",
-              "reaction": {
-                "us": "나스닥 +4.14%, S&P500 +3.19%, 다우 +2.21%(12/17 종가, 12/17 보도, 매체별 상이)",
-                "kr": "확인 안 됨(12/18 개장 전)"
-              },
-              "eventKey": "us-close-1217",
-              "factKey": "nasdaq-414-rally"
-            },
-            {
-              "checkedAt": "2026-12-18T07:33:13+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "Yahoo Finance",
-                  "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-adds-300-billion-lutnick-151619598.html"
-                },
-                {
-                  "name": "IBTimes",
-                  "url": "https://www.ibtimes.com/nvidia-shares-surge-lutnick-defends-overseas-chip-sales-3810999"
-                },
-                {
-                  "name": "MS NOW",
-                  "url": "https://www.ms.now/liveblog/howard-lutnick-senate-hearing-nvidia-china-live-updates"
-                }
-              ],
-              "relatedThemes": [
-                "AI 반도체",
-                "미중"
-              ],
-              "relatedStocks": [
-                "엔비디아"
-              ],
-              "causalityNote": "매체 해석",
-              "status": "출처불일치",
-              "id": "20261218-lutnick-nvidia-hearing",
-              "impactRank": 2,
-              "region": "foreign",
-              "title": "러트닉 상무장관 상원 청문회서 대중 칩 통제 옹호, \"젠슨 황 국가안보 위협 안 해\". 엔비디아 약 +10%",
-              "summary": "12/17 상원 은행위 청문회. 러트닉은 수출통제를 옹호하며 젠슨 황이 국가안보를 위협했거나 고객사 메가스피드의 밀수 의혹을 알았다고 보지 않으며 기소 대상이 아니라고 발언. 상무부 승인하에 중국 기관에 H200 약 12만7,000개 판매, 엔비디아의 중국 직접 판매 가능성은 낮다고 언급. 베선트 재무장관은 신형 칩 개발에 따라 수출 상한이 올라갈 것이라고 언급. 팀 스콧 위원장은 베선트·그리어 증언 추진. 청문회 전 앤트로픽 칩 구매 가능성 보도로 엔비디아 5% 이상 상승. 상승률은 로이터 10%, 다른 보도 8%~13.55%(135.27달러)로 시점별 상이.",
-              "issuer": "미국 상무부·상원 은행위원회",
-              "announcedAt": "2026-12-17",
-              "publishedAt": "2026-12-17",
-              "sourceName": "Investing.com(Reuters)",
-              "sourceUrl": "https://www.investing.com/news/stock-market-news/nvidia-shares-jump-aslutnick-defends-china-chip-controls-5093197",
-              "category": "반도체·수출통제",
-              "market": "US,KR",
-              "reaction": {
-                "us": "엔비디아 +10%(로이터), 다른 보도 +8%~+13.55%(12/17 보도)",
-                "kr": "확인 안 됨(12/18 개장 전)"
-              },
-              "eventKey": "lutnick-senate-hearing-1217",
-              "factKey": "lutnick-h200-127k-huang-cleared"
-            },
-            {
-              "checkedAt": "2026-12-18T07:33:13+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "StockAnalysis",
-                  "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
-                },
-                {
-                  "name": "Quartz",
-                  "url": "https://qz.com/micron-record-revenue-guidance-ai-memory-demand-121726"
-                },
-                {
-                  "name": "Longbridge",
-                  "url": "https://longbridge.com/en/news/309104031"
-                }
-              ],
-              "relatedThemes": [
-                "메모리 반도체"
-              ],
-              "relatedStocks": [
-                "마이크론",
-                "삼성전자",
-                "SK하이닉스"
-              ],
-              "causalityNote": "매체 해석",
-              "status": "출처불일치",
-              "id": "20261218-micron-fq1-results",
-              "impactRank": 4,
-              "region": "foreign",
-              "title": "마이크론 FY1Q 매출 636.1억달러(+366%)·조정 EPS 39.93달러로 예상 상회, 2Q 가이던스 680억달러, 360억달러 자사주 매입 추가. 시간외 약 -4~5%",
-              "summary": "12/17 장 마감 후 발표. 매출 636.1억달러(예상 약 622억~623억달러), 조정 EPS 39.93달러. FY2Q 매출 가이던스 680억달러(±15억), 한 보도 기준 컨센서스 약 674억달러 상회. 이사회 자사주 매입 한도 360억달러 추가. 정규장 약 +7% 859.81달러 마감 후 시간외 약 -4~5%(817~820.64달러, 매체별 상이). 매체는 높은 기대가 선반영된 것으로 해석.",
-              "issuer": "마이크론",
-              "announcedAt": "2026-12-17",
-              "publishedAt": "2026-12-17",
-              "sourceName": "StockTitan(보도자료)",
-              "sourceUrl": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html",
-              "category": "실적",
-              "market": "US,KR",
-              "reaction": {
-                "us": "정규장 약 +7%, 시간외 약 -4~5%(12/17 보도, 매체별 상이)",
-                "kr": "확인 안 됨(12/18 개장 전)"
-              },
-              "eventKey": "micron-fq1-fy27-results",
-              "factKey": "mu-rev-6361-guide-680-buyback-36bn"
-            },
-            {
-              "checkedAt": "2026-12-18T07:33:13+09:00",
-              "sourceType": "primary",
-              "additionalSources": [
-                {
-                  "name": "CNBC",
-                  "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
-                }
-              ],
-              "relatedThemes": [
-                "금리",
-                "환율"
-              ],
-              "relatedStocks": [],
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "id": "20261218-ecb-hike",
-              "impactRank": 5,
-              "region": "foreign",
-              "title": "ECB, 정책금리 0.25%p 인상. 예금금리 2.75%(12/23 적용)",
-              "summary": "12/17 ECB 3대 정책금리 25bp 인상: 예금금리 2.75%, 주요 재융자금리 2.90%, 한계대출금리 3.15%, 12/23 적용. 직원 전망 2026·2027년 물가 평균 3.1%, 2029년 2% 복귀. CNBC는 올해 세 번째이자 마지막 인상으로 표현, 예상 부합.",
-              "issuer": "유럽중앙은행(ECB)",
-              "announcedAt": "2026-12-17",
-              "publishedAt": "2026-12-17",
-              "sourceName": "ECB",
-              "sourceUrl": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-              "category": "통화정책",
-              "market": "US,KR",
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "확인 안 됨(12/18 개장 전)"
-              },
-              "eventKey": "ecb-decision-1217",
-              "factKey": "ecb-depo-275"
-            },
-            {
-              "checkedAt": "2026-12-18T07:33:13+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "World Today Journal",
-                  "url": "https://world-today-journal.com/ecb-set-to-hike-after-boe-holds-rates-at-4/"
-                }
-              ],
-              "relatedThemes": [
-                "금리"
-              ],
-              "relatedStocks": [],
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "id": "20261218-boe-hold",
-              "impactRank": 6,
-              "region": "foreign",
-              "title": "영란은행, 기준금리 4% 동결(5대4). 시장 인상 예상과 달라",
-              "summary": "12/17 MPC 5명 동결, 4명 25bp 인상 투표. 트레이더는 인상 확률 약 80% 반영(보도). 사전 전망은 4.25% 인상.",
-              "issuer": "영란은행(BOE)",
-              "announcedAt": "2026-12-17",
-              "publishedAt": "2026-12-17",
-              "sourceName": "CNBC",
-              "sourceUrl": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-              "category": "통화정책",
-              "market": "US,KR",
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "확인 안 됨(12/18 개장 전)"
-              },
-              "eventKey": "boe-decision-1217",
-              "factKey": "boe-hold-4-5to4"
-            }
-          ],
-          "domesticNews": [
-            {
-              "checkedAt": "2026-12-18T07:33:13+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "중앙이코노미뉴스",
-                  "url": "https://www.joongangenews.com/news/articleView.html?idxno=571865"
-                },
-                {
-                  "name": "뉴스1",
-                  "url": "https://www.news1.kr/finance/market-exr/6390544"
-                },
-                {
-                  "name": "매일일보",
-                  "url": "https://www.m-i.kr/news/articleView.html?idxno=2032457"
-                }
-              ],
-              "relatedThemes": [
-                "반도체",
-                "외국인 수급",
-                "환율"
-              ],
-              "relatedStocks": [
-                "삼성전자",
-                "SK하이닉스"
-              ],
-              "causalityNote": "매체 해석",
-              "status": "출처불일치",
-              "id": "20261218-kospi-1217",
-              "impactRank": 3,
-              "region": "domestic",
-              "title": "코스피 2.26% 상승 5,153.66. 기관 8,375억원 순매수, 외국인 약 4,830억원 순매도, 원·달러 1,344.8원(-5.2원)",
-              "summary": "12/17 코스피 +113.97p(2.26%) 5,153.66. 기관 8,375억원 순매수, 개인 3,762억원 순매도, 외국인 순매도(4,828억원/4,836억원, 매체별 상이). 원·달러 15:30 기준 1,344.8원(-5.2원), 3거래일 만에 하락. 매체는 애플·마이크론 메모리 계약과 미중 반도체 협력 기대를 배경으로 거론.",
-              "issuer": "한국거래소(시세)",
-              "announcedAt": "2026-12-17T15:30:00+09:00",
-              "publishedAt": "2026-12-17",
-              "sourceName": "비즈니스코리아",
-              "sourceUrl": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284045",
-              "category": "지수",
-              "market": "KR",
-              "reaction": {
-                "us": "해당 없음",
-                "kr": "코스피 +2.26%(12/17 종가, 12/17 보도)"
-              },
-              "eventKey": "kospi-close-1217",
-              "factKey": "kospi-5153-fx-13448"
-            },
-            {
-              "checkedAt": "2026-12-18T07:33:13+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [],
-              "relatedThemes": [
-                "건설",
-                "인프라"
-              ],
-              "relatedStocks": [
-                "HJ중공업"
-              ],
-              "causalityNote": "공식 확인",
-              "status": "단일출처",
-              "id": "20261218-hj-heavy-expressway",
-              "impactRank": 7,
-              "region": "domestic",
-              "title": "HJ중공업, 한국도로공사 서산~영덕선 제4공구 공사 계약. 회사 몫 1,590.47억원(매출 대비 8.00%)",
-              "summary": "17일 장 마감 후~18일 개장 전 공시 정리 기사 기준. 회사 몫 계약금액 1,590억4,706만원, 최근 매출액 대비 8.00%. 기사 발행 시각·공시 접수 시각 확인 안 됨.",
-              "issuer": "HJ중공업",
-              "announcedAt": "2026-12-17",
-              "publishedAt": "2026-12-18",
-              "sourceName": "서울파이낸스",
-              "sourceUrl": "https://www.seoulfn.com/news/articleView.html?idxno=646157",
-              "category": "공시",
-              "market": "KR",
-              "reaction": {
-                "us": "해당 없음",
-                "kr": "확인 안 됨(12/18 개장 전)"
-              },
-              "eventKey": "hj-heavy-seosan-yeongdeok-4",
-              "factKey": "hj-15905"
-            },
-            {
-              "checkedAt": "2026-12-18T07:33:13+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [],
-              "relatedThemes": [
-                "보안"
-              ],
-              "relatedStocks": [
-                "엔키화이트햇"
-              ],
-              "causalityNote": "공식 확인",
-              "status": "단일출처",
-              "id": "20261218-enki-whitehat",
-              "impactRank": 8,
-              "region": "domestic",
-              "title": "엔키화이트햇, 해외 보안업체와 18.91억원 규모 취약점 발굴 보안연구 용역 계약",
-              "summary": "계약금액 18억9,112만원. 17일 장 마감 후~18일 개장 전 공시 정리 기사 기준, 공시 접수 시각 확인 안 됨.",
-              "issuer": "엔키화이트햇",
-              "announcedAt": "2026-12-17",
-              "publishedAt": "2026-12-18",
-              "sourceName": "서울파이낸스",
-              "sourceUrl": "https://www.seoulfn.com/news/articleView.html?idxno=646157",
-              "category": "공시",
-              "market": "KR",
-              "reaction": {
-                "us": "해당 없음",
-                "kr": "확인 안 됨(12/18 개장 전)"
-              },
-              "eventKey": "enki-whitehat-contract-1217",
-              "factKey": "enki-1891"
-            }
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-12-19",
       "displaySlots": [
@@ -546,6 +217,112 @@
               },
               "eventKey": "kospi-close-1218",
               "factKey": "kospi-5150-fx-13381"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "displaySlots": [
+        "08:00"
+      ],
+      "sessions": [
+        {
+          "slot": "08:00",
+          "asOf": "2026-12-21T07:32:54+09:00",
+          "publishedAt": "2026-12-21T07:33:11+09:00",
+          "foreignNews": [
+            {
+              "checkedAt": "2026-12-21T07:32:54+09:00",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "mlq.ai",
+                  "url": "https://mlq.ai/news/week-ahead-pce-inflation-q3-gdp-and-paychex-in-a-christmas-shortened-week/"
+                },
+                {
+                  "name": "Archynewsy",
+                  "url": "https://www.archynewsy.com/us-markets-face-shortened-holiday-week-with-gdp-and-pce-data-ahead/"
+                },
+                {
+                  "name": "Futu News",
+                  "url": "https://news.futunn.com/en/post/1007877483/weekly-outlook-the-pce-along-with-gdp-will-test-fed"
+                }
+              ],
+              "relatedThemes": [
+                "금리",
+                "인플레이션"
+              ],
+              "relatedStocks": [
+                "페이첵스",
+                "KB홈"
+              ],
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "id": "20261221-us-week-ahead",
+              "impactRank": 1,
+              "region": "foreign",
+              "title": "이번 주 美 일정: 성탄절 단축 주간(24일 13시 ET 조기 폐장, 25일 휴장), 23일 11월 PCE·3분기 GDP 확정치",
+              "summary": "12/21~25 미국 4거래일. NYSE 12/24 13:00 ET 조기 폐장, 12/25 휴장. 12/21 주요 지표 없음. 12/23 08:30 ET 11월 PCE·근원 PCE, 3분기 GDP 3차 추정, 내구재 주문, 개인소득·지출, 신규주택판매 발표. 로이터 인용 예상: 근원 PCE 전년비 3.3%, 3분기 GDP 연율 4.3%. 다른 프리뷰는 헤드라인 PCE 3.7%(이전 3.8%) 예상. 실적은 페이첵스, KB홈. FXEmpire는 전주 나스닥 +5.51%로 집계.",
+              "issuer": "미국 상무부·뉴욕증권거래소(일정)",
+              "announcedAt": "2026-12-20",
+              "publishedAt": "2026-12-20",
+              "sourceName": "FXEmpire",
+              "sourceUrl": "https://www.fxempire.com/forecasts/article/the-week-ahead-pce-inflation-test-follows-stock-market-rebound-1653770",
+              "category": "일정",
+              "market": "US,KR",
+              "reaction": {
+                "us": "확인 안 됨(12/21 개장 전)",
+                "kr": "확인 안 됨(12/21 개장 전)"
+              },
+              "eventKey": "us-week-ahead-1221",
+              "factKey": "pce-gdp-1223-holiday-week"
+            }
+          ],
+          "domesticNews": [
+            {
+              "checkedAt": "2026-12-21T07:32:54+09:00",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "네이트 뉴스",
+                  "url": "https://news.nate.com/view/20261220n01778"
+                },
+                {
+                  "name": "네이트 뉴스",
+                  "url": "https://m.news.nate.com/view/20261220n08154"
+                }
+              ],
+              "relatedThemes": [
+                "반도체",
+                "외국인 수급",
+                "수출"
+              ],
+              "relatedStocks": [
+                "SK하이닉스",
+                "삼성전자"
+              ],
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "id": "20261221-kr-week-ahead",
+              "impactRank": 2,
+              "region": "domestic",
+              "title": "국내 주간 전망: 코스피 산타랠리 시험대. NH투자증권 4,800~5,800, LS증권 4,900~5,500. 21일 12월 1~20일 수출 발표",
+              "summary": "12/18 코스피 5,150.48, 주간 +1.70%(+86.16p). 이번 주 변수는 21일 12월 1~20일 수출입 동향과 23일(현지) 미국 11월 PCE. 외국인 11거래일 연속 순매도와 SK하이닉스 자사주 매입 종료에 따른 매수 주체 부재가 부담으로 거론. NH투자증권 기준 12개월 선행 PBR 0.96배. 연준 추가 긴축 가능성 경계. 일부 매체는 증권가 5,800선 전망으로 보도하는 등 강도 차이.",
+              "issuer": "NH투자증권·LS증권 등(전망)",
+              "announcedAt": "2026-12-20",
+              "publishedAt": "2026-12-20",
+              "sourceName": "EBN",
+              "sourceUrl": "https://www.ebn.co.kr/news/articleView.html?idxno=1734864",
+              "category": "전망",
+              "market": "KR",
+              "reaction": {
+                "us": "해당 없음",
+                "kr": "확인 안 됨(12/21 개장 전)"
+              },
+              "eventKey": "kr-week-ahead-1221",
+              "factKey": "kospi-band-4800-5800"
             }
           ]
         }
