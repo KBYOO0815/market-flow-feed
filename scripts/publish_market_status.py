@@ -13,10 +13,15 @@ import exchange_calendars as xc
 from publish_market_news import public_read, matching_ids
 
 KST = ZoneInfo("Asia/Seoul")
-SLOTS = {"us": "07:11", "kr": "16:00"}
+SLOTS = {"us": "07:00", "kr": "16:00"}
 KR_CHANGE = date(2026, 12, 9)
+# From this date the morning US edition is researched and published by a 07:00 scheduled task.
+US_0700_FROM = date(2026, 12, 22)
+LEGACY_SLOTS = ("07:11", "15:41", "16:10")
 
 def slot_for(day, region):
+    if region == "us" and day < US_0700_FROM:
+        return "07:11"
     if region == "kr":
         if day < KR_CHANGE:
             return "15:41"
@@ -89,7 +94,7 @@ def validate(data):
     for key in ("date", "marketDate"):
         require(isinstance(data.get(key), str) and date.fromisoformat(data[key]).isoformat() == data[key],
                 "invalid " + key)
-    require(data.get("slot") in (*SLOTS.values(), "15:41", "16:10"), "invalid slot")
+    require(data.get("slot") in (*SLOTS.values(), *LEGACY_SLOTS), "invalid slot")
     timestamp(data.get("asOf"))
     content = data.get("content")
     require(isinstance(content, list) and bool(content), "empty content")
@@ -134,6 +139,10 @@ def eligible(data, region, now):
     require(now >= datetime.combine(day, time.fromisoformat(slot_for(day, region)), KST), "before release slot")
 
 
+def is_us_slot(slot):
+    return slot in (SLOTS["us"], "07:11")
+
+
 def edition(data, now):
     # Legacy display is derived mechanically; content remains byte-for-byte equivalent as JSON data.
     sections, sources = [], []
@@ -158,9 +167,9 @@ def edition(data, now):
         sections.append(section)
     return {"date": data["date"], "slot": data["slot"], "marketDate": data["marketDate"], "asOf": data["asOf"],
             "publishedAt": now.isoformat(timespec="seconds"), "content": copy.deepcopy(data["content"]),
-            "display": {"headline": "미국 시황" if data["slot"] == SLOTS["us"] else "한국 시황",
+            "display": {"headline": "미국 시황" if is_us_slot(data["slot"]) else "한국 시황",
                         "badges": (["최근 미국 정규장: " + data["marketDate"]]
-                                   if data["slot"] == SLOTS["us"] else []),
+                                   if is_us_slot(data["slot"]) else []),
                         "observedAt": data["asOf"], "sections": sections},
             "sources": sources}
 
@@ -236,6 +245,22 @@ def rebuild(feed, now, effective, region=None, state=None, reason=None):
     feed["navigation"] = nav
 
 
+def load_local(path):
+    raw = Path(path).read_bytes()
+    require(len(raw) <= LIMIT, "input too large")
+    return validate(json.loads(raw.decode("utf-8-sig"), parse_constant=lambda x: (_ for _ in ()).throw(ValueError(x))))
+
+
+def sync_schedule(feed, day):
+    """Keep the feed's schedule description in step with the active release slots."""
+    if day < US_0700_FROM:
+        return
+    feed["schedule"]["slots"] = [SLOTS["us"], SLOTS["kr"]]
+    feed["schedule"]["nonTradingDay"] = (
+        "US edition only after a new US regular session: 07:11 before 2026-12-22, 07:00 from 2026-12-22. "
+        "KR trading days: 15:41 before 2026-12-09, 16:10 from 2026-12-09 through 2026-12-11, 16:00 from 2026-12-14.")
+
+
 def process(feed, region, now, file_id, loader=None):
     effective = date.fromisoformat(feed["schedule"]["effectiveFrom"])
     require(now.date() >= effective, "schedule not active")
@@ -272,9 +297,18 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--region", choices=SLOTS, required=True)
     parser.add_argument("--check", action="store_true", help="download and validate only; never write")
+    parser.add_argument("--input", help="local JSON file produced by the scheduled task (no Drive lookup)")
+    parser.add_argument("--validate-only", action="store_true", help="with --input: check eligibility and exit")
     args = parser.parse_args()
     now = datetime.now(KST)
     file_id = DRIVE_IDS[args.region]
+    loader = None
+    if args.input:
+        file_id, loader = args.input, load_local
+        if args.validate_only:
+            eligible(load_local(args.input), args.region, now)
+            print("Input OK:", args.input)
+            return
     if args.check:
         html = folder_listing()
         ids = matching_ids(html, filename(now.date(), args.region))
@@ -290,7 +324,8 @@ def main():
         return
     feed = json.loads(FEED.read_text(encoding="utf-8"))
     original = copy.deepcopy(feed)
-    state = process(feed, args.region, now, file_id)
+    sync_schedule(feed, now.date())
+    state = process(feed, args.region, now, file_id, loader)
     if feed != original:
         feed["updatedAt"] = datetime.now(KST).isoformat(timespec="seconds")
         FEED.write_text(json.dumps(feed, ensure_ascii=False, indent=2, allow_nan=False) + "\n", encoding="utf-8")

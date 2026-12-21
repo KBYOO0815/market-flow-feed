@@ -81,3 +81,25 @@ class NewsTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class News0700Tests(unittest.TestCase):
+    def test_0700_slot(self):
+        from publish_market_news import active_slots, release_at
+        day = dt.date(2026, 12, 22)
+        now = dt.datetime(2026, 12, 22, 7, 15, tzinfo=KST)
+        self.assertEqual(active_slots(day), ["07:00"])
+        self.assertEqual(active_slots(dt.date(2026, 12, 21)), ["08:00"])
+        self.assertEqual(release_at(day, "07:00"), dt.datetime(2026, 12, 22, 7, 0, tzinfo=KST))
+        item = dict(ITEM, checkedAt="2026-12-22T07:05:00+09:00", publishedAt="2026-12-22")
+        data = {"date": str(day), "slot": "07:00", "asOf": "2026-12-22T07:10:00+09:00", "testOnly": False,
+                "manualRun": False, "itemCount": 1, "foreignNews": [item], "domesticNews": []}
+        e = validate(data, day, "07:00", now)
+        feed = {"schemaVersion": 1, "navigation": {"previous": [], "today": [], "next": []},
+                "days": [{"date": "2026-12-21", "displaySlots": ["08:00"], "sessions": [{"slot": "08:00"}]}]}
+        out = merge(feed, day, "07:00", now, e)
+        self.assertEqual(out["days"][-1]["displaySlots"], ["07:00"])
+        self.assertEqual(out["navigation"]["today"], [{"date": "2026-12-22", "slot": "07:00", "state": "published"}])
+        self.assertEqual(out["navigation"]["previous"][0]["state"], "published")
+        with self.assertRaises(ValueError):
+            validate(dict(data, asOf="2026-12-22T06:59:00+09:00"), day, "07:00", now)

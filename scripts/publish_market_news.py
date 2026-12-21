@@ -16,17 +16,28 @@ TEST_ID = "1lYqAij5KP1nxAvD5rJCXhgxwJsiFdKTE"
 SLOTS = {"08:00": "07:20", "15:20": "15:10"}
 MORNING_ONLY_FROM = dt.date(2026, 12, 5)
 SOURCE_0730_FROM = dt.date(2026, 12, 7)
+# From this date a 07:00 scheduled task researches and publishes the morning news itself.
+NEWS_0700_FROM = dt.date(2026, 12, 22)
 
 def active_slots(day):
+    if day >= NEWS_0700_FROM:
+        return ["07:00"]
     return ["08:00"] if day >= MORNING_ONLY_FROM else ["08:00", "15:20"]
 
+def morning_slot(day):
+    return active_slots(day)[0]
+
 def source_slot(day, slot):
+    if slot == "07:00":
+        return "07:00"
     return '07:30' if day >= SOURCE_0730_FROM and slot == '08:00' else slot
 
 def publication_day(day):
     return day.weekday() < 6
 
 def release_at(day, slot):
+    if slot == "07:00":
+        return at(day, "07:00")
     return at(day, "07:50" if day >= MORNING_ONLY_FROM and slot == "08:00" else slot)
 
 LIVE_FROM = dt.date(2026, 11, 28)
@@ -274,13 +285,23 @@ def load_edition(day, slot, now):
         raise ValueError("Ambiguous duplicate observation")
     return candidates[0][1]
 
+def load_local(path, day, slot):
+    raw = Path(path).read_bytes()
+    if len(raw) > LIMIT:
+        raise ValueError("Input too large")
+    data = json.loads(raw.decode("utf-8-sig"), parse_constant=lambda x: (_ for _ in ()).throw(ValueError("Invalid JSON constant")))
+    return validate(data, day, slot, dt.datetime.now(KST))
+
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--slot", choices=["08:00"], default="08:00")
+    parser.add_argument("--slot", choices=["07:00", "08:00"])
     parser.add_argument("--check", action="store_true")
+    parser.add_argument("--input", help="local JSON file produced by the scheduled task (no Drive lookup)")
+    parser.add_argument("--validate-only", action="store_true", help="with --input: validate and exit")
     args = parser.parse_args()
     now = dt.datetime.now(KST)
     day = now.date()
+    args.slot = args.slot or morning_slot(day)
     if args.check:
         ids = folder_ids("market-news-test-2026-11-27.json")
         if TEST_ID not in ids:
@@ -301,11 +322,18 @@ def main():
         return
     edition = None
     failure = None
+    if args.input and args.validate_only:
+        e = load_local(args.input, day, args.slot)
+        print(f"Input OK: {len(e['foreignNews'])} foreign, {len(e['domesticNews'])} domestic")
+        return
     try:
-        edition = load_edition(day, args.slot, dt.datetime.now(KST))
+        edition = (load_local(args.input, day, args.slot) if args.input
+                   else load_edition(day, args.slot, dt.datetime.now(KST)))
+        if not edition["foreignNews"] and not edition["domesticNews"]:
+            raise ValueError("No news items; not publishing")
     except Exception as exc:
         # Do not log credentials, URLs with tokens, or private input.
-        failure = "Drive 뉴스 입력 조회 또는 검증 실패 (" + type(exc).__name__ + ")"
+        failure = ("뉴스 입력 검증 실패" if args.input else "Drive 뉴스 입력 조회 또는 검증 실패") + " (" + type(exc).__name__ + ")"
         print(failure, flush=True)
         # Validation errors are generated locally and contain field names, not input values.
         if isinstance(exc, (ValueError, FileNotFoundError)):

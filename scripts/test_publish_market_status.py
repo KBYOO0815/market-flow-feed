@@ -153,3 +153,23 @@ class TestPublisher(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestUs0700(unittest.TestCase):
+    def test_slot_change(self):
+        from publish_market_status import slot_for
+        self.assertEqual(slot_for(date(2026,12,19),"us"),"07:11")
+        self.assertEqual(slot_for(date(2026,12,22),"us"),"07:00")
+
+    def test_publish_0700_keeps_previous_0711(self):
+        f = feed()
+        f["days"] = [{"date":"2026-12-21","editions":{"16:00":{"slot":"16:00"}}}]
+        p = payload("2026-12-22","2026-12-21")
+        p["slot"], p["asOf"] = "07:00", "2026-12-22T07:04:00+09:00"
+        process(f,"us",datetime(2026,12,22,7,10,tzinfo=KST),"local",lambda _: p)
+        e = f["days"][-1]["editions"]["07:00"]
+        self.assertEqual(e["display"]["headline"],"미국 시황")
+        self.assertEqual(f["navigation"]["today"][0],{"date":"2026-12-22","slot":"07:00","state":"published"})
+        old = payload("2026-12-22","2026-12-21")
+        with self.assertRaises(ValueError):
+            eligible(old,"us",datetime(2026,12,22,7,20,tzinfo=KST))
