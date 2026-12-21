@@ -1,227 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T07:33:11+09:00",
+  "updatedAt": "2026-12-22T08:06:02+09:00",
   "navigation": {
     "previous": [
-      {
-        "date": "2026-12-19",
-        "slot": "08:00",
-        "state": "published"
-      }
-    ],
-    "today": [
       {
         "date": "2026-12-21",
         "slot": "08:00",
         "state": "published"
       }
     ],
+    "today": [
+      {
+        "date": "2026-12-22",
+        "slot": "07:00",
+        "state": "published"
+      }
+    ],
     "next": []
   },
   "days": [
-    {
-      "date": "2026-12-19",
-      "displaySlots": [
-        "08:00"
-      ],
-      "sessions": [
-        {
-          "slot": "08:00",
-          "asOf": "2026-12-19T07:33:02+09:00",
-          "publishedAt": "2026-12-19T07:33:18+09:00",
-          "foreignNews": [
-            {
-              "checkedAt": "2026-12-19T07:33:02+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "Yahoo Finance",
-                  "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
-                },
-                {
-                  "name": "TheStreet Pro",
-                  "url": "https://pro.thestreet.com/stock-market-today/2026-12-18#update-wp:40707"
-                },
-                {
-                  "name": "The Company Chronicle",
-                  "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
-                },
-                {
-                  "name": "Business Upturn",
-                  "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-rally-at-close-as-s-p-500-dow-and-nasdaq-post-solid-gains/"
-                }
-              ],
-              "relatedThemes": [
-                "옵션 만기",
-                "지수 리밸런싱"
-              ],
-              "relatedStocks": [
-                "마이크론"
-              ],
-              "causalityNote": "매체 해석",
-              "status": "출처불일치",
-              "id": "20261219-us-close-1218",
-              "impactRank": 1,
-              "region": "foreign",
-              "title": "뉴욕증시 3일 연속 상승: S&P500 +1.46%(7,301.33), 나스닥 +1.92%(24,888.18), 다우 +1.23%(49,574.63). S&P500 주간 +3.33%",
-              "summary": "12/18 3대 지수 3거래일 연속 상승, S&P500 주간 +3.33%. 이날 S&P 지수 분기 리밸런싱, 나스닥100 연례 종목 교체, 씨티그룹 추정 사상 최대 규모 옵션 만기가 겹침(TheStreet). 마이크론은 약 -6% 하락. Business Upturn은 다우 49,644.76(+1.37%), 나스닥 24,855.15(+1.78%)로 다른 수치 보도.",
-              "issuer": "뉴욕증권거래소·나스닥(시세)",
-              "announcedAt": "2026-12-18T16:00:00-05:00",
-              "publishedAt": "2026-12-18",
-              "sourceName": "AP(Stamford Advocate 게재)",
-              "sourceUrl": "https://www.stamfordadvocate.com/business/article/how-major-us-stock-indexes-fared-friday-12-18-2026-22588292.php",
-              "category": "지수",
-              "market": "US,KR",
-              "reaction": {
-                "us": "S&P500 +1.46%, 나스닥 +1.92%, 다우 +1.23%(12/18 종가, 12/18 보도, 일부 매체 상이)",
-                "kr": "확인 안 됨(12/19 토요일 휴장, 다음 거래일 12/21)"
-              },
-              "eventKey": "us-close-1218",
-              "factKey": "sp500-7301-week-333"
-            },
-            {
-              "checkedAt": "2026-12-19T07:33:02+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "StockAnalysis",
-                  "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
-                },
-                {
-                  "name": "Babypips",
-                  "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
-                },
-                {
-                  "name": "mlq.ai",
-                  "url": "https://mlq.ai/news/bank-of-japan-raises-rates-to-15-in-7-2-vote-and-signals-more-hikes/"
-                }
-              ],
-              "relatedThemes": [
-                "금리",
-                "엔화",
-                "환율"
-              ],
-              "relatedStocks": [],
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "id": "20261219-boj-hike",
-              "impactRank": 2,
-              "region": "foreign",
-              "title": "일본은행, 기준금리 1.25%→1.5% 인상(7대2), 31년 만의 최고. 추가 인상 시사",
-              "summary": "12/18 정책위원회 7대2 의결(아사다 도이치로·사토 아야노 위원 동결 주장), 12/21 적용. 경제·물가·금융여건에 따라 계속 인상하겠다고 밝힘. 보완당좌예금 금리·지준 금리 1.5%, 기본대출금리 1.75%. 시장은 98% 반영(Totan ICAP). 11월 CPI 전년비 2.5%, 근원 2.6%. 올해 6월·9월에 이은 세 번째 인상. 우에다 총재는 추가 긴축 시점 언급 자제(Babypips).",
-              "issuer": "일본은행(BOJ)",
-              "announcedAt": "2026-12-18",
-              "publishedAt": "2026-12-18",
-              "sourceName": "The Japan Times",
-              "sourceUrl": "https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/",
-              "category": "통화정책",
-              "market": "US,KR",
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "확인 안 됨(12/18 장중 발표, 직접 반응 보도 미확인)"
-              },
-              "eventKey": "boj-decision-1218",
-              "factKey": "boj-150-7to2"
-            },
-            {
-              "checkedAt": "2026-12-19T07:33:02+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "Yahoo Finance",
-                  "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html"
-                },
-                {
-                  "name": "Longbridge",
-                  "url": "https://longbridge.com/en/news/309166251"
-                },
-                {
-                  "name": "아주경제",
-                  "url": "https://ajunews.com/view/20261218170349478"
-                }
-              ],
-              "relatedThemes": [
-                "메모리 반도체"
-              ],
-              "relatedStocks": [
-                "마이크론",
-                "삼성전자",
-                "SK하이닉스"
-              ],
-              "causalityNote": "매체 해석",
-              "status": "출처불일치",
-              "id": "20261219-micron-post-earnings-drop",
-              "impactRank": 4,
-              "region": "foreign",
-              "title": "마이크론, 실적 예상 상회에도 12/18 약 6% 하락",
-              "summary": "12/18 정규장에서 약 -6%(장중 -6.69% 보도, The Company Chronicle 종가 기준 -6.2%). 전일 정규장 +7.24%(859.81달러) 후 시간외 -4~8%(매체별 상이). 매체는 2분기 가이던스 680억달러가 일부 투자자 기대(700억달러 이상)에 못 미친 점, 자사주 매입 속도에 대한 경영진의 언급 회피, 차익실현을 거론. 회사 측 설명은 없음. 주가는 11월 말 저점 대비 55% 이상, 연초 대비 약 200% 상승한 상태였음.",
-              "issuer": "마이크론(시장 반응)",
-              "announcedAt": "2026-12-18",
-              "publishedAt": "2026-12-18",
-              "sourceName": "The Motley Fool",
-              "sourceUrl": "https://www.fool.com/investing/2026/12/18/micron-is-plummeting-after-earnings-is-the-stock-a-buy-right-now/",
-              "category": "반도체",
-              "market": "US,KR",
-              "reaction": {
-                "us": "마이크론 약 -6%(12/18 보도, 매체별 -6.2%~-6.69%)",
-                "kr": "12/18 삼성전자 -0.50%~-1.51%, SK하이닉스 +0.08%~-0.82%(매체별 상이, 12/18 보도)"
-              },
-              "eventKey": "micron-post-earnings-drop-1218",
-              "factKey": "mu-down-6pct-guide-below-70bn"
-            }
-          ],
-          "domesticNews": [
-            {
-              "checkedAt": "2026-12-19T07:33:02+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "뉴스1",
-                  "url": "https://www.news1.kr/finance/market-exr/6391832"
-                },
-                {
-                  "name": "전국매일신문(jkn)",
-                  "url": "https://news.jkn.co.kr/post/1176531"
-                },
-                {
-                  "name": "공감신문",
-                  "url": "https://www.gokorea.kr/news/articleView.html?idxno=889765"
-                }
-              ],
-              "relatedThemes": [
-                "반도체",
-                "외국인 수급",
-                "환율"
-              ],
-              "relatedStocks": [
-                "삼성전자",
-                "SK하이닉스"
-              ],
-              "causalityNote": "매체 해석",
-              "status": "출처불일치",
-              "id": "20261219-kospi-1218",
-              "impactRank": 3,
-              "region": "domestic",
-              "title": "코스피 0.06% 하락 5,150.48, 코스닥 +0.47% 746.92. 외국인·개인 순매도, 원·달러 1,338.1원(-6.7원)",
-              "summary": "12/18 코스피 -3.18p(0.06%) 5,150.48. 기관 4,228억원 순매수, 개인 1,997억원·외국인 2,949억원 순매도(다른 집계 외국인 9,135억원으로 상이). 코스닥 +3.46p(0.47%) 746.92. 원·달러 15:30 기준 1,338.1원(-6.7원), 이틀 연속 하락. 매체는 글로벌 달러 강세 둔화와 외국인 매도세 완화를 거론. 마이크론 시간외 하락 속 반도체주 장중 상승분 반납.",
-              "issuer": "한국거래소(시세)",
-              "announcedAt": "2026-12-18T15:30:00+09:00",
-              "publishedAt": "2026-12-18",
-              "sourceName": "서울신문",
-              "sourceUrl": "https://www.seoul.co.kr/news/economy/securities/2026/12/18/20261218500242",
-              "category": "지수",
-              "market": "KR",
-              "reaction": {
-                "us": "해당 없음",
-                "kr": "코스피 -0.06%, 코스닥 +0.47%(12/18 종가, 12/18 보도)"
-              },
-              "eventKey": "kospi-close-1218",
-              "factKey": "kospi-5150-fx-13381"
-            }
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-12-21",
       "displaySlots": [
@@ -323,6 +120,392 @@
               },
               "eventKey": "kr-week-ahead-1221",
               "factKey": "kospi-band-4800-5800"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "displaySlots": [
+        "07:00"
+      ],
+      "sessions": [
+        {
+          "slot": "07:00",
+          "asOf": "2026-12-22T08:05:50+09:00",
+          "publishedAt": "2026-12-22T08:06:02+09:00",
+          "foreignNews": [
+            {
+              "id": "20261222-us-close-1221",
+              "impactRank": 1,
+              "title": "뉴욕증시 4거래일 연속 상승: S&P500 +0.66%(7,349.16), 나스닥 +0.52%(25,017.28), 다우 +0.45%(49,799.83)",
+              "summary": "12/21(월) 크리스마스 주간 첫 거래일 3대 지수 4거래일 연속 상승. 자동차주 강세, 반도체지수는 약세(AP 보도). Trading Economics는 다우 49,819로 다른 수치 표기.",
+              "issuer": "뉴욕증권거래소·나스닥(시세)",
+              "region": "foreign",
+              "announcedAt": "2026-12-21T16:00:00-05:00",
+              "publishedAt": "2026-12-21",
+              "checkedAt": "2026-12-22T08:05:50+09:00",
+              "sourceName": "AP(NewsTimes 게재)",
+              "sourceUrl": "https://www.newstimes.com/business/article/how-major-us-stock-indexes-fared-monday-12-21-2026-22592274.php",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "CEO Economy",
+                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-21"
+                },
+                {
+                  "name": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
+                }
+              ],
+              "category": "지수",
+              "market": "US,KR",
+              "relatedThemes": [
+                "연말 랠리"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "S&P500 +0.66%, 나스닥 +0.52%, 다우 +0.45%(12/21 종가, 12/21 보도)",
+                "kr": "확인 안 됨(12/22 개장 전)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "us-close-1221",
+              "factKey": "sp500-7349-4day"
+            },
+            {
+              "id": "20261222-chip-export-bill-micron",
+              "impactRank": 3,
+              "title": "필라델피아 반도체지수 -0.7%: 마이크론 목표가 하향(Argus 1,500→1,200달러), 상원 대중 반도체 수출규제 법안 부각. 브로드컴 +2.4%",
+              "summary": "12/21 반도체주 약세 속 지수 상승. Argus가 마이크론 목표가를 1,500달러에서 1,200달러로 낮췄고 마이크론은 하락(장중 793.22달러, -13.15달러). 엔비디아는 상원 수출통제 법안이 주목받는 가운데 +0.2% 마감. 국내 매체도 상원의 대중 반도체 수출규제 법안 통과 우려를 언급. 법안명·표결 내용은 원문 미확인.",
+              "issuer": "Argus Research·미국 상원",
+              "region": "foreign",
+              "announcedAt": "2026-12-21",
+              "publishedAt": "2026-12-21",
+              "checkedAt": "2026-12-22T08:05:50+09:00",
+              "sourceName": "AP(Star Advertiser 게재)",
+              "sourceUrl": "https://www.staradvertiser.com/2026/12/21/breaking-news/wall-street-rises-for-4th-day-offsetting-chip-weakness/",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "전자신문",
+                  "url": "https://www.etnews.com/20261221000340"
+                }
+              ],
+              "category": "반도체",
+              "market": "US,KR",
+              "relatedThemes": [
+                "반도체",
+                "수출규제",
+                "AI"
+              ],
+              "relatedStocks": [
+                "마이크론",
+                "엔비디아",
+                "브로드컴",
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "reaction": {
+                "us": "필라델피아 반도체지수 -0.7%, 브로드컴 +2.4%, 엔비디아 +0.2%, 마이크론 하락(종가 등락률 확인 안 됨)",
+                "kr": "확인 안 됨"
+              },
+              "causalityNote": "매체 해석",
+              "status": "단일출처",
+              "eventKey": "chip-export-bill-1221",
+              "factKey": "sox-minus07-micron-pt"
+            },
+            {
+              "id": "20261222-us-pce-gdp-week",
+              "impactRank": 4,
+              "title": "이번 주 일정: 12/22 콘퍼런스보드 소비자신뢰지수·페이첵스 실적, 12/23 11월 PCE·3분기 GDP 확정치, 12/24 조기폐장·12/25 휴장",
+              "summary": "11월 PCE는 12/23 미 동부 08:30(한국 22:30) 3분기 GDP 확정치와 함께 발표. 예상치 근원 PCE 전월비 0.2%(전월 0.3%), 헤드라인 0.0%, GDP 연율 4.3%(매체 집계). 12/22 리치먼드 연은 제조업지수, KB Home 실적도 예정. 미 증시 12/24 오후 1시 조기 폐장, 12/25 휴장.",
+              "issuer": "미 상무부 경제분석국(BEA)·콘퍼런스보드",
+              "region": "foreign",
+              "announcedAt": "2026-12-20",
+              "publishedAt": "2026-12-20",
+              "checkedAt": "2026-12-22T08:05:50+09:00",
+              "sourceName": "Heygotrade",
+              "sourceUrl": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "TradingKey",
+                  "url": "https://tradingkey.com/kr/analysis/stocks/us-stocks/262355380-week-ahead-nov-pce-nasdaq-100-reconstitution-christmas-early-closes-tradingkey"
+                },
+                {
+                  "name": "이투데이",
+                  "url": "https://etoday.co.kr/news/view/2663206"
+                }
+              ],
+              "category": "일정",
+              "market": "US,KR",
+              "relatedThemes": [
+                "물가",
+                "금리"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "확인 안 됨(발표 전)",
+                "kr": "확인 안 됨(발표 전)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "us-week-1221",
+              "factKey": "pce-1223-gdp"
+            },
+            {
+              "id": "20261222-trump-fed-3pt",
+              "impactRank": 7,
+              "title": "트럼프, 연준에 3%포인트 금리 인하 재차 요구(\"10년간 20조달러 이익\" 주장). 시장은 1월 인상 확률 83.8% 반영",
+              "summary": "12/20(일) 트루스소셜 게시물로 3%p 인하 시 10년간 20조달러 효과 주장, 근거 계산은 제시 안 함. 연준은 12/9 만장일치로 기준금리를 4.00~4.25%로 인상. CME FedWatch 1월 25bp 인상 확률 83.8%(매체 인용). 일부 보도는 워시 의장을 거명했다고 전함.",
+              "issuer": "도널드 트럼프 미국 대통령",
+              "region": "foreign",
+              "announcedAt": "2026-12-20",
+              "publishedAt": "2026-12-21",
+              "checkedAt": "2026-12-22T08:05:50+09:00",
+              "sourceName": "Stocktwits",
+              "sourceUrl": "https://stocktwits.com/news-articles/markets/equity/trump-20-trillion-us-debt-savings-fed-interest-rate-cuts-truth-social/cNdfsOGRadV",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "Futu News",
+                  "url": "https://news.futunn.com/en/post/1007886741/trump-urges-fed-again-a-3-percentage-point-rate-cut"
+                },
+                {
+                  "name": "24/7 Wall St.",
+                  "url": "https://247wallst.com/investing/2026/12/21/stock-market-today-trump-demands-rate-cuts-but-fed-isnt-in-the-mood/"
+                }
+              ],
+              "category": "통화정책",
+              "market": "US,KR",
+              "relatedThemes": [
+                "금리",
+                "연준 독립성"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "확인 안 됨"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "trump-fed-1220",
+              "factKey": "3pt-cut-20tn"
+            },
+            {
+              "id": "20261222-gm-ndx-upgrade",
+              "impactRank": 8,
+              "title": "GM 급등: 나스닥100 편입 첫날·골드만삭스 선호주 지정·HSBC 매수 상향(목표가 105달러). 등락률 매체별 +3.8~7.4%",
+              "summary": "12/21 GM이 나스닥100 편입 첫 거래일에 상승. 골드만삭스는 GM을 글로벌 자동차 선호주로 꼽고 2027년 업계 이익 20% 증가 전망. HSBC는 매수로 상향, 목표가 105달러. 종가 91.43달러(+7.44%) 보도와 +3.82%(88.35달러) 보도가 엇갈림.",
+              "issuer": "골드만삭스·HSBC·나스닥",
+              "region": "foreign",
+              "announcedAt": "2026-12-21",
+              "publishedAt": "2026-12-21",
+              "checkedAt": "2026-12-22T08:05:50+09:00",
+              "sourceName": "Benzinga",
+              "sourceUrl": "https://www.benzinga.com/trading-ideas/movers/26/12/64357589/gm-stock-jumps-on-goldmans-auto-profit-call-and-nasdaq-100-debut-whats-going-on",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/markets/stocks/articles/general-motors-soars-6-goldman-200720636.html"
+                },
+                {
+                  "name": "Swingfolio",
+                  "url": "https://swingfolio.com/daily/us/2026-12-21/afternoon"
+                }
+              ],
+              "category": "기업",
+              "market": "US,KR",
+              "relatedThemes": [
+                "자동차",
+                "지수 편입"
+              ],
+              "relatedStocks": [
+                "GM",
+                "현대차",
+                "기아"
+              ],
+              "reaction": {
+                "us": "GM +7.44%(12/21 종가, Swingfolio) / +3.82%(aktiencheck) 등 매체별 상이",
+                "kr": "확인 안 됨"
+              },
+              "causalityNote": "매체 해석",
+              "status": "출처불일치",
+              "eventKey": "gm-1221",
+              "factKey": "gm-ndx-gs-hsbc"
+            },
+            {
+              "id": "20261222-oil-1221",
+              "impactRank": 9,
+              "title": "국제유가: 브렌트 90달러 아래로 후퇴(장중), 중동 해상운송 리스크 부각. 정산가는 매체별 상이",
+              "summary": "12/21 브렌트는 장중 90달러 하회, WTI 2월물은 80.67달러 안팎으로 보합(Invezz). 정산가는 브렌트 90.61달러·WTI 81.94달러(The Circuitry, 날짜 표기 불명확) 등 매체마다 다름. WTI 1월물은 이날 만기.",
+              "issuer": "ICE·CME(시세)",
+              "region": "foreign",
+              "announcedAt": "2026-12-21",
+              "publishedAt": "2026-12-21",
+              "checkedAt": "2026-12-22T08:05:50+09:00",
+              "sourceName": "Invezz",
+              "sourceUrl": "https://invezz.com/in/news/2026/12/21/oil-price-today-brent-retreats-below-dollar90-as-middle-east-shipping-risks-mount/",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "The Circuitry",
+                  "url": "https://thecircuitry.to/article/brent-settles-at-9061-and-wti-at-8194-on-middle-east-attacks-mxxsllq9"
+                }
+              ],
+              "category": "원자재",
+              "market": "US,KR",
+              "relatedThemes": [
+                "유가",
+                "중동"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "확인 안 됨"
+              },
+              "causalityNote": "매체 해석",
+              "status": "출처불일치",
+              "eventKey": "oil-1221",
+              "factKey": "brent-below-90"
+            }
+          ],
+          "domesticNews": [
+            {
+              "id": "20261222-kr-exports-1220",
+              "impactRank": 2,
+              "title": "12월 1~20일 수출 788.6억달러(+83.5%) 역대 최대, 반도체 392.8억달러(+237.3%)·비중 49.8%",
+              "summary": "관세청 12/21 발표 잠정치. 일평균 수출 50.9억달러(+95.4%), 조업일수 하루 적음. 연초 이후 누적 수출 1조1,306.7억달러(+65.6%, 일부 매체 65.5%). 국내 매체는 이를 코스피 급등 배경으로 거론.",
+              "issuer": "관세청",
+              "region": "domestic",
+              "announcedAt": "2026-12-21",
+              "publishedAt": "2026-12-21",
+              "checkedAt": "2026-12-22T08:05:50+09:00",
+              "sourceName": "서울경제",
+              "sourceUrl": "https://m.sedaily.com/article/20129055",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "이투데이",
+                  "url": "https://www.etoday.co.kr/news/view/2663260"
+                },
+                {
+                  "name": "뉴데일리",
+                  "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150059.html"
+                },
+                {
+                  "name": "아시아경제",
+                  "url": "https://view.asiae.co.kr/article/2026122109441084799"
+                }
+              ],
+              "category": "경제지표",
+              "market": "KR",
+              "relatedThemes": [
+                "수출",
+                "반도체"
+              ],
+              "relatedStocks": [
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "삼성전자 +4.21%(185,600원), SK하이닉스 +1.80%(1,247,000원) (12/21 종가, 매체 보도)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "kr-exports-1220",
+              "factKey": "exports-7886-semi-2373"
+            },
+            {
+              "id": "20261222-kospi-close-1221",
+              "impactRank": 5,
+              "title": "코스피 +2.72%(5,290.34) 마감, 장중 5,305.79. 코스닥 +1.64%(759.19). 외국인 12거래일 연속 순매도",
+              "summary": "12/21 기관 대규모 순매수(1조2,962억원, 매체별 1조4,769억원), 개인 -9,076억원, 외국인 -4,137억원. 운송장비·부품 +7.51%, 증권 +4.90%, 보험 +4.72%, 제약 -1.16%. 원·달러 환율 5.7원 내린 1,332.4원 주간 마감.",
+              "issuer": "한국거래소(시세)",
+              "region": "domestic",
+              "announcedAt": "2026-12-21T15:30:00+09:00",
+              "publishedAt": "2026-12-21",
+              "checkedAt": "2026-12-22T08:05:50+09:00",
+              "sourceName": "서울신문",
+              "sourceUrl": "https://www.seoul.co.kr/news/economy/securities/2026/12/21/20261221500215",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "인포스탁데일리(인베스팅닷컴)",
+                  "url": "https://kr.investing.com/news/stock-market-news/article-2215578"
+                },
+                {
+                  "name": "아시아경제",
+                  "url": "https://view.asiae.co.kr/article/2026122116025795689"
+                }
+              ],
+              "category": "지수",
+              "market": "KR",
+              "relatedThemes": [
+                "수급",
+                "환율"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "코스피 +2.72%, 코스닥 +1.64%(12/21 종가)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "kr-close-1221",
+              "factKey": "kospi-5290-272"
+            },
+            {
+              "id": "20261222-hyundai-surge-1221",
+              "impactRank": 6,
+              "title": "현대차 15% 안팎 급등(31만3천~31만4천원): 로봇(아틀라스)·KB증권 목표가 80만원·미 중국차 금지법 기대",
+              "summary": "12/21 현대차그룹주 일제히 상승. 기아가 CES 2027에서 휴머노이드 아틀라스 물류 도입 전략 공개 예고, KB증권은 현대차 목표가를 80만원으로 158% 상향. 미 의회를 통과한 커넥티드차량보안법(중국산 차 2042년까지 금지, 대통령 서명 여부 미확인)도 거론. 종가 등락률은 +14.86%와 +15.23%로 매체별 상이.",
+              "issuer": "현대자동차·KB증권",
+              "region": "domestic",
+              "announcedAt": "2026-12-21",
+              "publishedAt": "2026-12-21",
+              "checkedAt": "2026-12-22T08:05:50+09:00",
+              "sourceName": "한국경제",
+              "sourceUrl": "https://www.hankyung.com/article/2026122133256",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612211810563162"
+                },
+                {
+                  "name": "인베스팅닷컴",
+                  "url": "https://kr.investing.com/news/stock-market-news/article-93CH-2215466"
+                },
+                {
+                  "name": "CBS News",
+                  "url": "https://www.cbsnews.com/news/congress-chinese-car-ban-connected-vehicle-security-act/"
+                }
+              ],
+              "category": "기업",
+              "market": "KR",
+              "relatedThemes": [
+                "자동차",
+                "로봇",
+                "대중 규제"
+              ],
+              "relatedStocks": [
+                "현대차",
+                "기아",
+                "현대모비스"
+              ],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "현대차 +14.86%(31만3천원) / +15.23%(31만4천원) 매체별 상이(12/21)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "출처불일치",
+              "eventKey": "hyundai-1221",
+              "factKey": "hyundai-robot-kb-target"
             }
           ]
         }
