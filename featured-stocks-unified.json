@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-22T17:03:10+09:00",
+  "updatedAt": "2026-12-22T17:05:47+09:00",
   "navigation": {
     "previous": [
       {
@@ -7245,14 +7245,14 @@
           "schemaVersion": 3,
           "date": "2026-12-22",
           "slot": "16:00",
-          "asOf": "2026-12-22T17:01:48+09:00",
-          "publishedAt": "2026-12-22T17:03:09+09:00",
-          "releaseAt": "2026-12-22T17:03:09+09:00",
+          "asOf": "2026-12-22T17:04:35+09:00",
+          "publishedAt": "2026-12-22T17:05:46+09:00",
+          "releaseAt": "2026-12-22T17:05:46+09:00",
           "turnoverBasis": "KRX",
           "priceSession": "SOURCE_SNAPSHOT_UNVERIFIED",
           "verificationStatus": "web_search_unverified_user_review",
           "publicationMethod": "scheduled_web_search_unverified",
-          "dataSource": "네이버페이증권 모바일 시세 API(m.stock.naver.com) 거래대금 상위·상승률 상위, 지연 없음(delayTime 0). 17:01 KST 조회로 시간외 단일가가 반영된 값이며 정규장 15:30 종가와 다를 수 있음",
+          "dataSource": "네이버페이증권 모바일 시세 API(m.stock.naver.com), 지연 없음. 등락률은 분봉 15:30 체결가(정규장 종가)와 전일 종가로 계산. 거래대금은 17:04 KST 거래대금·상승률 상위 표 값으로 시간외 거래분 포함",
           "sourceUrls": [
             "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100",
             "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100",
@@ -7265,222 +7265,222 @@
             {
               "code": "005930",
               "name": "삼성전자",
-              "changeRate": -3.88,
-              "tradeAmount": 2458277000000,
-              "krxTradeAmount": 2458277000000,
+              "changeRate": -3.61,
+              "tradeAmount": 2461500000000,
+              "krxTradeAmount": 2461500000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/005930/minute"
             },
             {
               "code": "000660",
               "name": "SK하이닉스",
-              "changeRate": -5.45,
-              "tradeAmount": 2042318000000,
-              "krxTradeAmount": 2042318000000,
+              "changeRate": -5.21,
+              "tradeAmount": 2044558000000,
+              "krxTradeAmount": 2044558000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/000660/minute"
             },
             {
               "code": "273940",
               "name": "데스틴파워",
-              "changeRate": 37.67,
-              "tradeAmount": 1049549000000,
-              "krxTradeAmount": 1049549000000,
+              "changeRate": 44.5,
+              "tradeAmount": 1049817000000,
+              "krxTradeAmount": 1049817000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/273940/minute"
             },
             {
               "code": "005380",
               "name": "현대차",
-              "changeRate": -0.32,
-              "tradeAmount": 475412000000,
-              "krxTradeAmount": 475412000000,
+              "changeRate": 0.64,
+              "tradeAmount": 475679000000,
+              "krxTradeAmount": 475679000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/005380/minute"
             },
             {
               "code": "009150",
               "name": "삼성전기",
-              "changeRate": -5.8,
-              "tradeAmount": 322806000000,
-              "krxTradeAmount": 322806000000,
+              "changeRate": -5.7,
+              "tradeAmount": 322831000000,
+              "krxTradeAmount": 322831000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/009150/minute"
             },
             {
               "code": "006400",
               "name": "삼성SDI",
-              "changeRate": -6.38,
-              "tradeAmount": 277581000000,
-              "krxTradeAmount": 277581000000,
+              "changeRate": -6.17,
+              "tradeAmount": 277675000000,
+              "krxTradeAmount": 277675000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/006400/minute"
             },
             {
               "code": "054920",
               "name": "한컴위드",
-              "changeRate": 27.57,
-              "tradeAmount": 260235000000,
-              "krxTradeAmount": 260235000000,
+              "changeRate": 25.86,
+              "tradeAmount": 260605000000,
+              "krxTradeAmount": 260605000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/054920/minute"
             },
             {
               "code": "402340",
               "name": "SK스퀘어",
-              "changeRate": -5.99,
-              "tradeAmount": 256584000000,
-              "krxTradeAmount": 256584000000,
+              "changeRate": -5.86,
+              "tradeAmount": 256875000000,
+              "krxTradeAmount": 256875000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/402340/minute"
             },
             {
               "code": "053800",
               "name": "안랩",
-              "changeRate": 4.39,
-              "tradeAmount": 232472000000,
-              "krxTradeAmount": 232472000000,
+              "changeRate": 3.79,
+              "tradeAmount": 232485000000,
+              "krxTradeAmount": 232485000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/053800/minute"
             },
             {
               "code": "012330",
               "name": "현대모비스",
-              "changeRate": -0.22,
-              "tradeAmount": 188572000000,
-              "krxTradeAmount": 188572000000,
+              "changeRate": 0.78,
+              "tradeAmount": 188626000000,
+              "krxTradeAmount": 188626000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/012330/minute"
             },
             {
               "code": "271160",
               "name": "하나에어로",
-              "changeRate": 22.3,
-              "tradeAmount": 183728000000,
-              "krxTradeAmount": 183728000000,
+              "changeRate": 23.58,
+              "tradeAmount": 183855000000,
+              "krxTradeAmount": 183855000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/271160/minute"
             },
             {
               "code": "036930",
               "name": "주성엔지니어링",
-              "changeRate": -8.29,
-              "tradeAmount": 159053000000,
-              "krxTradeAmount": 159053000000,
+              "changeRate": -8.48,
+              "tradeAmount": 159301000000,
+              "krxTradeAmount": 159301000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/036930/minute"
             },
             {
               "code": "211270",
               "name": "AP위성",
               "changeRate": 29.97,
-              "tradeAmount": 141821000000,
-              "krxTradeAmount": 141821000000,
+              "tradeAmount": 141824000000,
+              "krxTradeAmount": 141824000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/211270/minute"
             },
             {
               "code": "018260",
               "name": "삼성에스디에스",
-              "changeRate": 0.52,
-              "tradeAmount": 127516000000,
-              "krxTradeAmount": 127516000000,
+              "changeRate": 1.03,
+              "tradeAmount": 127524000000,
+              "krxTradeAmount": 127524000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/018260/minute"
             },
             {
               "code": "000270",
               "name": "기아",
-              "changeRate": 2.52,
-              "tradeAmount": 122381000000,
-              "krxTradeAmount": 122381000000,
+              "changeRate": 3.68,
+              "tradeAmount": 122382000000,
+              "krxTradeAmount": 122382000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/000270/minute"
             },
             {
               "code": "480200",
               "name": "인터엑스",
-              "changeRate": -28.86,
-              "tradeAmount": 109901000000,
-              "krxTradeAmount": 109901000000,
+              "changeRate": -28.55,
+              "tradeAmount": 109949000000,
+              "krxTradeAmount": 109949000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/480200/minute"
             },
             {
               "code": "079550",
               "name": "LIG디펜스앤에어로스페이스",
-              "changeRate": 3.11,
-              "tradeAmount": 104136000000,
-              "krxTradeAmount": 104136000000,
+              "changeRate": 2.75,
+              "tradeAmount": 104138000000,
+              "krxTradeAmount": 104138000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/079550/minute"
             },
             {
               "code": "034020",
               "name": "두산에너빌리티",
-              "changeRate": -0.39,
-              "tradeAmount": 102110000000,
-              "krxTradeAmount": 102110000000,
+              "changeRate": 0.0,
+              "tradeAmount": 102137000000,
+              "krxTradeAmount": 102137000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/034020/minute"
             },
             {
               "code": "012450",
               "name": "한화에어로스페이스",
-              "changeRate": 3.72,
-              "tradeAmount": 101392000000,
-              "krxTradeAmount": 101392000000,
+              "changeRate": 3.86,
+              "tradeAmount": 101396000000,
+              "krxTradeAmount": 101396000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/012450/minute"
             },
             {
               "code": "064400",
               "name": "LG씨엔에스",
-              "changeRate": -0.61,
-              "tradeAmount": 98041000000,
-              "krxTradeAmount": 98041000000,
+              "changeRate": -0.1,
+              "tradeAmount": 98297000000,
+              "krxTradeAmount": 98297000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/064400/minute"
             },
             {
               "code": "356680",
@@ -7491,227 +7491,227 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/356680/minute"
             },
             {
               "code": "034730",
               "name": "SK",
               "changeRate": -4.71,
-              "tradeAmount": 93189000000,
-              "krxTradeAmount": 93189000000,
+              "tradeAmount": 93205000000,
+              "krxTradeAmount": 93205000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/034730/minute"
             },
             {
               "code": "267260",
               "name": "HD현대일렉트릭",
-              "changeRate": -3.68,
-              "tradeAmount": 90337000000,
-              "krxTradeAmount": 90337000000,
+              "changeRate": -2.98,
+              "tradeAmount": 90340000000,
+              "krxTradeAmount": 90340000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/267260/minute"
             },
             {
               "code": "068270",
               "name": "셀트리온",
-              "changeRate": 2.41,
+              "changeRate": 2.89,
               "tradeAmount": 90146000000,
               "krxTradeAmount": 90146000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/068270/minute"
             },
             {
               "code": "066570",
               "name": "LG전자",
-              "changeRate": -1.01,
-              "tradeAmount": 84767000000,
-              "krxTradeAmount": 84767000000,
+              "changeRate": -0.59,
+              "tradeAmount": 84826000000,
+              "krxTradeAmount": 84826000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/066570/minute"
             },
             {
               "code": "340450",
               "name": "지씨지놈",
-              "changeRate": 5.42,
-              "tradeAmount": 84374000000,
-              "krxTradeAmount": 84374000000,
+              "changeRate": 4.1,
+              "tradeAmount": 84435000000,
+              "krxTradeAmount": 84435000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/340450/minute"
             },
             {
               "code": "493410",
               "name": "넥스아이",
-              "changeRate": 14.85,
-              "tradeAmount": 83764000000,
-              "krxTradeAmount": 83764000000,
+              "changeRate": 16.17,
+              "tradeAmount": 83781000000,
+              "krxTradeAmount": 83781000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/493410/minute"
             },
             {
               "code": "042700",
               "name": "한미반도체",
-              "changeRate": -6.62,
-              "tradeAmount": 82610000000,
-              "krxTradeAmount": 82610000000,
+              "changeRate": -6.51,
+              "tradeAmount": 82650000000,
+              "krxTradeAmount": 82650000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/042700/minute"
             },
             {
               "code": "105560",
               "name": "KB금융",
-              "changeRate": 0.21,
-              "tradeAmount": 80717000000,
-              "krxTradeAmount": 80717000000,
+              "changeRate": -0.07,
+              "tradeAmount": 80718000000,
+              "krxTradeAmount": 80718000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/105560/minute"
             },
             {
               "code": "207940",
               "name": "삼성바이오로직스",
-              "changeRate": 2.64,
+              "changeRate": 2.93,
               "tradeAmount": 80142000000,
               "krxTradeAmount": 80142000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/207940/minute"
             },
             {
               "code": "028050",
               "name": "삼성E&A",
-              "changeRate": -0.83,
-              "tradeAmount": 77081000000,
-              "krxTradeAmount": 77081000000,
+              "changeRate": -0.28,
+              "tradeAmount": 77112000000,
+              "krxTradeAmount": 77112000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/028050/minute"
             },
             {
               "code": "047810",
               "name": "한국항공우주",
-              "changeRate": 6.02,
-              "tradeAmount": 74904000000,
-              "krxTradeAmount": 74904000000,
+              "changeRate": 6.93,
+              "tradeAmount": 74905000000,
+              "krxTradeAmount": 74905000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/047810/minute"
             },
             {
               "code": "277810",
               "name": "레인보우로보틱스",
-              "changeRate": -5.11,
-              "tradeAmount": 72819000000,
-              "krxTradeAmount": 72819000000,
+              "changeRate": -4.74,
+              "tradeAmount": 72821000000,
+              "krxTradeAmount": 72821000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/277810/minute"
             },
             {
               "code": "035420",
               "name": "NAVER",
-              "changeRate": -0.7,
-              "tradeAmount": 66532000000,
-              "krxTradeAmount": 66532000000,
+              "changeRate": -0.51,
+              "tradeAmount": 66544000000,
+              "krxTradeAmount": 66544000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/035420/minute"
             },
             {
               "code": "038290",
               "name": "마크로젠",
-              "changeRate": 11.9,
-              "tradeAmount": 64921000000,
-              "krxTradeAmount": 64921000000,
+              "changeRate": 14.01,
+              "tradeAmount": 64922000000,
+              "krxTradeAmount": 64922000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/038290/minute"
             },
             {
               "code": "203650",
               "name": "드림시큐리티",
               "changeRate": -0.65,
-              "tradeAmount": 62379000000,
-              "krxTradeAmount": 62379000000,
+              "tradeAmount": 62422000000,
+              "krxTradeAmount": 62422000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/203650/minute"
             },
             {
               "code": "261780",
               "name": "아리바이오랩",
-              "changeRate": 4.93,
-              "tradeAmount": 60013000000,
-              "krxTradeAmount": 60013000000,
+              "changeRate": 6.4,
+              "tradeAmount": 60025000000,
+              "krxTradeAmount": 60025000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/261780/minute"
             },
             {
               "code": "028260",
               "name": "삼성물산",
-              "changeRate": -0.95,
-              "tradeAmount": 59812000000,
-              "krxTradeAmount": 59812000000,
+              "changeRate": -0.79,
+              "tradeAmount": 59822000000,
+              "krxTradeAmount": 59822000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/028260/minute"
             },
             {
               "code": "353200",
               "name": "대덕전자",
-              "changeRate": -6.91,
-              "tradeAmount": 58810000000,
-              "krxTradeAmount": 58810000000,
+              "changeRate": -6.56,
+              "tradeAmount": 58872000000,
+              "krxTradeAmount": 58872000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/353200/minute"
             },
             {
               "code": "012210",
               "name": "삼미금속",
-              "changeRate": -1.87,
-              "tradeAmount": 57845000000,
-              "krxTradeAmount": 57845000000,
+              "changeRate": -1.38,
+              "tradeAmount": 57851000000,
+              "krxTradeAmount": 57851000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/012210/minute"
             },
             {
               "code": "329180",
               "name": "HD현대중공업",
               "changeRate": 1.45,
-              "tradeAmount": 54778000000,
-              "krxTradeAmount": 54778000000,
+              "tradeAmount": 54806000000,
+              "krxTradeAmount": 54806000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/329180/minute"
             },
             {
               "code": "263860",
@@ -7722,227 +7722,227 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/263860/minute"
             },
             {
               "code": "373220",
               "name": "LG에너지솔루션",
-              "changeRate": -0.99,
-              "tradeAmount": 49953000000,
-              "krxTradeAmount": 49953000000,
+              "changeRate": -0.43,
+              "tradeAmount": 49972000000,
+              "krxTradeAmount": 49972000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/373220/minute"
             },
             {
               "code": "100790",
               "name": "미래에셋벤처투자",
-              "changeRate": 8.09,
-              "tradeAmount": 49578000000,
-              "krxTradeAmount": 49578000000,
+              "changeRate": 7.6,
+              "tradeAmount": 49617000000,
+              "krxTradeAmount": 49617000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/100790/minute"
             },
             {
               "code": "032830",
               "name": "삼성생명",
-              "changeRate": -2.82,
+              "changeRate": -2.46,
               "tradeAmount": 49398000000,
               "krxTradeAmount": 49398000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/032830/minute"
             },
             {
               "code": "010120",
               "name": "LS ELECTRIC",
-              "changeRate": -2.3,
-              "tradeAmount": 49247000000,
-              "krxTradeAmount": 49247000000,
+              "changeRate": -1.72,
+              "tradeAmount": 49255000000,
+              "krxTradeAmount": 49255000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/010120/minute"
             },
             {
               "code": "030530",
               "name": "원익홀딩스",
               "changeRate": -4.34,
-              "tradeAmount": 49021000000,
-              "krxTradeAmount": 49021000000,
+              "tradeAmount": 49040000000,
+              "krxTradeAmount": 49040000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/030530/minute"
             },
             {
               "code": "298040",
               "name": "효성중공업",
-              "changeRate": -1.35,
-              "tradeAmount": 46973000000,
-              "krxTradeAmount": 46973000000,
+              "changeRate": -0.76,
+              "tradeAmount": 46988000000,
+              "krxTradeAmount": 46988000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/298040/minute"
             },
             {
               "code": "468530",
               "name": "프로티나",
-              "changeRate": -5.78,
-              "tradeAmount": 46840000000,
-              "krxTradeAmount": 46840000000,
+              "changeRate": -5.48,
+              "tradeAmount": 46876000000,
+              "krxTradeAmount": 46876000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/468530/minute"
             },
             {
               "code": "017670",
               "name": "SK텔레콤",
-              "changeRate": -1.22,
-              "tradeAmount": 46719000000,
-              "krxTradeAmount": 46719000000,
+              "changeRate": -0.82,
+              "tradeAmount": 46724000000,
+              "krxTradeAmount": 46724000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/017670/minute"
             },
             {
               "code": "443670",
               "name": "에스피소프트",
-              "changeRate": 0.96,
-              "tradeAmount": 46163000000,
-              "krxTradeAmount": 46163000000,
+              "changeRate": 0.41,
+              "tradeAmount": 46179000000,
+              "krxTradeAmount": 46179000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/443670/minute"
             },
             {
               "code": "010140",
               "name": "삼성중공업",
-              "changeRate": 0.13,
-              "tradeAmount": 45991000000,
-              "krxTradeAmount": 45991000000,
+              "changeRate": 0.37,
+              "tradeAmount": 46005000000,
+              "krxTradeAmount": 46005000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/010140/minute"
             },
             {
               "code": "009540",
               "name": "HD한국조선해양",
-              "changeRate": 2.29,
+              "changeRate": 1.91,
               "tradeAmount": 45556000000,
               "krxTradeAmount": 45556000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/009540/minute"
             },
             {
               "code": "003670",
               "name": "포스코퓨처엠",
-              "changeRate": -1.42,
-              "tradeAmount": 43130000000,
-              "krxTradeAmount": 43130000000,
+              "changeRate": -1.14,
+              "tradeAmount": 43133000000,
+              "krxTradeAmount": 43133000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/003670/minute"
             },
             {
               "code": "003490",
               "name": "대한항공",
-              "changeRate": 0.0,
-              "tradeAmount": 43041000000,
-              "krxTradeAmount": 43041000000,
+              "changeRate": 0.51,
+              "tradeAmount": 43048000000,
+              "krxTradeAmount": 43048000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/003490/minute"
             },
             {
               "code": "272210",
               "name": "한화시스템",
-              "changeRate": 0.0,
-              "tradeAmount": 42762000000,
-              "krxTradeAmount": 42762000000,
+              "changeRate": 0.14,
+              "tradeAmount": 42776000000,
+              "krxTradeAmount": 42776000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/272210/minute"
             },
             {
               "code": "196170",
               "name": "알테오젠",
               "changeRate": -0.99,
-              "tradeAmount": 42100000000,
-              "krxTradeAmount": 42100000000,
+              "tradeAmount": 42125000000,
+              "krxTradeAmount": 42125000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/196170/minute"
             },
             {
               "code": "010170",
               "name": "대한광통신",
-              "changeRate": -5.27,
-              "tradeAmount": 41779000000,
-              "krxTradeAmount": 41779000000,
+              "changeRate": -5.2,
+              "tradeAmount": 41805000000,
+              "krxTradeAmount": 41805000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/010170/minute"
             },
             {
               "code": "042660",
               "name": "한화오션",
-              "changeRate": -0.38,
-              "tradeAmount": 41045000000,
-              "krxTradeAmount": 41045000000,
+              "changeRate": 0.0,
+              "tradeAmount": 41065000000,
+              "krxTradeAmount": 41065000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/042660/minute"
             },
             {
               "code": "033240",
               "name": "자화전자",
-              "changeRate": 4.46,
-              "tradeAmount": 40713000000,
-              "krxTradeAmount": 40713000000,
+              "changeRate": 5.31,
+              "tradeAmount": 40724000000,
+              "krxTradeAmount": 40724000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/033240/minute"
             },
             {
               "code": "307950",
               "name": "현대오토에버",
-              "changeRate": -2.32,
-              "tradeAmount": 40528000000,
-              "krxTradeAmount": 40528000000,
+              "changeRate": -1.58,
+              "tradeAmount": 40531000000,
+              "krxTradeAmount": 40531000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/307950/minute"
             },
             {
               "code": "064350",
               "name": "현대로템",
               "changeRate": 2.14,
-              "tradeAmount": 40341000000,
-              "krxTradeAmount": 40341000000,
+              "tradeAmount": 40342000000,
+              "krxTradeAmount": 40342000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/064350/minute"
             },
             {
               "code": "053300",
@@ -7953,29 +7953,29 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/053300/minute"
             },
             {
               "code": "222800",
               "name": "심텍",
-              "changeRate": -6.46,
+              "changeRate": -5.83,
+              "tradeAmount": 39208000000,
+              "krxTradeAmount": 39208000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/222800/minute"
+            },
+            {
+              "code": "086790",
+              "name": "하나금융지주",
+              "changeRate": 0.18,
               "tradeAmount": 39182000000,
               "krxTradeAmount": 39182000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
-            },
-            {
-              "code": "086790",
-              "name": "하나금융지주",
-              "changeRate": -0.27,
-              "tradeAmount": 39181000000,
-              "krxTradeAmount": 39181000000,
-              "rateMarket": "KRX",
-              "priceMarket": "KRX",
-              "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/086790/minute"
             },
             {
               "code": "005490",
@@ -7986,40 +7986,40 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/005490/minute"
             },
             {
               "code": "011070",
               "name": "LG이노텍",
-              "changeRate": -1.62,
-              "tradeAmount": 38739000000,
-              "krxTradeAmount": 38739000000,
+              "changeRate": -1.18,
+              "tradeAmount": 38745000000,
+              "krxTradeAmount": 38745000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/011070/minute"
             },
             {
               "code": "053580",
               "name": "웹케시",
-              "changeRate": 6.28,
-              "tradeAmount": 38500000000,
-              "krxTradeAmount": 38500000000,
+              "changeRate": 7.35,
+              "tradeAmount": 38503000000,
+              "krxTradeAmount": 38503000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/053580/minute"
             },
             {
               "code": "437730",
               "name": "삼현",
-              "changeRate": -2.76,
-              "tradeAmount": 38460000000,
-              "krxTradeAmount": 38460000000,
+              "changeRate": -2.63,
+              "tradeAmount": 38468000000,
+              "krxTradeAmount": 38468000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/437730/minute"
             },
             {
               "code": "456010",
@@ -8030,183 +8030,183 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/456010/minute"
             },
             {
               "code": "015760",
               "name": "한국전력",
-              "changeRate": -2.95,
-              "tradeAmount": 38339000000,
-              "krxTradeAmount": 38339000000,
+              "changeRate": -3.31,
+              "tradeAmount": 38351000000,
+              "krxTradeAmount": 38351000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/015760/minute"
             },
             {
               "code": "007660",
               "name": "이수페타시스",
-              "changeRate": -5.94,
-              "tradeAmount": 37894000000,
-              "krxTradeAmount": 37894000000,
+              "changeRate": -5.56,
+              "tradeAmount": 37921000000,
+              "krxTradeAmount": 37921000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/007660/minute"
+            },
+            {
+              "code": "000150",
+              "name": "두산",
+              "changeRate": -2.53,
+              "tradeAmount": 37751000000,
+              "krxTradeAmount": 37751000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/000150/minute"
             },
             {
               "code": "000810",
               "name": "삼성화재",
-              "changeRate": -1.19,
+              "changeRate": -0.68,
               "tradeAmount": 37738000000,
               "krxTradeAmount": 37738000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/000810/minute"
             },
             {
               "code": "150900",
               "name": "파수AI",
-              "changeRate": 9.64,
-              "tradeAmount": 37603000000,
-              "krxTradeAmount": 37603000000,
+              "changeRate": 8.51,
+              "tradeAmount": 37661000000,
+              "krxTradeAmount": 37661000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
-            },
-            {
-              "code": "000150",
-              "name": "두산",
-              "changeRate": -2.97,
-              "tradeAmount": 37393000000,
-              "krxTradeAmount": 37393000000,
-              "rateMarket": "KRX",
-              "priceMarket": "KRX",
-              "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/150900/minute"
             },
             {
               "code": "204320",
               "name": "HL만도",
-              "changeRate": 1.93,
-              "tradeAmount": 37007000000,
-              "krxTradeAmount": 37007000000,
+              "changeRate": 2.6,
+              "tradeAmount": 37037000000,
+              "krxTradeAmount": 37037000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/204320/minute"
             },
             {
               "code": "033780",
               "name": "KT&G",
-              "changeRate": -0.75,
+              "changeRate": -0.5,
               "tradeAmount": 36871000000,
               "krxTradeAmount": 36871000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/033780/minute"
             },
             {
               "code": "108490",
               "name": "로보티즈",
-              "changeRate": -3.12,
-              "tradeAmount": 36326000000,
-              "krxTradeAmount": 36326000000,
+              "changeRate": -3.3,
+              "tradeAmount": 36330000000,
+              "krxTradeAmount": 36330000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/108490/minute"
             },
             {
               "code": "087010",
               "name": "펩트론",
-              "changeRate": 10.71,
-              "tradeAmount": 36169000000,
-              "krxTradeAmount": 36169000000,
+              "changeRate": 10.93,
+              "tradeAmount": 36172000000,
+              "krxTradeAmount": 36172000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/087010/minute"
             },
             {
               "code": "055550",
               "name": "신한지주",
-              "changeRate": 0.12,
-              "tradeAmount": 35728000000,
-              "krxTradeAmount": 35728000000,
+              "changeRate": 0.36,
+              "tradeAmount": 35729000000,
+              "krxTradeAmount": 35729000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/055550/minute"
             },
             {
               "code": "403870",
               "name": "HPSP",
-              "changeRate": -5.17,
-              "tradeAmount": 35410000000,
-              "krxTradeAmount": 35410000000,
+              "changeRate": -4.72,
+              "tradeAmount": 35424000000,
+              "krxTradeAmount": 35424000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/403870/minute"
             },
             {
               "code": "352820",
               "name": "하이브",
-              "changeRate": 3.64,
-              "tradeAmount": 35252000000,
-              "krxTradeAmount": 35252000000,
+              "changeRate": 3.7,
+              "tradeAmount": 35263000000,
+              "krxTradeAmount": 35263000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/352820/minute"
             },
             {
               "code": "086520",
               "name": "에코프로",
-              "changeRate": -1.24,
-              "tradeAmount": 34655000000,
-              "krxTradeAmount": 34655000000,
+              "changeRate": -1.11,
+              "tradeAmount": 34675000000,
+              "krxTradeAmount": 34675000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/086520/minute"
             },
             {
               "code": "240810",
               "name": "원익IPS",
               "changeRate": -6.87,
-              "tradeAmount": 34012000000,
-              "krxTradeAmount": 34012000000,
+              "tradeAmount": 34044000000,
+              "krxTradeAmount": 34044000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/240810/minute"
             },
             {
               "code": "035720",
               "name": "카카오",
-              "changeRate": 0.33,
-              "tradeAmount": 33889000000,
-              "krxTradeAmount": 33889000000,
+              "changeRate": 0.16,
+              "tradeAmount": 33894000000,
+              "krxTradeAmount": 33894000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/035720/minute"
             },
             {
               "code": "347700",
               "name": "스피어",
-              "changeRate": -0.19,
-              "tradeAmount": 32956000000,
-              "krxTradeAmount": 32956000000,
+              "changeRate": 0.37,
+              "tradeAmount": 32958000000,
+              "krxTradeAmount": 32958000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/347700/minute"
             },
             {
               "code": "498150",
@@ -8217,18 +8217,18 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/498150/minute"
             },
             {
               "code": "115440",
               "name": "우리넷",
-              "changeRate": 0.26,
-              "tradeAmount": 32274000000,
-              "krxTradeAmount": 32274000000,
+              "changeRate": 0.85,
+              "tradeAmount": 32280000000,
+              "krxTradeAmount": 32280000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/115440/minute"
             },
             {
               "code": "004170",
@@ -8239,84 +8239,84 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/004170/minute"
             },
             {
               "code": "080220",
               "name": "제주반도체",
-              "changeRate": -6.99,
-              "tradeAmount": 31376000000,
-              "krxTradeAmount": 31376000000,
+              "changeRate": -7.35,
+              "tradeAmount": 31573000000,
+              "krxTradeAmount": 31573000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/080220/minute"
             },
             {
               "code": "218410",
               "name": "RFHIC",
-              "changeRate": -3.93,
-              "tradeAmount": 30757000000,
-              "krxTradeAmount": 30757000000,
+              "changeRate": -3.34,
+              "tradeAmount": 30763000000,
+              "krxTradeAmount": 30763000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/218410/minute"
             },
             {
               "code": "042510",
               "name": "라온시큐어",
-              "changeRate": -0.59,
-              "tradeAmount": 28713000000,
-              "krxTradeAmount": 28713000000,
+              "changeRate": -1.37,
+              "tradeAmount": 28756000000,
+              "krxTradeAmount": 28756000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/042510/minute"
+            },
+            {
+              "code": "451250",
+              "name": "삐아",
+              "changeRate": 5.64,
+              "tradeAmount": 28079000000,
+              "krxTradeAmount": 28079000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/451250/minute"
             },
             {
               "code": "083650",
               "name": "비에이치아이",
               "changeRate": 7.77,
-              "tradeAmount": 28059000000,
-              "krxTradeAmount": 28059000000,
+              "tradeAmount": 28061000000,
+              "krxTradeAmount": 28061000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
-            },
-            {
-              "code": "451250",
-              "name": "삐아",
-              "changeRate": 3.94,
-              "tradeAmount": 28059000000,
-              "krxTradeAmount": 28059000000,
-              "rateMarket": "KRX",
-              "priceMarket": "KRX",
-              "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/083650/minute"
             },
             {
               "code": "298380",
               "name": "에이비엘바이오",
-              "changeRate": 0.57,
-              "tradeAmount": 27563000000,
-              "krxTradeAmount": 27563000000,
+              "changeRate": 0.76,
+              "tradeAmount": 27566000000,
+              "krxTradeAmount": 27566000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/298380/minute"
             },
             {
               "code": "356860",
               "name": "티엘비",
-              "changeRate": -6.27,
-              "tradeAmount": 26445000000,
-              "krxTradeAmount": 26445000000,
+              "changeRate": -5.22,
+              "tradeAmount": 26476000000,
+              "krxTradeAmount": 26476000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/356860/minute"
             },
             {
               "code": "310210",
@@ -8327,161 +8327,161 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/310210/minute"
             },
             {
               "code": "052400",
               "name": "코나아이",
-              "changeRate": 6.45,
-              "tradeAmount": 25959000000,
-              "krxTradeAmount": 25959000000,
+              "changeRate": 6.76,
+              "tradeAmount": 25975000000,
+              "krxTradeAmount": 25975000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/052400/minute"
             },
             {
               "code": "060720",
               "name": "KH바텍",
-              "changeRate": 2.53,
-              "tradeAmount": 25660000000,
-              "krxTradeAmount": 25660000000,
+              "changeRate": 3.43,
+              "tradeAmount": 25663000000,
+              "krxTradeAmount": 25663000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/060720/minute"
             },
             {
               "code": "347850",
               "name": "디앤디파마텍",
-              "changeRate": 0.38,
-              "tradeAmount": 24721000000,
-              "krxTradeAmount": 24721000000,
+              "changeRate": 0.0,
+              "tradeAmount": 24733000000,
+              "krxTradeAmount": 24733000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/347850/minute"
             },
             {
               "code": "189300",
               "name": "인텔리안테크",
-              "changeRate": 9.06,
-              "tradeAmount": 24717000000,
-              "krxTradeAmount": 24717000000,
+              "changeRate": 10.12,
+              "tradeAmount": 24718000000,
+              "krxTradeAmount": 24718000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/189300/minute"
             },
             {
               "code": "095610",
               "name": "테스",
-              "changeRate": -8.12,
-              "tradeAmount": 24607000000,
-              "krxTradeAmount": 24607000000,
+              "changeRate": -8.13,
+              "tradeAmount": 24622000000,
+              "krxTradeAmount": 24622000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/095610/minute"
             },
             {
               "code": "226950",
               "name": "올릭스",
-              "changeRate": -2.5,
-              "tradeAmount": 24519000000,
-              "krxTradeAmount": 24519000000,
+              "changeRate": -2.93,
+              "tradeAmount": 24529000000,
+              "krxTradeAmount": 24529000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/226950/minute"
             },
             {
               "code": "058610",
               "name": "에스피지",
-              "changeRate": 0.09,
-              "tradeAmount": 24470000000,
-              "krxTradeAmount": 24470000000,
+              "changeRate": 0.66,
+              "tradeAmount": 24483000000,
+              "krxTradeAmount": 24483000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/058610/minute"
             },
             {
               "code": "032190",
               "name": "다우데이타",
-              "changeRate": 0.0,
-              "tradeAmount": 24009000000,
-              "krxTradeAmount": 24009000000,
+              "changeRate": 0.2,
+              "tradeAmount": 24061000000,
+              "krxTradeAmount": 24061000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/032190/minute"
             },
             {
               "code": "462860",
               "name": "더즌",
-              "changeRate": 0.62,
+              "changeRate": 1.86,
               "tradeAmount": 23720000000,
               "krxTradeAmount": 23720000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/462860/minute"
             },
             {
               "code": "059210",
               "name": "메타바이오메드",
-              "changeRate": -10.18,
-              "tradeAmount": 23398000000,
-              "krxTradeAmount": 23398000000,
+              "changeRate": -10.67,
+              "tradeAmount": 23421000000,
+              "krxTradeAmount": 23421000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/059210/minute"
             },
             {
               "code": "160190",
               "name": "하이젠알앤엠",
-              "changeRate": 11.01,
-              "tradeAmount": 23349000000,
-              "krxTradeAmount": 23349000000,
+              "changeRate": 11.55,
+              "tradeAmount": 23353000000,
+              "krxTradeAmount": 23353000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/160190/minute"
             },
             {
               "code": "049480",
               "name": "오픈베이스",
               "changeRate": -2.47,
-              "tradeAmount": 22537000000,
-              "krxTradeAmount": 22537000000,
+              "tradeAmount": 22542000000,
+              "krxTradeAmount": 22542000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/049480/minute"
             },
             {
               "code": "030520",
               "name": "한컴",
-              "changeRate": 6.16,
-              "tradeAmount": 22417000000,
-              "krxTradeAmount": 22417000000,
+              "changeRate": 5.17,
+              "tradeAmount": 22431000000,
+              "krxTradeAmount": 22431000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/030520/minute"
             },
             {
               "code": "474170",
               "name": "루미르",
-              "changeRate": 20.0,
-              "tradeAmount": 22101000000,
-              "krxTradeAmount": 22101000000,
+              "changeRate": 17.88,
+              "tradeAmount": 22122000000,
+              "krxTradeAmount": 22122000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/474170/minute"
             },
             {
               "code": "092870",
@@ -8492,216 +8492,227 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/092870/minute"
             },
             {
               "code": "126640",
               "name": "화신정공",
-              "changeRate": 1.93,
-              "tradeAmount": 21713000000,
-              "krxTradeAmount": 21713000000,
+              "changeRate": 2.32,
+              "tradeAmount": 21720000000,
+              "krxTradeAmount": 21720000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/126640/minute"
             },
             {
               "code": "204270",
               "name": "제이앤티씨",
-              "changeRate": 1.26,
-              "tradeAmount": 21436000000,
-              "krxTradeAmount": 21436000000,
+              "changeRate": 2.31,
+              "tradeAmount": 21461000000,
+              "krxTradeAmount": 21461000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/204270/minute"
             },
             {
               "code": "247540",
               "name": "에코프로비엠",
-              "changeRate": -3.9,
-              "tradeAmount": 21373000000,
-              "krxTradeAmount": 21373000000,
+              "changeRate": -3.7,
+              "tradeAmount": 21383000000,
+              "krxTradeAmount": 21383000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/247540/minute"
             },
             {
               "code": "328130",
               "name": "루닛",
-              "changeRate": -4.24,
-              "tradeAmount": 21156000000,
-              "krxTradeAmount": 21156000000,
+              "changeRate": -3.77,
+              "tradeAmount": 21157000000,
+              "krxTradeAmount": 21157000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/328130/minute"
             },
             {
               "code": "050890",
               "name": "쏠리드",
-              "changeRate": -1.62,
-              "tradeAmount": 20687000000,
-              "krxTradeAmount": 20687000000,
+              "changeRate": -1.35,
+              "tradeAmount": 20708000000,
+              "krxTradeAmount": 20708000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/050890/minute"
             },
             {
               "code": "319660",
               "name": "피에스케이",
-              "changeRate": -8.8,
-              "tradeAmount": 20606000000,
-              "krxTradeAmount": 20606000000,
+              "changeRate": -8.49,
+              "tradeAmount": 20608000000,
+              "krxTradeAmount": 20608000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/319660/minute"
             },
             {
               "code": "056360",
               "name": "코위버",
-              "changeRate": 9.86,
-              "tradeAmount": 20550000000,
-              "krxTradeAmount": 20550000000,
+              "changeRate": 9.98,
+              "tradeAmount": 20571000000,
+              "krxTradeAmount": 20571000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/056360/minute"
             },
             {
               "code": "039030",
               "name": "이오테크닉스",
-              "changeRate": -5.81,
-              "tradeAmount": 18534000000,
-              "krxTradeAmount": 18534000000,
+              "changeRate": -5.49,
+              "tradeAmount": 18535000000,
+              "krxTradeAmount": 18535000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/039030/minute"
             },
             {
               "code": "178320",
               "name": "서진시스템",
-              "changeRate": -5.22,
-              "tradeAmount": 18496000000,
-              "krxTradeAmount": 18496000000,
+              "changeRate": -5.56,
+              "tradeAmount": 18511000000,
+              "krxTradeAmount": 18511000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/178320/minute"
             },
             {
               "code": "232140",
               "name": "와이씨",
-              "changeRate": -4.35,
-              "tradeAmount": 18229000000,
-              "krxTradeAmount": 18229000000,
+              "changeRate": -4.29,
+              "tradeAmount": 18237000000,
+              "krxTradeAmount": 18237000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/232140/minute"
+            },
+            {
+              "code": "031980",
+              "name": "피에스케이홀딩스",
+              "changeRate": -6.37,
+              "tradeAmount": 18144000000,
+              "krxTradeAmount": 18144000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/031980/minute"
             },
             {
               "code": "078600",
               "name": "대주전자재료",
-              "changeRate": -2.84,
+              "changeRate": -2.65,
               "tradeAmount": 18122000000,
               "krxTradeAmount": 18122000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
-            },
-            {
-              "code": "031980",
-              "name": "피에스케이홀딩스",
-              "changeRate": -6.79,
-              "tradeAmount": 18121000000,
-              "krxTradeAmount": 18121000000,
-              "rateMarket": "KRX",
-              "priceMarket": "KRX",
-              "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/078600/minute"
             },
             {
               "code": "067310",
               "name": "하나마이크론",
-              "changeRate": -6.22,
-              "tradeAmount": 17946000000,
-              "krxTradeAmount": 17946000000,
+              "changeRate": -6.43,
+              "tradeAmount": 17967000000,
+              "krxTradeAmount": 17967000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/067310/minute"
             },
             {
               "code": "043260",
               "name": "성호전자",
-              "changeRate": -5.84,
-              "tradeAmount": 17492000000,
-              "krxTradeAmount": 17492000000,
+              "changeRate": -5.68,
+              "tradeAmount": 17516000000,
+              "krxTradeAmount": 17516000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/043260/minute"
+            },
+            {
+              "code": "241520",
+              "name": "DSC인베스트먼트",
+              "changeRate": 0.0,
+              "tradeAmount": 17471000000,
+              "krxTradeAmount": 17471000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/241520/minute"
             },
             {
               "code": "332570",
               "name": "PS일렉트로닉스",
-              "changeRate": -0.37,
-              "tradeAmount": 17338000000,
-              "krxTradeAmount": 17338000000,
+              "changeRate": 0.0,
+              "tradeAmount": 17340000000,
+              "krxTradeAmount": 17340000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/332570/minute"
             },
             {
               "code": "000250",
               "name": "삼천당제약",
-              "changeRate": -5.73,
-              "tradeAmount": 17187000000,
-              "krxTradeAmount": 17187000000,
+              "changeRate": -5.98,
+              "tradeAmount": 17196000000,
+              "krxTradeAmount": 17196000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/000250/minute"
             },
             {
               "code": "439960",
               "name": "코스모로보틱스",
-              "changeRate": 3.4,
-              "tradeAmount": 17040000000,
-              "krxTradeAmount": 17040000000,
+              "changeRate": 4.25,
+              "tradeAmount": 17047000000,
+              "krxTradeAmount": 17047000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/439960/minute"
             },
             {
               "code": "445680",
               "name": "큐리옥스바이오시스템즈",
-              "changeRate": 4.31,
-              "tradeAmount": 16927000000,
-              "krxTradeAmount": 16927000000,
+              "changeRate": 3.77,
+              "tradeAmount": 16945000000,
+              "krxTradeAmount": 16945000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/445680/minute"
             },
             {
               "code": "000880",
               "name": "한화",
-              "changeRate": 5.9,
+              "changeRate": 5.57,
               "tradeAmount": 16807000000,
               "krxTradeAmount": 16807000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/000880/minute"
             },
             {
               "code": "471800",
@@ -8712,128 +8723,117 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
-            },
-            {
-              "code": "241520",
-              "name": "DSC인베스트먼트",
-              "changeRate": 13.84,
-              "tradeAmount": 16559000000,
-              "krxTradeAmount": 16559000000,
-              "rateMarket": "KRX",
-              "priceMarket": "KRX",
-              "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/471800/minute"
             },
             {
               "code": "073490",
               "name": "LIG아큐버",
               "changeRate": 0.0,
-              "tradeAmount": 16512000000,
-              "krxTradeAmount": 16512000000,
+              "tradeAmount": 16516000000,
+              "krxTradeAmount": 16516000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/073490/minute"
             },
             {
               "code": "014950",
               "name": "삼익제약",
-              "changeRate": 2.52,
-              "tradeAmount": 16127000000,
-              "krxTradeAmount": 16127000000,
+              "changeRate": 2.66,
+              "tradeAmount": 16132000000,
+              "krxTradeAmount": 16132000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/014950/minute"
             },
             {
               "code": "125490",
               "name": "한라캐스트",
-              "changeRate": -5.12,
-              "tradeAmount": 16107000000,
-              "krxTradeAmount": 16107000000,
+              "changeRate": -5.19,
+              "tradeAmount": 16125000000,
+              "krxTradeAmount": 16125000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/125490/minute"
             },
             {
               "code": "394800",
               "name": "쓰리빌리언",
               "changeRate": -11.88,
-              "tradeAmount": 15895000000,
-              "krxTradeAmount": 15895000000,
+              "tradeAmount": 15898000000,
+              "krxTradeAmount": 15898000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/394800/minute"
             },
             {
               "code": "488280",
               "name": "에스투더블유",
-              "changeRate": 0.49,
-              "tradeAmount": 15240000000,
-              "krxTradeAmount": 15240000000,
+              "changeRate": 0.74,
+              "tradeAmount": 15241000000,
+              "krxTradeAmount": 15241000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/488280/minute"
             },
             {
               "code": "950160",
               "name": "코오롱티슈진",
-              "changeRate": 1.99,
-              "tradeAmount": 15030000000,
-              "krxTradeAmount": 15030000000,
+              "changeRate": 0.9,
+              "tradeAmount": 15072000000,
+              "krxTradeAmount": 15072000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/950160/minute"
             },
             {
               "code": "295310",
               "name": "에이치브이엠",
-              "changeRate": 1.62,
-              "tradeAmount": 14968000000,
-              "krxTradeAmount": 14968000000,
+              "changeRate": 2.7,
+              "tradeAmount": 14969000000,
+              "krxTradeAmount": 14969000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/295310/minute"
             },
             {
               "code": "319400",
               "name": "현대무벡스",
-              "changeRate": -3.19,
-              "tradeAmount": 14918000000,
-              "krxTradeAmount": 14918000000,
+              "changeRate": -2.57,
+              "tradeAmount": 14930000000,
+              "krxTradeAmount": 14930000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/319400/minute"
             },
             {
               "code": "036540",
               "name": "SFA반도체",
-              "changeRate": -6.57,
-              "tradeAmount": 14844000000,
-              "krxTradeAmount": 14844000000,
+              "changeRate": -6.47,
+              "tradeAmount": 14864000000,
+              "krxTradeAmount": 14864000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/036540/minute"
             },
             {
               "code": "095340",
               "name": "ISC",
-              "changeRate": -3.18,
-              "tradeAmount": 14619000000,
-              "krxTradeAmount": 14619000000,
+              "changeRate": -2.61,
+              "tradeAmount": 14620000000,
+              "krxTradeAmount": 14620000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/095340/minute"
             },
             {
               "code": "448900",
@@ -8844,161 +8844,161 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
-            },
-            {
-              "code": "252990",
-              "name": "샘씨엔에스",
-              "changeRate": -8.38,
-              "tradeAmount": 14474000000,
-              "krxTradeAmount": 14474000000,
-              "rateMarket": "KRX",
-              "priceMarket": "KRX",
-              "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/448900/minute"
             },
             {
               "code": "950200",
               "name": "소마젠",
-              "changeRate": 15.67,
-              "tradeAmount": 14473000000,
-              "krxTradeAmount": 14473000000,
+              "changeRate": 17.42,
+              "tradeAmount": 14483000000,
+              "krxTradeAmount": 14483000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/950200/minute"
+            },
+            {
+              "code": "252990",
+              "name": "샘씨엔에스",
+              "changeRate": -7.55,
+              "tradeAmount": 14480000000,
+              "krxTradeAmount": 14480000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/252990/minute"
             },
             {
               "code": "494120",
               "name": "큐리오시스",
-              "changeRate": 0.19,
-              "tradeAmount": 14056000000,
-              "krxTradeAmount": 14056000000,
+              "changeRate": 0.76,
+              "tradeAmount": 14057000000,
+              "krxTradeAmount": 14057000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/494120/minute"
             },
             {
               "code": "129920",
               "name": "대성하이텍",
-              "changeRate": 2.08,
+              "changeRate": 2.93,
               "tradeAmount": 13563000000,
               "krxTradeAmount": 13563000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/129920/minute"
             },
             {
               "code": "493280",
               "name": "아이엠바이오로직스",
-              "changeRate": -0.65,
-              "tradeAmount": 13522000000,
-              "krxTradeAmount": 13522000000,
+              "changeRate": -0.05,
+              "tradeAmount": 13525000000,
+              "krxTradeAmount": 13525000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/priceTop/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/493280/minute"
             },
             {
               "code": "274090",
               "name": "켄코아에어로스페이스",
-              "changeRate": 6.15,
-              "tradeAmount": 13329000000,
-              "krxTradeAmount": 13329000000,
+              "changeRate": 7.77,
+              "tradeAmount": 13334000000,
+              "krxTradeAmount": 13334000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/274090/minute"
             },
             {
               "code": "041510",
               "name": "에스엠",
-              "changeRate": 4.6,
+              "changeRate": 4.71,
               "tradeAmount": 13113000000,
               "krxTradeAmount": 13113000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/041510/minute"
             },
             {
               "code": "451760",
               "name": "컨텍",
-              "changeRate": 8.49,
-              "tradeAmount": 12742000000,
-              "krxTradeAmount": 12742000000,
+              "changeRate": 9.61,
+              "tradeAmount": 12745000000,
+              "krxTradeAmount": 12745000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/451760/minute"
             },
             {
               "code": "004990",
               "name": "롯데지주",
-              "changeRate": 6.57,
-              "tradeAmount": 12338000000,
-              "krxTradeAmount": 12338000000,
+              "changeRate": 7.17,
+              "tradeAmount": 12344000000,
+              "krxTradeAmount": 12344000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/004990/minute"
             },
             {
               "code": "225190",
               "name": "LK삼양",
-              "changeRate": 9.44,
-              "tradeAmount": 11823000000,
-              "krxTradeAmount": 11823000000,
+              "changeRate": 7.22,
+              "tradeAmount": 11840000000,
+              "krxTradeAmount": 11840000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/225190/minute"
             },
             {
               "code": "294570",
               "name": "쿠콘",
-              "changeRate": 6.77,
-              "tradeAmount": 10648000000,
-              "krxTradeAmount": 10648000000,
+              "changeRate": 6.93,
+              "tradeAmount": 10654000000,
+              "krxTradeAmount": 10654000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/294570/minute"
             },
             {
               "code": "011170",
               "name": "롯데케미칼",
-              "changeRate": 6.9,
+              "changeRate": 7.66,
               "tradeAmount": 9491000000,
               "krxTradeAmount": 9491000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/011170/minute"
             },
             {
               "code": "098070",
               "name": "한텍",
-              "changeRate": 9.7,
-              "tradeAmount": 9426000000,
-              "krxTradeAmount": 9426000000,
+              "changeRate": 9.97,
+              "tradeAmount": 9427000000,
+              "krxTradeAmount": 9427000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/098070/minute"
             },
             {
               "code": "461030",
               "name": "아이엠비디엑스",
-              "changeRate": 17.56,
+              "changeRate": 20.65,
               "tradeAmount": 9118000000,
               "krxTradeAmount": 9118000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/461030/minute"
             },
             {
               "code": "042000",
@@ -9009,18 +9009,18 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/042000/minute"
             },
             {
               "code": "212560",
               "name": "네오오토",
-              "changeRate": 8.47,
-              "tradeAmount": 7842000000,
-              "krxTradeAmount": 7842000000,
+              "changeRate": 9.85,
+              "tradeAmount": 7843000000,
+              "krxTradeAmount": 7843000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/212560/minute"
             },
             {
               "code": "067920",
@@ -9031,150 +9031,139 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/067920/minute"
             },
             {
               "code": "001430",
               "name": "세아베스틸지주",
-              "changeRate": 4.03,
-              "tradeAmount": 7754000000,
-              "krxTradeAmount": 7754000000,
+              "changeRate": 4.7,
+              "tradeAmount": 7756000000,
+              "krxTradeAmount": 7756000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/001430/minute"
             },
             {
               "code": "298020",
               "name": "효성티앤씨",
-              "changeRate": 5.66,
+              "changeRate": 6.23,
               "tradeAmount": 7668000000,
               "krxTradeAmount": 7668000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/298020/minute"
             },
             {
               "code": "438700",
               "name": "버넥트",
-              "changeRate": 8.45,
+              "changeRate": 9.65,
               "tradeAmount": 6979000000,
               "krxTradeAmount": 6979000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/438700/minute"
             },
             {
               "code": "382150",
               "name": "온코크로스",
-              "changeRate": 6.57,
-              "tradeAmount": 6945000000,
-              "krxTradeAmount": 6945000000,
+              "changeRate": 9.7,
+              "tradeAmount": 6953000000,
+              "krxTradeAmount": 6953000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/382150/minute"
             },
             {
               "code": "214430",
               "name": "아이쓰리시스템",
-              "changeRate": 7.1,
+              "changeRate": 8.22,
               "tradeAmount": 6597000000,
               "krxTradeAmount": 6597000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/214430/minute"
             },
             {
               "code": "452430",
               "name": "사피엔반도체",
-              "changeRate": 14.02,
-              "tradeAmount": 6509000000,
-              "krxTradeAmount": 6509000000,
+              "changeRate": 15.04,
+              "tradeAmount": 6510000000,
+              "krxTradeAmount": 6510000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
-            },
-            {
-              "code": "127120",
-              "name": "제이에스링크",
-              "changeRate": 4.63,
-              "tradeAmount": 6275000000,
-              "krxTradeAmount": 6275000000,
-              "rateMarket": "KRX",
-              "priceMarket": "KRX",
-              "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/452430/minute"
             },
             {
               "code": "023590",
               "name": "다우기술",
-              "changeRate": 4.87,
+              "changeRate": 5.63,
               "tradeAmount": 6194000000,
               "krxTradeAmount": 6194000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/023590/minute"
             },
             {
               "code": "192250",
               "name": "케이사인",
               "changeRate": 5.0,
-              "tradeAmount": 5390000000,
-              "krxTradeAmount": 5390000000,
+              "tradeAmount": 5392000000,
+              "krxTradeAmount": 5392000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/192250/minute"
             },
             {
               "code": "006040",
               "name": "동원산업",
-              "changeRate": 7.53,
+              "changeRate": 7.81,
               "tradeAmount": 5376000000,
               "krxTradeAmount": 5376000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/006040/minute"
             },
             {
               "code": "280360",
               "name": "롯데웰푸드",
-              "changeRate": 5.25,
-              "tradeAmount": 5237000000,
-              "krxTradeAmount": 5237000000,
+              "changeRate": 6.27,
+              "tradeAmount": 5239000000,
+              "krxTradeAmount": 5239000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/280360/minute"
             },
             {
               "code": "003030",
               "name": "세아제강지주",
-              "changeRate": 8.38,
+              "changeRate": 9.0,
               "tradeAmount": 5180000000,
               "krxTradeAmount": 5180000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/003030/minute"
             },
             {
               "code": "012030",
               "name": "DB",
-              "changeRate": 4.43,
-              "tradeAmount": 5159000000,
-              "krxTradeAmount": 5159000000,
+              "changeRate": 4.66,
+              "tradeAmount": 5161000000,
+              "krxTradeAmount": 5161000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/012030/minute"
             },
             {
               "code": "002020",
@@ -9185,40 +9174,40 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/002020/minute"
             },
             {
               "code": "000210",
               "name": "DL",
-              "changeRate": 4.72,
+              "changeRate": 5.06,
               "tradeAmount": 4398000000,
               "krxTradeAmount": 4398000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/000210/minute"
             },
             {
               "code": "200880",
               "name": "서연이화",
-              "changeRate": 5.98,
-              "tradeAmount": 4227000000,
-              "krxTradeAmount": 4227000000,
+              "changeRate": 6.85,
+              "tradeAmount": 4229000000,
+              "krxTradeAmount": 4229000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/200880/minute"
             },
             {
               "code": "000910",
               "name": "유니온",
-              "changeRate": 12.1,
+              "changeRate": 12.7,
               "tradeAmount": 4198000000,
               "krxTradeAmount": 4198000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/000910/minute"
             },
             {
               "code": "232830",
@@ -9229,29 +9218,29 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/232830/minute"
             },
             {
               "code": "208350",
               "name": "지란지교시큐리티",
-              "changeRate": 4.95,
-              "tradeAmount": 3851000000,
-              "krxTradeAmount": 3851000000,
+              "changeRate": 4.17,
+              "tradeAmount": 3853000000,
+              "krxTradeAmount": 3853000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/208350/minute"
             },
             {
               "code": "007700",
               "name": "F&F홀딩스",
-              "changeRate": 8.94,
-              "tradeAmount": 3586000000,
-              "krxTradeAmount": 3586000000,
+              "changeRate": 9.49,
+              "tradeAmount": 3593000000,
+              "krxTradeAmount": 3593000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/007700/minute"
             },
             {
               "code": "070300",
@@ -9262,18 +9251,18 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/070300/minute"
             },
             {
               "code": "027410",
               "name": "BGF",
-              "changeRate": 9.51,
+              "changeRate": 9.72,
               "tradeAmount": 3358000000,
               "krxTradeAmount": 3358000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/027410/minute"
             },
             {
               "code": "047400",
@@ -9284,29 +9273,40 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/047400/minute"
             },
             {
               "code": "053030",
               "name": "바이넥스",
-              "changeRate": 4.52,
+              "changeRate": 4.77,
               "tradeAmount": 3106000000,
               "krxTradeAmount": 3106000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/053030/minute"
+            },
+            {
+              "code": "001800",
+              "name": "오리온홀딩스",
+              "changeRate": 4.78,
+              "tradeAmount": 2900000000,
+              "krxTradeAmount": 2900000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/001800/minute"
             },
             {
               "code": "006650",
               "name": "대한유화",
-              "changeRate": 5.36,
-              "tradeAmount": 2896000000,
-              "krxTradeAmount": 2896000000,
+              "changeRate": 5.7,
+              "tradeAmount": 2897000000,
+              "krxTradeAmount": 2897000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/006650/minute"
             },
             {
               "code": "060980",
@@ -9317,51 +9317,51 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/060980/minute"
             },
             {
               "code": "003570",
               "name": "SNT다이내믹스",
-              "changeRate": 7.11,
+              "changeRate": 6.94,
               "tradeAmount": 2804000000,
               "krxTradeAmount": 2804000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/003570/minute"
             },
             {
               "code": "001230",
               "name": "동국홀딩스",
-              "changeRate": 5.2,
+              "changeRate": 5.96,
               "tradeAmount": 2792000000,
               "krxTradeAmount": 2792000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/001230/minute"
             },
             {
               "code": "001080",
               "name": "MH머트리얼즈",
-              "changeRate": 9.56,
-              "tradeAmount": 2647000000,
-              "krxTradeAmount": 2647000000,
+              "changeRate": 9.96,
+              "tradeAmount": 2663000000,
+              "krxTradeAmount": 2663000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/001080/minute"
             },
             {
               "code": "041830",
               "name": "인바디",
-              "changeRate": 4.87,
+              "changeRate": 4.42,
               "tradeAmount": 2647000000,
               "krxTradeAmount": 2647000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/041830/minute"
             },
             {
               "code": "109740",
@@ -9372,7 +9372,7 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/109740/minute"
             },
             {
               "code": "009970",
@@ -9383,40 +9383,40 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/009970/minute"
             },
             {
               "code": "003240",
               "name": "태광산업",
-              "changeRate": 4.56,
+              "changeRate": 4.66,
               "tradeAmount": 2599000000,
               "krxTradeAmount": 2599000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/003240/minute"
             },
             {
               "code": "072710",
               "name": "농심홀딩스",
-              "changeRate": 9.2,
+              "changeRate": 9.53,
               "tradeAmount": 2567000000,
               "krxTradeAmount": 2567000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/072710/minute"
             },
             {
               "code": "009240",
               "name": "한샘",
-              "changeRate": 5.59,
-              "tradeAmount": 2364000000,
-              "krxTradeAmount": 2364000000,
+              "changeRate": 6.91,
+              "tradeAmount": 2365000000,
+              "krxTradeAmount": 2365000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/009240/minute"
             },
             {
               "code": "040350",
@@ -9427,29 +9427,29 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/040350/minute"
             },
             {
               "code": "005440",
               "name": "현대지에프홀딩스",
-              "changeRate": 4.68,
+              "changeRate": 5.47,
               "tradeAmount": 2287000000,
               "krxTradeAmount": 2287000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/005440/minute"
             },
             {
               "code": "102940",
               "name": "코오롱생명과학",
-              "changeRate": 4.88,
+              "changeRate": 5.59,
               "tradeAmount": 2201000000,
               "krxTradeAmount": 2201000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/102940/minute"
             },
             {
               "code": "290270",
@@ -9460,40 +9460,40 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/290270/minute"
             },
             {
               "code": "285490",
               "name": "노바텍",
-              "changeRate": 7.2,
+              "changeRate": 6.87,
               "tradeAmount": 2045000000,
               "krxTradeAmount": 2045000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/285490/minute"
             },
             {
               "code": "282880",
               "name": "코윈로보틱스",
               "changeRate": 8.07,
-              "tradeAmount": 1855000000,
-              "krxTradeAmount": 1855000000,
+              "tradeAmount": 1856000000,
+              "krxTradeAmount": 1856000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/282880/minute"
             },
             {
               "code": "081150",
               "name": "티플랙스",
-              "changeRate": 7.06,
+              "changeRate": 7.28,
               "tradeAmount": 1763000000,
               "krxTradeAmount": 1763000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/081150/minute"
             },
             {
               "code": "273060",
@@ -9504,150 +9504,150 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/273060/minute"
             },
             {
               "code": "025550",
               "name": "한국선재",
-              "changeRate": 6.55,
-              "tradeAmount": 1396000000,
-              "krxTradeAmount": 1396000000,
+              "changeRate": 6.98,
+              "tradeAmount": 1402000000,
+              "krxTradeAmount": 1402000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/025550/minute"
             },
             {
               "code": "365270",
               "name": "큐라클",
-              "changeRate": 8.01,
-              "tradeAmount": 1338000000,
-              "krxTradeAmount": 1338000000,
+              "changeRate": 6.58,
+              "tradeAmount": 1339000000,
+              "krxTradeAmount": 1339000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/365270/minute"
             },
             {
               "code": "251370",
               "name": "와이엠티",
-              "changeRate": 15.84,
-              "tradeAmount": 1220000000,
-              "krxTradeAmount": 1220000000,
+              "changeRate": 11.39,
+              "tradeAmount": 1229000000,
+              "krxTradeAmount": 1229000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
-            },
-            {
-              "code": "009810",
-              "name": "MDS스피어",
-              "changeRate": 4.22,
-              "tradeAmount": 1083000000,
-              "krxTradeAmount": 1083000000,
-              "rateMarket": "KRX",
-              "priceMarket": "KRX",
-              "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/251370/minute"
             },
             {
               "code": "051780",
               "name": "큐로홀딩스",
-              "changeRate": 14.06,
+              "changeRate": 15.04,
               "tradeAmount": 1074000000,
               "krxTradeAmount": 1074000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/051780/minute"
             },
             {
               "code": "487570",
               "name": "HS효성",
-              "changeRate": 6.13,
-              "tradeAmount": 943000000,
-              "krxTradeAmount": 943000000,
+              "changeRate": 7.09,
+              "tradeAmount": 944000000,
+              "krxTradeAmount": 944000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/487570/minute"
             },
             {
               "code": "085670",
               "name": "뉴프렉스",
-              "changeRate": 5.79,
-              "tradeAmount": 925000000,
-              "krxTradeAmount": 925000000,
+              "changeRate": 6.12,
+              "tradeAmount": 926000000,
+              "krxTradeAmount": 926000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/085670/minute"
             },
             {
               "code": "092220",
               "name": "KEC",
-              "changeRate": 8.33,
+              "changeRate": 7.72,
               "tradeAmount": 850000000,
               "krxTradeAmount": 850000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/092220/minute"
+            },
+            {
+              "code": "408470",
+              "name": "한패스",
+              "changeRate": 4.02,
+              "tradeAmount": 818000000,
+              "krxTradeAmount": 818000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/408470/minute"
             },
             {
               "code": "029480",
               "name": "광무",
-              "changeRate": 4.63,
+              "changeRate": 4.94,
               "tradeAmount": 769000000,
               "krxTradeAmount": 769000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/029480/minute"
             },
             {
               "code": "044820",
               "name": "코스맥스비티아이",
-              "changeRate": 4.17,
+              "changeRate": 4.53,
               "tradeAmount": 727000000,
               "krxTradeAmount": 727000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/044820/minute"
             },
             {
               "code": "002030",
               "name": "아세아",
-              "changeRate": 4.57,
-              "tradeAmount": 677000000,
-              "krxTradeAmount": 677000000,
+              "changeRate": 5.37,
+              "tradeAmount": 679000000,
+              "krxTradeAmount": 679000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/002030/minute"
             },
             {
               "code": "000860",
               "name": "강남제비스코",
-              "changeRate": 5.59,
+              "changeRate": 5.37,
               "tradeAmount": 639000000,
               "krxTradeAmount": 639000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/000860/minute"
             },
             {
               "code": "036530",
               "name": "SNT홀딩스",
-              "changeRate": 4.07,
-              "tradeAmount": 527000000,
-              "krxTradeAmount": 527000000,
+              "changeRate": 4.83,
+              "tradeAmount": 535000000,
+              "krxTradeAmount": 535000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/036530/minute"
             },
             {
               "code": "085310",
@@ -9658,18 +9658,18 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/085310/minute"
             },
             {
               "code": "950130",
               "name": "엑세스바이오",
-              "changeRate": 5.65,
+              "changeRate": 4.59,
               "tradeAmount": 390000000,
               "krxTradeAmount": 390000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/950130/minute"
             },
             {
               "code": "377030",
@@ -9680,150 +9680,150 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/377030/minute"
             },
             {
               "code": "318020",
               "name": "포인트모바일",
-              "changeRate": 6.03,
+              "changeRate": 5.78,
               "tradeAmount": 327000000,
               "krxTradeAmount": 327000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/318020/minute"
             },
             {
               "code": "318160",
               "name": "셀바이오휴먼텍",
-              "changeRate": 6.94,
+              "changeRate": 3.14,
               "tradeAmount": 313000000,
               "krxTradeAmount": 313000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/318160/minute"
             },
             {
               "code": "372910",
               "name": "한컴라이프케어",
-              "changeRate": 5.5,
+              "changeRate": 7.15,
               "tradeAmount": 289000000,
               "krxTradeAmount": 289000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/372910/minute"
             },
             {
               "code": "069410",
               "name": "엔텔스",
-              "changeRate": 8.4,
+              "changeRate": 6.68,
               "tradeAmount": 227000000,
               "krxTradeAmount": 227000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/069410/minute"
             },
             {
               "code": "001270",
               "name": "부국증권",
-              "changeRate": 3.97,
+              "changeRate": 4.07,
               "tradeAmount": 151000000,
               "krxTradeAmount": 151000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/001270/minute"
             },
             {
               "code": "019570",
               "name": "GMI벤처",
-              "changeRate": 4.98,
+              "changeRate": 4.74,
               "tradeAmount": 151000000,
               "krxTradeAmount": 151000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/019570/minute"
             },
             {
               "code": "046310",
               "name": "백금T&A",
-              "changeRate": 4.41,
+              "changeRate": 4.92,
               "tradeAmount": 149000000,
               "krxTradeAmount": 149000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/046310/minute"
             },
             {
               "code": "110790",
               "name": "크리스에프앤씨",
-              "changeRate": 5.04,
+              "changeRate": 0.93,
               "tradeAmount": 144000000,
               "krxTradeAmount": 144000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/110790/minute"
             },
             {
               "code": "012160",
               "name": "영흥",
-              "changeRate": 11.44,
+              "changeRate": 9.72,
               "tradeAmount": 134000000,
               "krxTradeAmount": 134000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/012160/minute"
             },
             {
               "code": "001630",
               "name": "종근당홀딩스",
-              "changeRate": 5.75,
+              "changeRate": 2.6,
               "tradeAmount": 125000000,
               "krxTradeAmount": 125000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/001630/minute"
             },
             {
               "code": "017370",
               "name": "우신시스템",
-              "changeRate": 5.56,
+              "changeRate": 0.76,
               "tradeAmount": 125000000,
               "krxTradeAmount": 125000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/017370/minute"
             },
             {
               "code": "440320",
               "name": "오픈놀",
-              "changeRate": 5.0,
+              "changeRate": 0.5,
               "tradeAmount": 122000000,
               "krxTradeAmount": 122000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/440320/minute"
             },
             {
               "code": "277410",
               "name": "인산가",
-              "changeRate": 4.46,
+              "changeRate": 3.92,
               "tradeAmount": 112000000,
               "krxTradeAmount": 112000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/277410/minute"
             },
             {
               "code": "065690",
@@ -9834,7 +9834,7 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/065690/minute"
             },
             {
               "code": "226330",
@@ -9845,7 +9845,7 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/226330/minute"
             },
             {
               "code": "088790",
@@ -9856,51 +9856,51 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/088790/minute"
             },
             {
               "code": "079000",
               "name": "와토스코리아",
-              "changeRate": 7.12,
+              "changeRate": 6.84,
               "tradeAmount": 84000000,
               "krxTradeAmount": 84000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/079000/minute"
             },
             {
               "code": "067830",
               "name": "세이브존I&C",
-              "changeRate": 4.1,
+              "changeRate": 2.73,
               "tradeAmount": 78000000,
               "krxTradeAmount": 78000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/067830/minute"
             },
             {
               "code": "178780",
               "name": "일월지엠엘",
-              "changeRate": 5.02,
+              "changeRate": -0.48,
               "tradeAmount": 76000000,
               "krxTradeAmount": 76000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/178780/minute"
             },
             {
               "code": "419540",
               "name": "비스토스",
-              "changeRate": 6.38,
+              "changeRate": 6.21,
               "tradeAmount": 71000000,
               "krxTradeAmount": 71000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/419540/minute"
             },
             {
               "code": "360350",
@@ -9911,18 +9911,18 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/360350/minute"
             },
             {
               "code": "058110",
               "name": "멕아이씨에스",
-              "changeRate": 7.31,
+              "changeRate": 8.6,
               "tradeAmount": 69000000,
               "krxTradeAmount": 69000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/058110/minute"
             },
             {
               "code": "308170",
@@ -9933,117 +9933,128 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/308170/minute"
             },
             {
               "code": "261520",
               "name": "이지스",
-              "changeRate": 6.88,
+              "changeRate": 3.86,
               "tradeAmount": 60000000,
               "krxTradeAmount": 60000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/261520/minute"
             },
             {
               "code": "043710",
               "name": "코스리거글로벌",
-              "changeRate": 4.79,
+              "changeRate": 0.26,
               "tradeAmount": 55000000,
               "krxTradeAmount": 55000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/043710/minute"
             },
             {
               "code": "049800",
               "name": "우진플라임",
-              "changeRate": 4.64,
+              "changeRate": 2.02,
               "tradeAmount": 49000000,
               "krxTradeAmount": 49000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/049800/minute"
             },
             {
               "code": "043360",
               "name": "디지아이",
-              "changeRate": 5.54,
+              "changeRate": 0.0,
               "tradeAmount": 46000000,
               "krxTradeAmount": 46000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/043360/minute"
             },
             {
               "code": "010400",
               "name": "우진아이엔에스",
-              "changeRate": 4.36,
+              "changeRate": 3.57,
               "tradeAmount": 45000000,
               "krxTradeAmount": 45000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/010400/minute"
+            },
+            {
+              "code": "046210",
+              "name": "HLB파나진",
+              "changeRate": 0.69,
+              "tradeAmount": 44000000,
+              "krxTradeAmount": 44000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/046210/minute"
             },
             {
               "code": "464500",
               "name": "아이언디바이스",
-              "changeRate": 4.74,
+              "changeRate": 1.69,
               "tradeAmount": 41000000,
               "krxTradeAmount": 41000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/464500/minute"
             },
             {
               "code": "109070",
               "name": "주성코퍼레이션",
-              "changeRate": 6.0,
+              "changeRate": 2.45,
               "tradeAmount": 38000000,
               "krxTradeAmount": 38000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/109070/minute"
             },
             {
               "code": "009300",
               "name": "삼아제약",
-              "changeRate": 4.87,
+              "changeRate": 0.75,
               "tradeAmount": 27000000,
               "krxTradeAmount": 27000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/009300/minute"
             },
             {
               "code": "023450",
               "name": "동남합성",
-              "changeRate": 4.1,
+              "changeRate": 1.64,
               "tradeAmount": 25000000,
               "krxTradeAmount": 25000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSPI?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/023450/minute"
             },
             {
               "code": "363250",
               "name": "진시스템",
-              "changeRate": 6.79,
+              "changeRate": 7.95,
               "tradeAmount": 25000000,
               "krxTradeAmount": 25000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/363250/minute"
             },
             {
               "code": "096870",
@@ -10054,128 +10065,139 @@
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/096870/minute"
             },
             {
               "code": "331520",
               "name": "밸로프",
-              "changeRate": 6.75,
+              "changeRate": -0.67,
               "tradeAmount": 18000000,
               "krxTradeAmount": 18000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/331520/minute"
             },
             {
               "code": "187220",
               "name": "디티앤씨",
-              "changeRate": 5.65,
+              "changeRate": -4.29,
               "tradeAmount": 17000000,
               "krxTradeAmount": 17000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/187220/minute"
             },
             {
               "code": "317870",
               "name": "엔바이오니아",
-              "changeRate": 12.15,
+              "changeRate": 1.54,
               "tradeAmount": 14000000,
               "krxTradeAmount": 14000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/317870/minute"
             },
             {
               "code": "187270",
               "name": "신화콘텍",
-              "changeRate": 8.07,
+              "changeRate": -0.47,
               "tradeAmount": 12000000,
               "krxTradeAmount": 12000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/187270/minute"
             },
             {
               "code": "066670",
               "name": "디티씨",
-              "changeRate": 7.03,
+              "changeRate": 1.09,
               "tradeAmount": 12000000,
               "krxTradeAmount": 12000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/066670/minute"
             },
             {
-              "code": "036630",
-              "name": "세종텔레콤",
-              "changeRate": 5.32,
+              "code": "009460",
+              "name": "한창제지",
+              "changeRate": -0.9,
               "tradeAmount": 11000000,
               "krxTradeAmount": 11000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/009460/minute"
+            },
+            {
+              "code": "036630",
+              "name": "세종텔레콤",
+              "changeRate": 2.15,
+              "tradeAmount": 11000000,
+              "krxTradeAmount": 11000000,
+              "rateMarket": "KRX",
+              "priceMarket": "KRX",
+              "priceObservedAt": null,
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/036630/minute"
             },
             {
               "code": "270870",
               "name": "뉴트리",
-              "changeRate": 4.99,
+              "changeRate": 1.93,
               "tradeAmount": 8000000,
               "krxTradeAmount": 8000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/270870/minute"
             },
             {
               "code": "373160",
               "name": "데이원컴퍼니",
-              "changeRate": 8.92,
+              "changeRate": 3.52,
               "tradeAmount": 4000000,
               "krxTradeAmount": 4000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/373160/minute"
             },
             {
               "code": "032800",
               "name": "판타지오",
-              "changeRate": 9.8,
+              "changeRate": 0.07,
               "tradeAmount": 3000000,
               "krxTradeAmount": 3000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/032800/minute"
             },
             {
               "code": "238090",
               "name": "앤디포스",
-              "changeRate": 6.81,
+              "changeRate": -2.24,
               "tradeAmount": 3000000,
               "krxTradeAmount": 3000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/238090/minute"
             },
             {
               "code": "169330",
               "name": "엠브레인",
-              "changeRate": 5.14,
+              "changeRate": -1.2,
               "tradeAmount": 3000000,
               "krxTradeAmount": 3000000,
               "rateMarket": "KRX",
               "priceMarket": "KRX",
               "priceObservedAt": null,
-              "priceSourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+              "priceSourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/169330/minute"
             }
           ],
           "themes": [
@@ -10192,13 +10214,13 @@
                 "012450"
               ],
               "reason": {
-                "summary": "정부의 재사용 발사체·위성통신·항공기 엔진 기술 국가과제 제시, 엔비디아·스페이스X 우주 데이터센터 구상이 우주항공주 상승 배경으로 보도됨(뉴스핌: 오전 10시 11분 AP위성 +18.73%, 루미르 +18.05%). AP위성은 21일 장 마감 후 레오스페이스 투자 참여 소식, 루미르는 자체 SAR 위성 발사 기대가 함께 보도됨. 시세 표(17:01, 시간외 반영) 기준 AP위성 +29.97%, 하나에어로 +22.30%, 루미르 +20.00%, 인텔리안테크 +9.06%, 컨텍 +8.49%, 한국항공우주 +6.02%, 한화에어로스페이스 +3.72%.",
+                "summary": "정부의 재사용 발사체·위성통신·항공기 엔진 기술 국가과제 제시, 엔비디아·스페이스X 우주 데이터센터 구상이 우주항공주 상승 배경으로 보도됨(뉴스핌: 오전 10시 11분 AP위성 +18.73%, 루미르 +18.05%). AP위성은 21일 장 마감 후 레오스페이스 투자 참여, 루미르는 자체 SAR 위성 발사 기대가 함께 보도됨. 정규장 종가 기준 AP위성 +29.97%, 하나에어로 +23.58%, 루미르 +17.88%, 인텔리안테크 +10.12%, 컨텍 +9.61%, 한국항공우주 +6.93%, 한화에어로스페이스 +3.86%.",
                 "sourceUrl": "https://www.newspim.com/news/view/20261222000457",
-                "checkedAt": "2026-12-22T17:01:48+09:00",
+                "checkedAt": "2026-12-22T17:04:35+09:00",
                 "causality": "source_attributed"
               },
-              "tradingValueEokKRW": 5614,
-              "weightedChangeRatePct": 17.72293743375994
+              "tradingValueEokKRW": 5616,
+              "weightedChangeRatePct": 18.278228450847188
             },
             {
               "id": "cyber-security",
@@ -10213,40 +10235,40 @@
                 "290270"
               ],
               "reason": {
-                "summary": "금융권 해킹 사고와 AI 해킹 우려로 보안주가 상승했다고 보도됨(글로벌이코노믹: 보안주 테마 최근 한 달 +92.07%, 51개 중 44개 강세). 한컴위드는 양자내성암호 특허 등록 보도 후 상승(톱스타뉴스: 13시 9분 +23.05%, 보안·인증 매출 비중 2.11%). 보도 종가 기준 한컴위드 +25.86%, 안랩 +3.79%와 시세 표(17:01, 시간외 반영) 값 한컴위드 +27.57%, 안랩 +4.39%, 엑스게이트 +3.19%, 파수AI +9.64%, 이글루 +8.16%, 한국정보인증 +6.68%, 휴네시온 +6.62%에 차이가 있음.",
+                "summary": "금융권 해킹 사고와 AI 해킹 우려로 보안주가 상승했다고 보도됨(글로벌이코노믹: 보안주 테마 최근 한 달 +92.07%, 51개 중 44개 강세). 한컴위드는 양자내성암호 특허 등록 보도 후 상승(톱스타뉴스: 13시 9분 +23.05%, 보안·인증 매출 비중 2.11%). 정규장 종가 기준 한컴위드 +25.86%, 안랩 +3.79%, 엑스게이트 +3.19%, 파수AI +8.51%, 이글루 +8.16%, 한국정보인증 +6.68%, 휴네시온 +6.62%.",
                 "sourceUrl": "https://www.g-enews.com/article/Economy/2026/12/20261222153441247923c501012_1",
-                "checkedAt": "2026-12-22T17:01:48+09:00",
+                "checkedAt": "2026-12-22T17:04:35+09:00",
                 "causality": "source_attributed"
               },
-              "tradingValueEokKRW": 6756,
-              "weightedChangeRatePct": 13.624937025321609
+              "tradingValueEokKRW": 6760,
+              "weightedChangeRatePct": 12.70356669082733
             }
           ],
           "individualStocks": [
             {
               "code": "273940",
               "reason": {
-                "summary": "22일 코스닥 신규 상장. 공모가 6,000원, 시초가 17,310원(공모가 대비 +188.50%), 장중 최고 18,490원. 스페셜타임스 보도 종가 8,670원(공모가 대비 +44.50%). 시세 표 등락률 +37.67%는 기준가·시간외 반영 차이로 보도 수치와 다름. 거래대금 1조원대로 당일 3위.",
+                "summary": "22일 코스닥 신규 상장. 공모가 6,000원, 시초가 17,310원(공모가 대비 +188.50%), 장중 최고 18,490원, 종가 8,670원(공모가 대비 +44.50%)으로 장중 상승분 대부분 반납. 거래대금 10,498억원.",
                 "sourceUrl": "https://www.specialtimes.co.kr/news/articleView.html?idxno=501315",
-                "checkedAt": "2026-12-22T17:01:48+09:00",
+                "checkedAt": "2026-12-22T17:04:35+09:00",
                 "causality": "source_attributed"
               }
             },
             {
               "code": "493410",
               "reason": {
-                "summary": "면역항암제 테마 강세와 국가신약개발 우수과제 선정 사실이 보도됨(와이드경제). 전국경제는 최근 일주일 공시·개별 호재 미확인, 종가 6,180원(+16.17%)으로 보도. 시세 표(시간외 반영) +14.85%.",
+                "summary": "면역항암제 테마 강세와 국가신약개발 우수과제 선정 사실이 보도됨(와이드경제). 전국경제는 최근 일주일 공시·개별 호재 미확인으로 보도. 종가 6,180원(+16.17%).",
                 "sourceUrl": "https://www.widedaily.com/news/articleView.html?idxno=306681",
-                "checkedAt": "2026-12-22T17:01:48+09:00",
+                "checkedAt": "2026-12-22T17:04:35+09:00",
                 "causality": "related_fact_only"
               }
             },
             {
               "code": "038290",
               "reason": {
-                "summary": "개별 상승 재료 미확인. 전국경제는 별도 공시·재료 없이 종가 21,650원(+14.01%) 보도. 시세 표(시간외 반영) 종가 21,250원, +11.90%로 차이 있음.",
+                "summary": "개별 상승 재료 미확인. 전국경제는 별도 공시·재료 없이 두 자릿수 상승했다고 보도. 종가 21,650원(+14.01%). 21일 상한가(+29.98%)에 이은 이틀째 상승.",
                 "sourceUrl": "https://news.jkn.co.kr/post/1186303",
-                "checkedAt": "2026-12-22T17:01:48+09:00",
+                "checkedAt": "2026-12-22T17:04:35+09:00",
                 "causality": "related_fact_only"
               }
             },
@@ -10254,8 +10276,8 @@
               "code": "461030",
               "reason": {
                 "summary": "개별 상승 재료 미확인",
-                "sourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100",
-                "checkedAt": "2026-12-22T17:01:48+09:00",
+                "sourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/461030/minute",
+                "checkedAt": "2026-12-22T17:04:35+09:00",
                 "causality": "related_fact_only"
               }
             },
@@ -10263,8 +10285,8 @@
               "code": "087010",
               "reason": {
                 "summary": "개별 상승 재료 미확인",
-                "sourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100",
-                "checkedAt": "2026-12-22T17:01:48+09:00",
+                "sourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/087010/minute",
+                "checkedAt": "2026-12-22T17:04:35+09:00",
                 "causality": "related_fact_only"
               }
             },
@@ -10272,8 +10294,8 @@
               "code": "241520",
               "reason": {
                 "summary": "개별 상승 재료 미확인",
-                "sourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100",
-                "checkedAt": "2026-12-22T17:01:48+09:00",
+                "sourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/241520/minute",
+                "checkedAt": "2026-12-22T17:04:35+09:00",
                 "causality": "related_fact_only"
               }
             },
@@ -10281,8 +10303,8 @@
               "code": "100790",
               "reason": {
                 "summary": "개별 상승 재료 미확인",
-                "sourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100",
-                "checkedAt": "2026-12-22T17:01:48+09:00",
+                "sourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/100790/minute",
+                "checkedAt": "2026-12-22T17:04:35+09:00",
                 "causality": "related_fact_only"
               }
             },
@@ -10290,14 +10312,14 @@
               "code": "498150",
               "reason": {
                 "summary": "개별 상승 재료 미확인",
-                "sourceUrl": "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100",
-                "checkedAt": "2026-12-22T17:01:48+09:00",
+                "sourceUrl": "https://m.stock.naver.com/api/chart/domestic/item/498150/minute",
+                "checkedAt": "2026-12-22T17:04:35+09:00",
                 "causality": "related_fact_only"
               }
             }
           ],
           "analysis": {
-            "marketSummary": "코스피 5,173.41(-116.93, -2.21%), 코스닥 744.27(-14.92, -1.97%)로 하락 마감. 삼성전자(-3.88%, 거래대금 2조4,582억원)와 SK하이닉스(-5.45%, 2조423억원)에 거래대금이 몰렸고 삼성전기·삼성SDI·SK스퀘어가 5~6%대 하락. 상승 쪽은 우주항공(AP위성·하나에어로·루미르)과 보안(한컴위드·안랩·엑스게이트)이 주도했고, 신규 상장 데스틴파워가 거래대금 1조원대로 3위. 자료 기준: 네이버페이증권 모바일 시세 API를 17:01 KST에 조회해 시간외 단일가가 반영된 값(정규장 종가 보도치와 일부 차이). 테마 재료는 기사 원문을 열지 못하고 웹 검색 요약으로 확인함.",
+            "marketSummary": "코스피 5,173.41(-116.93, -2.21%), 코스닥 744.27(-14.92, -1.97%)로 하락 마감. 삼성전자(-3.61%, 거래대금 24,615억원)와 SK하이닉스(-5.21%, 20,445억원)에 거래대금이 몰렸고 삼성전기(-5.70%)·삼성SDI(-6.17%)·SK스퀘어(-5.86%)가 하락. 상승 쪽은 우주항공(AP위성 상한가·하나에어로·루미르)과 보안(한컴위드·안랩·엑스게이트)이 주도했고, 신규 상장 데스틴파워가 거래대금 10,498억원로 3위. 자료 기준: 네이버페이증권 모바일 시세 API, 등락률은 정규장 종가 기준, 거래대금은 시간외 포함. 테마 재료는 기사 원문을 열지 못하고 웹 검색 요약으로 확인함.",
             "outlook": "다음 거래일(12월 23일) 예정 일정·공시는 이번 실행에서 확인하지 못함. 관전 대상: 데스틴파워 상장 2일차 거래, 우주항공·보안 테마의 상승 지속 여부, 삼성전자·SK하이닉스 등 반도체 대형주 약세 지속 여부.",
             "themes": [
               {
@@ -10312,9 +10334,9 @@
                   "047810",
                   "012450"
                 ],
-                "reason": "정부의 재사용 발사체·위성통신·항공기 엔진 기술 국가과제 제시, 엔비디아·스페이스X 우주 데이터센터 구상이 우주항공주 상승 배경으로 보도됨(뉴스핌: 오전 10시 11분 AP위성 +18.73%, 루미르 +18.05%). AP위성은 21일 장 마감 후 레오스페이스 투자 참여 소식, 루미르는 자체 SAR 위성 발사 기대가 함께 보도됨. 시세 표(17:01, 시간외 반영) 기준 AP위성 +29.97%, 하나에어로 +22.30%, 루미르 +20.00%, 인텔리안테크 +9.06%, 컨텍 +8.49%, 한국항공우주 +6.02%, 한화에어로스페이스 +3.72%.",
-                "tradingValueEokKRW": 5614,
-                "weightedChangeRatePct": 17.72293743375994,
+                "reason": "정부의 재사용 발사체·위성통신·항공기 엔진 기술 국가과제 제시, 엔비디아·스페이스X 우주 데이터센터 구상이 우주항공주 상승 배경으로 보도됨(뉴스핌: 오전 10시 11분 AP위성 +18.73%, 루미르 +18.05%). AP위성은 21일 장 마감 후 레오스페이스 투자 참여, 루미르는 자체 SAR 위성 발사 기대가 함께 보도됨. 정규장 종가 기준 AP위성 +29.97%, 하나에어로 +23.58%, 루미르 +17.88%, 인텔리안테크 +10.12%, 컨텍 +9.61%, 한국항공우주 +6.93%, 한화에어로스페이스 +3.86%.",
+                "tradingValueEokKRW": 5616,
+                "weightedChangeRatePct": 18.278228450847188,
                 "stocks": [
                   {
                     "code": "211270",
@@ -10325,37 +10347,37 @@
                   {
                     "code": "271160",
                     "name": "하나에어로",
-                    "changeRate": 22.3,
-                    "tradingValueEokKRW": 1837
+                    "changeRate": 23.58,
+                    "tradingValueEokKRW": 1839
                   },
                   {
                     "code": "474170",
                     "name": "루미르",
-                    "changeRate": 20.0,
+                    "changeRate": 17.88,
                     "tradingValueEokKRW": 221
                   },
                   {
                     "code": "189300",
                     "name": "인텔리안테크",
-                    "changeRate": 9.06,
+                    "changeRate": 10.12,
                     "tradingValueEokKRW": 247
                   },
                   {
                     "code": "451760",
                     "name": "컨텍",
-                    "changeRate": 8.49,
+                    "changeRate": 9.61,
                     "tradingValueEokKRW": 127
                   },
                   {
                     "code": "047810",
                     "name": "한국항공우주",
-                    "changeRate": 6.02,
+                    "changeRate": 6.93,
                     "tradingValueEokKRW": 749
                   },
                   {
                     "code": "012450",
                     "name": "한화에어로스페이스",
-                    "changeRate": 3.72,
+                    "changeRate": 3.86,
                     "tradingValueEokKRW": 1014
                   }
                 ],
@@ -10378,20 +10400,20 @@
                   "053300",
                   "290270"
                 ],
-                "reason": "금융권 해킹 사고와 AI 해킹 우려로 보안주가 상승했다고 보도됨(글로벌이코노믹: 보안주 테마 최근 한 달 +92.07%, 51개 중 44개 강세). 한컴위드는 양자내성암호 특허 등록 보도 후 상승(톱스타뉴스: 13시 9분 +23.05%, 보안·인증 매출 비중 2.11%). 보도 종가 기준 한컴위드 +25.86%, 안랩 +3.79%와 시세 표(17:01, 시간외 반영) 값 한컴위드 +27.57%, 안랩 +4.39%, 엑스게이트 +3.19%, 파수AI +9.64%, 이글루 +8.16%, 한국정보인증 +6.68%, 휴네시온 +6.62%에 차이가 있음.",
-                "tradingValueEokKRW": 6756,
-                "weightedChangeRatePct": 13.624937025321609,
+                "reason": "금융권 해킹 사고와 AI 해킹 우려로 보안주가 상승했다고 보도됨(글로벌이코노믹: 보안주 테마 최근 한 달 +92.07%, 51개 중 44개 강세). 한컴위드는 양자내성암호 특허 등록 보도 후 상승(톱스타뉴스: 13시 9분 +23.05%, 보안·인증 매출 비중 2.11%). 정규장 종가 기준 한컴위드 +25.86%, 안랩 +3.79%, 엑스게이트 +3.19%, 파수AI +8.51%, 이글루 +8.16%, 한국정보인증 +6.68%, 휴네시온 +6.62%.",
+                "tradingValueEokKRW": 6760,
+                "weightedChangeRatePct": 12.70356669082733,
                 "stocks": [
                   {
                     "code": "054920",
                     "name": "한컴위드",
-                    "changeRate": 27.57,
-                    "tradingValueEokKRW": 2602
+                    "changeRate": 25.86,
+                    "tradingValueEokKRW": 2606
                   },
                   {
                     "code": "053800",
                     "name": "안랩",
-                    "changeRate": 4.39,
+                    "changeRate": 3.79,
                     "tradingValueEokKRW": 2325
                   },
                   {
@@ -10403,8 +10425,8 @@
                   {
                     "code": "150900",
                     "name": "파수AI",
-                    "changeRate": 9.64,
-                    "tradingValueEokKRW": 376
+                    "changeRate": 8.51,
+                    "tradingValueEokKRW": 377
                   },
                   {
                     "code": "067920",
@@ -10436,9 +10458,9 @@
               {
                 "code": "273940",
                 "name": "데스틴파워",
-                "changeRate": 37.67,
-                "tradingValueEokKRW": 10495,
-                "reason": "22일 코스닥 신규 상장. 공모가 6,000원, 시초가 17,310원(공모가 대비 +188.50%), 장중 최고 18,490원. 스페셜타임스 보도 종가 8,670원(공모가 대비 +44.50%). 시세 표 등락률 +37.67%는 기준가·시간외 반영 차이로 보도 수치와 다름. 거래대금 1조원대로 당일 3위.",
+                "changeRate": 44.5,
+                "tradingValueEokKRW": 10498,
+                "reason": "22일 코스닥 신규 상장. 공모가 6,000원, 시초가 17,310원(공모가 대비 +188.50%), 장중 최고 18,490원, 종가 8,670원(공모가 대비 +44.50%)으로 장중 상승분 대부분 반납. 거래대금 10,498억원.",
                 "sources": [
                   "https://www.specialtimes.co.kr/news/articleView.html?idxno=501315",
                   "https://www.market-ink.co.kr/news/articleView.html?idxno=17336",
@@ -10448,9 +10470,9 @@
               {
                 "code": "493410",
                 "name": "넥스아이",
-                "changeRate": 14.85,
+                "changeRate": 16.17,
                 "tradingValueEokKRW": 838,
-                "reason": "면역항암제 테마 강세와 국가신약개발 우수과제 선정 사실이 보도됨(와이드경제). 전국경제는 최근 일주일 공시·개별 호재 미확인, 종가 6,180원(+16.17%)으로 보도. 시세 표(시간외 반영) +14.85%.",
+                "reason": "면역항암제 테마 강세와 국가신약개발 우수과제 선정 사실이 보도됨(와이드경제). 전국경제는 최근 일주일 공시·개별 호재 미확인으로 보도. 종가 6,180원(+16.17%).",
                 "sources": [
                   "https://www.widedaily.com/news/articleView.html?idxno=306681",
                   "https://news.jkn.co.kr/post/1186302"
@@ -10459,9 +10481,9 @@
               {
                 "code": "038290",
                 "name": "마크로젠",
-                "changeRate": 11.9,
+                "changeRate": 14.01,
                 "tradingValueEokKRW": 649,
-                "reason": "개별 상승 재료 미확인. 전국경제는 별도 공시·재료 없이 종가 21,650원(+14.01%) 보도. 시세 표(시간외 반영) 종가 21,250원, +11.90%로 차이 있음.",
+                "reason": "개별 상승 재료 미확인. 전국경제는 별도 공시·재료 없이 두 자릿수 상승했다고 보도. 종가 21,650원(+14.01%). 21일 상한가(+29.98%)에 이은 이틀째 상승.",
                 "sources": [
                   "https://news.jkn.co.kr/post/1186303",
                   "https://www.medipana.com/news/articleView.html?idxno=424832"
@@ -10470,41 +10492,41 @@
               {
                 "code": "461030",
                 "name": "아이엠비디엑스",
-                "changeRate": 17.56,
+                "changeRate": 20.65,
                 "tradingValueEokKRW": 91,
                 "reason": "개별 상승 재료 미확인",
                 "sources": [
-                  "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+                  "https://m.stock.naver.com/api/chart/domestic/item/461030/minute"
                 ]
               },
               {
                 "code": "087010",
                 "name": "펩트론",
-                "changeRate": 10.71,
+                "changeRate": 10.93,
                 "tradingValueEokKRW": 362,
                 "reason": "개별 상승 재료 미확인",
                 "sources": [
-                  "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+                  "https://m.stock.naver.com/api/chart/domestic/item/087010/minute"
                 ]
               },
               {
                 "code": "241520",
                 "name": "DSC인베스트먼트",
-                "changeRate": 13.84,
-                "tradingValueEokKRW": 166,
+                "changeRate": 0.0,
+                "tradingValueEokKRW": 175,
                 "reason": "개별 상승 재료 미확인",
                 "sources": [
-                  "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+                  "https://m.stock.naver.com/api/chart/domestic/item/241520/minute"
                 ]
               },
               {
                 "code": "100790",
                 "name": "미래에셋벤처투자",
-                "changeRate": 8.09,
+                "changeRate": 7.6,
                 "tradingValueEokKRW": 496,
                 "reason": "개별 상승 재료 미확인",
                 "sources": [
-                  "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+                  "https://m.stock.naver.com/api/chart/domestic/item/100790/minute"
                 ]
               },
               {
@@ -10514,12 +10536,12 @@
                 "tradingValueEokKRW": 327,
                 "reason": "개별 상승 재료 미확인",
                 "sources": [
-                  "https://m.stock.naver.com/api/stocks/up/KOSDAQ?page=1&pageSize=100"
+                  "https://m.stock.naver.com/api/chart/domestic/item/498150/minute"
                 ]
               }
             ]
           },
-          "universeSize": 265,
+          "universeSize": 267,
           "selectedStockCodes": [
             "005930",
             "000660",
@@ -10593,9 +10615,9 @@
             "456010",
             "015760",
             "007660",
+            "000150",
             "000810",
             "150900",
-            "000150",
             "204320",
             "033780",
             "108490",
@@ -10613,8 +10635,8 @@
             "080220",
             "218410",
             "042510",
-            "083650",
             "451250",
+            "083650",
             "298380",
             "356860",
             "310210",
@@ -10643,17 +10665,17 @@
             "039030",
             "178320",
             "232140",
-            "078600",
             "031980",
+            "078600",
             "067310",
             "043260",
+            "241520",
             "332570",
             "000250",
             "439960",
             "445680",
             "000880",
             "471800",
-            "241520",
             "073490",
             "014950",
             "125490",
@@ -10665,8 +10687,8 @@
             "036540",
             "095340",
             "448900",
-            "252990",
             "950200",
+            "252990",
             "494120",
             "129920",
             "493280",
@@ -10688,7 +10710,6 @@
             "382150",
             "214430",
             "452430",
-            "127120",
             "023590",
             "192250",
             "006040",
@@ -10706,6 +10727,7 @@
             "027410",
             "047400",
             "053030",
+            "001800",
             "006650",
             "060980",
             "003570",
@@ -10728,11 +10750,11 @@
             "025550",
             "365270",
             "251370",
-            "009810",
             "051780",
             "487570",
             "085670",
             "092220",
+            "408470",
             "029480",
             "044820",
             "002030",
@@ -10769,6 +10791,7 @@
             "049800",
             "043360",
             "010400",
+            "046210",
             "464500",
             "109070",
             "009300",
@@ -10780,6 +10803,7 @@
             "317870",
             "187270",
             "066670",
+            "009460",
             "036630",
             "270870",
             "373160",
@@ -10860,9 +10884,9 @@
             "456010",
             "015760",
             "007660",
+            "000150",
             "000810",
             "150900",
-            "000150",
             "204320",
             "033780",
             "108490",
@@ -10880,8 +10904,8 @@
             "080220",
             "218410",
             "042510",
-            "083650",
             "451250",
+            "083650",
             "298380",
             "356860",
             "310210",
@@ -10910,17 +10934,17 @@
             "039030",
             "178320",
             "232140",
-            "078600",
             "031980",
+            "078600",
             "067310",
             "043260",
+            "241520",
             "332570",
             "000250",
             "439960",
             "445680",
             "000880",
             "471800",
-            "241520",
             "073490",
             "014950",
             "125490",
@@ -10932,8 +10956,8 @@
             "036540",
             "095340",
             "448900",
-            "252990",
             "950200",
+            "252990",
             "494120",
             "129920",
             "493280",
@@ -10955,7 +10979,6 @@
             "382150",
             "214430",
             "452430",
-            "127120",
             "023590",
             "192250",
             "006040",
@@ -10973,6 +10996,7 @@
             "027410",
             "047400",
             "053030",
+            "001800",
             "006650",
             "060980",
             "003570",
@@ -10995,11 +11019,11 @@
             "025550",
             "365270",
             "251370",
-            "009810",
             "051780",
             "487570",
             "085670",
             "092220",
+            "408470",
             "029480",
             "044820",
             "002030",
@@ -11036,6 +11060,7 @@
             "049800",
             "043360",
             "010400",
+            "046210",
             "464500",
             "109070",
             "009300",
@@ -11047,6 +11072,7 @@
             "317870",
             "187270",
             "066670",
+            "009460",
             "036630",
             "270870",
             "373160",
@@ -11063,259 +11089,261 @@
             "070300",
             "054920",
             "271160",
+            "461030",
             "474170",
             "047400",
-            "461030",
-            "251370",
             "950200",
             "493410",
-            "051780",
             "452430",
-            "241520",
-            "498150",
-            "317870",
-            "000910",
+            "051780",
             "038290",
-            "012160",
+            "000910",
+            "498150",
             "160190",
+            "251370",
             "087010",
-            "056360",
-            "032800",
-            "098070",
-            "150900",
-            "001080",
-            "027410",
-            "225190",
-            "072710",
             "189300",
-            "007700",
-            "373160",
-            "451760",
+            "056360",
+            "098070",
+            "001080",
             "212560",
-            "438700",
-            "069410",
-            "003030",
-            "092220",
-            "067920",
-            "100790",
-            "282880",
-            "187270",
-            "365270",
-            "083650",
-            "096870",
-            "060980",
-            "006040",
-            "002020",
-            "058110",
-            "232830",
-            "285490",
-            "079000",
-            "003570",
-            "214430",
-            "081150",
-            "066670",
-            "318160",
-            "011170",
-            "261520",
-            "238090",
-            "363250",
-            "294570",
-            "331520",
-            "053300",
-            "290270",
-            "004990",
+            "027410",
+            "012160",
             "382150",
-            "025550",
-            "004170",
-            "052400",
-            "419540",
-            "065690",
-            "053580",
-            "030520",
+            "438700",
+            "451760",
+            "072710",
+            "007700",
+            "003030",
+            "058110",
+            "150900",
+            "214430",
+            "067920",
+            "282880",
+            "363250",
+            "006040",
+            "083650",
             "274090",
-            "487570",
-            "318020",
-            "047810",
-            "109070",
-            "200880",
-            "000880",
-            "226330",
-            "085670",
-            "001630",
-            "298020",
-            "950130",
-            "187220",
-            "009240",
-            "000860",
-            "017370",
-            "043360",
+            "092220",
+            "011170",
+            "096870",
+            "100790",
+            "060980",
+            "002020",
+            "053580",
+            "081150",
+            "225190",
+            "232830",
+            "004990",
             "372910",
-            "340450",
-            "006650",
-            "036630",
-            "280360",
-            "001230",
-            "169330",
-            "110790",
-            "178780",
-            "192250",
-            "440320",
-            "270870",
-            "019570",
-            "208350",
-            "273060",
+            "487570",
+            "025550",
+            "003570",
+            "047810",
+            "294570",
+            "009240",
+            "285490",
+            "200880",
+            "079000",
+            "052400",
+            "053300",
+            "069410",
+            "290270",
+            "365270",
+            "004170",
             "261780",
-            "102940",
+            "065690",
+            "280360",
+            "298020",
+            "419540",
+            "085670",
+            "001230",
+            "226330",
+            "318020",
+            "006650",
+            "451250",
             "023590",
-            "041830",
-            "009300",
-            "043710",
-            "042000",
-            "009970",
-            "464500",
-            "000210",
+            "102940",
+            "000880",
             "005440",
-            "049800",
-            "127120",
-            "029480",
-            "041510",
             "002030",
-            "003240",
-            "360350",
-            "053030",
+            "000860",
             "033240",
-            "277410",
-            "012030",
+            "030520",
+            "000210",
+            "192250",
+            "273060",
+            "029480",
             "046310",
-            "053800",
-            "010400",
-            "445680",
-            "009810",
-            "044820",
-            "088790",
-            "067830",
-            "023450",
             "036530",
+            "001800",
+            "042000",
+            "053030",
+            "009970",
+            "019570",
+            "041510",
             "001430",
+            "012030",
+            "003240",
+            "950130",
+            "360350",
+            "044820",
+            "041830",
+            "439960",
+            "208350",
+            "088790",
+            "340450",
             "001270",
+            "408470",
             "308170",
             "085310",
-            "451250",
+            "277410",
             "012450",
+            "261520",
+            "053800",
+            "445680",
             "352820",
-            "439960",
+            "000270",
+            "010400",
+            "373160",
+            "060720",
             "356680",
-            "079550",
+            "318160",
             "310210",
             "207940",
-            "060720",
-            "000270",
-            "014950",
-            "068270",
-            "009540",
-            "064350",
             "129920",
-            "950160",
-            "204320",
-            "126640",
+            "068270",
+            "079550",
+            "067830",
             "295310",
-            "329180",
+            "014950",
+            "204320",
+            "001630",
+            "109070",
+            "126640",
             "204270",
-            "263860",
-            "443670",
+            "036630",
+            "064350",
+            "049800",
+            "270870",
+            "009540",
             "462860",
-            "298380",
+            "464500",
+            "023450",
+            "317870",
+            "329180",
+            "263860",
+            "066670",
             "018260",
-            "488280",
-            "347850",
-            "035720",
+            "110790",
+            "950160",
             "115440",
-            "105560",
+            "012330",
+            "298380",
             "494120",
-            "010140",
-            "055550",
+            "017370",
+            "009300",
+            "488280",
+            "046210",
             "058610",
+            "005380",
             "003490",
+            "440320",
+            "443670",
+            "010140",
+            "347700",
+            "055550",
+            "043710",
+            "032190",
+            "086790",
+            "035720",
             "272210",
+            "032800",
+            "034020",
+            "042660",
             "005490",
             "456010",
-            "032190",
-            "073490",
-            "347700",
-            "012330",
-            "086790",
-            "005380",
+            "347850",
+            "241520",
             "332570",
-            "042660",
-            "034020",
-            "042510",
-            "064400",
-            "203650",
+            "073490",
+            "043360",
             "493280",
-            "035420",
-            "033780",
-            "471800",
+            "105560",
+            "064400",
             "028050",
-            "028260",
             "373220",
-            "196170",
+            "187270",
+            "178780",
+            "033780",
+            "035420",
             "066570",
+            "203650",
+            "331520",
             "000810",
-            "017670",
-            "086520",
             "298040",
+            "028260",
+            "471800",
+            "017670",
+            "009460",
+            "196170",
+            "086520",
             "003670",
             "011070",
+            "169330",
             "050890",
+            "042510",
             "012210",
-            "448900",
-            "010120",
             "307950",
-            "049480",
-            "226950",
-            "437730",
+            "010120",
+            "448900",
+            "238090",
             "032830",
-            "078600",
-            "015760",
+            "049480",
             "000150",
-            "108490",
-            "095340",
             "319400",
-            "092870",
+            "095340",
+            "437730",
+            "078600",
+            "226950",
             "267260",
+            "108490",
+            "015760",
+            "218410",
+            "092870",
             "005930",
             "247540",
-            "218410",
             "328130",
-            "030530",
             "232140",
+            "187220",
+            "030530",
             "034730",
+            "403870",
             "277810",
             "125490",
-            "403870",
-            "178320",
             "010170",
             "000660",
-            "000250",
-            "468530",
-            "009150",
-            "039030",
-            "043260",
-            "007660",
-            "402340",
-            "067310",
             "356860",
-            "006400",
+            "468530",
+            "039030",
+            "007660",
+            "178320",
+            "043260",
+            "009150",
             "222800",
+            "402340",
+            "000250",
+            "006400",
+            "031980",
+            "067310",
             "036540",
             "042700",
-            "031980",
-            "240810",
             "353200",
+            "240810",
             "080220",
+            "252990",
             "095610",
             "036930",
-            "252990",
             "319660",
             "059210",
             "394800",
@@ -11382,8 +11410,8 @@
             "456010",
             "015760",
             "007660",
-            "000810",
             "000150",
+            "000810",
             "204320",
             "033780",
             "108490",
@@ -11399,8 +11427,8 @@
             "080220",
             "218410",
             "042510",
-            "083650",
             "451250",
+            "083650",
             "298380",
             "356860",
             "310210",
@@ -11427,8 +11455,8 @@
             "039030",
             "178320",
             "232140",
-            "078600",
             "031980",
+            "078600",
             "067310",
             "043260",
             "332570",
@@ -11448,8 +11476,8 @@
             "036540",
             "095340",
             "448900",
-            "252990",
             "950200",
+            "252990",
             "494120",
             "129920",
             "493280",
@@ -11468,7 +11496,6 @@
             "382150",
             "214430",
             "452430",
-            "127120",
             "023590",
             "192250",
             "006040",
@@ -11486,6 +11513,7 @@
             "027410",
             "047400",
             "053030",
+            "001800",
             "006650",
             "060980",
             "003570",
@@ -11507,11 +11535,11 @@
             "025550",
             "365270",
             "251370",
-            "009810",
             "051780",
             "487570",
             "085670",
             "092220",
+            "408470",
             "029480",
             "044820",
             "002030",
@@ -11548,6 +11576,7 @@
             "049800",
             "043360",
             "010400",
+            "046210",
             "464500",
             "109070",
             "009300",
@@ -11559,6 +11588,7 @@
             "317870",
             "187270",
             "066670",
+            "009460",
             "036630",
             "270870",
             "373160",
