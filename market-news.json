@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T08:06:02+09:00",
+  "updatedAt": "2026-12-23T07:08:26+09:00",
   "navigation": {
     "previous": [
       {
-        "date": "2026-12-21",
-        "slot": "08:00",
+        "date": "2026-12-22",
+        "slot": "07:00",
         "state": "published"
       }
     ],
     "today": [
       {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "slot": "07:00",
         "state": "published"
       }
@@ -19,112 +19,6 @@
     "next": []
   },
   "days": [
-    {
-      "date": "2026-12-21",
-      "displaySlots": [
-        "08:00"
-      ],
-      "sessions": [
-        {
-          "slot": "08:00",
-          "asOf": "2026-12-21T07:32:54+09:00",
-          "publishedAt": "2026-12-21T07:33:11+09:00",
-          "foreignNews": [
-            {
-              "checkedAt": "2026-12-21T07:32:54+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "mlq.ai",
-                  "url": "https://mlq.ai/news/week-ahead-pce-inflation-q3-gdp-and-paychex-in-a-christmas-shortened-week/"
-                },
-                {
-                  "name": "Archynewsy",
-                  "url": "https://www.archynewsy.com/us-markets-face-shortened-holiday-week-with-gdp-and-pce-data-ahead/"
-                },
-                {
-                  "name": "Futu News",
-                  "url": "https://news.futunn.com/en/post/1007877483/weekly-outlook-the-pce-along-with-gdp-will-test-fed"
-                }
-              ],
-              "relatedThemes": [
-                "금리",
-                "인플레이션"
-              ],
-              "relatedStocks": [
-                "페이첵스",
-                "KB홈"
-              ],
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "id": "20261221-us-week-ahead",
-              "impactRank": 1,
-              "region": "foreign",
-              "title": "이번 주 美 일정: 성탄절 단축 주간(24일 13시 ET 조기 폐장, 25일 휴장), 23일 11월 PCE·3분기 GDP 확정치",
-              "summary": "12/21~25 미국 4거래일. NYSE 12/24 13:00 ET 조기 폐장, 12/25 휴장. 12/21 주요 지표 없음. 12/23 08:30 ET 11월 PCE·근원 PCE, 3분기 GDP 3차 추정, 내구재 주문, 개인소득·지출, 신규주택판매 발표. 로이터 인용 예상: 근원 PCE 전년비 3.3%, 3분기 GDP 연율 4.3%. 다른 프리뷰는 헤드라인 PCE 3.7%(이전 3.8%) 예상. 실적은 페이첵스, KB홈. FXEmpire는 전주 나스닥 +5.51%로 집계.",
-              "issuer": "미국 상무부·뉴욕증권거래소(일정)",
-              "announcedAt": "2026-12-20",
-              "publishedAt": "2026-12-20",
-              "sourceName": "FXEmpire",
-              "sourceUrl": "https://www.fxempire.com/forecasts/article/the-week-ahead-pce-inflation-test-follows-stock-market-rebound-1653770",
-              "category": "일정",
-              "market": "US,KR",
-              "reaction": {
-                "us": "확인 안 됨(12/21 개장 전)",
-                "kr": "확인 안 됨(12/21 개장 전)"
-              },
-              "eventKey": "us-week-ahead-1221",
-              "factKey": "pce-gdp-1223-holiday-week"
-            }
-          ],
-          "domesticNews": [
-            {
-              "checkedAt": "2026-12-21T07:32:54+09:00",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "네이트 뉴스",
-                  "url": "https://news.nate.com/view/20261220n01778"
-                },
-                {
-                  "name": "네이트 뉴스",
-                  "url": "https://m.news.nate.com/view/20261220n08154"
-                }
-              ],
-              "relatedThemes": [
-                "반도체",
-                "외국인 수급",
-                "수출"
-              ],
-              "relatedStocks": [
-                "SK하이닉스",
-                "삼성전자"
-              ],
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "id": "20261221-kr-week-ahead",
-              "impactRank": 2,
-              "region": "domestic",
-              "title": "국내 주간 전망: 코스피 산타랠리 시험대. NH투자증권 4,800~5,800, LS증권 4,900~5,500. 21일 12월 1~20일 수출 발표",
-              "summary": "12/18 코스피 5,150.48, 주간 +1.70%(+86.16p). 이번 주 변수는 21일 12월 1~20일 수출입 동향과 23일(현지) 미국 11월 PCE. 외국인 11거래일 연속 순매도와 SK하이닉스 자사주 매입 종료에 따른 매수 주체 부재가 부담으로 거론. NH투자증권 기준 12개월 선행 PBR 0.96배. 연준 추가 긴축 가능성 경계. 일부 매체는 증권가 5,800선 전망으로 보도하는 등 강도 차이.",
-              "issuer": "NH투자증권·LS증권 등(전망)",
-              "announcedAt": "2026-12-20",
-              "publishedAt": "2026-12-20",
-              "sourceName": "EBN",
-              "sourceUrl": "https://www.ebn.co.kr/news/articleView.html?idxno=1734864",
-              "category": "전망",
-              "market": "KR",
-              "reaction": {
-                "us": "해당 없음",
-                "kr": "확인 안 됨(12/21 개장 전)"
-              },
-              "eventKey": "kr-week-ahead-1221",
-              "factKey": "kospi-band-4800-5800"
-            }
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-12-22",
       "displaySlots": [
@@ -506,6 +400,275 @@
               "status": "출처불일치",
               "eventKey": "hyundai-1221",
               "factKey": "hyundai-robot-kb-target"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "displaySlots": [
+        "07:00"
+      ],
+      "sessions": [
+        {
+          "slot": "07:00",
+          "asOf": "2026-12-23T07:08:02+09:00",
+          "publishedAt": "2026-12-23T07:08:26+09:00",
+          "foreignNews": [
+            {
+              "id": "20261223-us-chip-export-act",
+              "impactRank": 1,
+              "title": "미 하원, 수출통제현대화법 331대0 통과(상원 12/20 만장일치). 첨단 데이터센터 칩 대중 수출 허가 거부 골자. 반도체주 급락",
+              "summary": "하원이 12/21(현지) Export Controls Modernization Act를 331대0으로 통과, 상원은 12/20 만장일치 동의로 처리. 상무부가 최첨단 데이터센터 칩의 중국 등 우려국 수출 허가를 모두 거부하도록 하는 내용이라는 보도와, 엔비디아 블랙웰의 중국 판매를 최소 18개월 막을 수 있다는 보도가 있음. 대통령 서명 단계 도달 여부는 매체별로 다름. S&P글로벌이 같은 날 엔비디아 신용등급을 한 단계 낮췄다는 보도도 있으나 단일출처. 반도체지수 종가는 -5.68%(9,550.37)와 -7.88%(8,832.50)로 매체별로 다름.",
+              "issuer": "미국 의회(하원·상원)",
+              "region": "foreign",
+              "announcedAt": "2026-12-21",
+              "publishedAt": "2026-12-22",
+              "checkedAt": "2026-12-23T07:08:02+09:00",
+              "sourceName": "Yahoo Finance",
+              "sourceUrl": "https://finance.yahoo.com/technology/ai/articles/house-passed-ai-export-control-162422186.html",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "Seeking Alpha",
+                  "url": "https://seekingalpha.com/news/4685606-chip-ai-stocks-slide-as-congress-advances-bill-to-tighten-china-export-curb"
+                },
+                {
+                  "name": "The Motley Fool",
+                  "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/"
+                },
+                {
+                  "name": "BigGo Finance",
+                  "url": "https://finance.biggo.com/news/6ec0c6e3-0804-42ee-962b-8e5b309eb41a"
+                }
+              ],
+              "category": "정책",
+              "market": "US,KR",
+              "relatedThemes": [
+                "반도체",
+                "수출규제",
+                "AI"
+              ],
+              "relatedStocks": [
+                "엔비디아",
+                "AMD",
+                "마벨",
+                "브로드컴",
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "reaction": {
+                "us": "필라델피아 반도체지수 -5.68%(매체별 -7.88%), 엔비디아 -4.78%(134.68달러), AMD -7.4%, 마벨 장중 -9.27%(12/22, 매체 보도)",
+                "kr": "코스피 -2.21%, 삼성전자 3%대·SK하이닉스 5%대 하락(12/22, 국내 매체가 대중 반도체 규제를 하락 요인으로 거론)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "출처불일치",
+              "eventKey": "us-chip-export-act-1221",
+              "factKey": "house-331-0"
+            },
+            {
+              "id": "20261223-us-close-1222",
+              "impactRank": 2,
+              "title": "뉴욕증시 5거래일 만에 하락: S&P500 -0.4%(7,318.07), 나스닥 -1.1%(24,745.98), 다우 -18.60포인트(49,781.23)",
+              "summary": "12/22 반도체주 급락으로 S&P500의 10월 이후 최장 연승 종료(AP). 러셀2000 -0.7%(2,676.87). 주간 기준 S&P500 +0.2%, 다우 +0.4%, 나스닥 -0.6%.",
+              "issuer": "뉴욕증권거래소·나스닥(시세)",
+              "region": "foreign",
+              "announcedAt": "2026-12-22T16:00:00-05:00",
+              "publishedAt": "2026-12-22",
+              "checkedAt": "2026-12-23T07:08:02+09:00",
+              "sourceName": "AP(Seattle Times 게재)",
+              "sourceUrl": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-tuesday-12-22-2026/",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "WTOP",
+                  "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-22-2026/"
+                },
+                {
+                  "name": "Greenwich Time",
+                  "url": "https://www.greenwichtime.com/business/article/how-major-us-stock-indexes-fared-tuesday-22594040.php"
+                }
+              ],
+              "category": "지수",
+              "market": "US,KR",
+              "relatedThemes": [
+                "반도체"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "S&P500 -0.4%, 나스닥 -1.1%, 다우 보합(-0.04%)(12/22 종가)",
+                "kr": "확인 안 됨(12/23 개장 전)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "us-close-1222",
+              "factKey": "sp500-7318-streak-end"
+            },
+            {
+              "id": "20261223-ust10y-5pct",
+              "impactRank": 4,
+              "title": "미 국채 10년물 금리 5% 안팎(4.98~5.02%), PCE 발표 앞두고 고공. 1월 연준 인상 확률 84% 반영",
+              "summary": "12/21 2주 만에 5% 재돌파(Yahoo Finance) 후 12/22 장중 5.02%(MENAFN·Trading Economics)와 4.98%(Motley Fool 중간 시황)로 매체별 시점 따라 다름. 종가는 확인 안 됨. 국내 매체는 10년물 5% 재돌파를 반도체주 심리 위축 요인으로 언급.",
+              "issuer": "미국 재무부 국채시장(시세)",
+              "region": "foreign",
+              "announcedAt": "2026-12-22",
+              "publishedAt": "2026-12-22",
+              "checkedAt": "2026-12-23T07:08:02+09:00",
+              "sourceName": "MENAFN",
+              "sourceUrl": "https://menafn.com/1112150217/US-Treasury-Yields-Remain-Elevated-As-10-Year-Rate-Holds-Above-5-Ahead-Of-PCE-Report",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "Trading Economics",
+                  "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+                },
+                {
+                  "name": "The Motley Fool",
+                  "url": "https://fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street"
+                }
+              ],
+              "category": "금리",
+              "market": "US,KR",
+              "relatedThemes": [
+                "금리",
+                "연준"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "확인 안 됨"
+              },
+              "causalityNote": "매체 해석",
+              "status": "출처불일치",
+              "eventKey": "ust10y-1222",
+              "factKey": "10y-around-5pct"
+            },
+            {
+              "id": "20261223-us-pce-gdp-1223",
+              "impactRank": 5,
+              "title": "오늘 밤 22:30(KST) 미 11월 PCE·3분기 GDP 확정치 발표. 미 증시 12/24 조기폐장, 12/25 휴장",
+              "summary": "11월 PCE 예상치 근원 전월비 0.2%(전월 0.3%), 헤드라인 0.0%, 3분기 GDP 확정치 연율 4.3%(매체 집계). 미 증시 12/24 오후 1시(현지) 조기 폐장, 12/25 휴장.",
+              "issuer": "미 상무부 경제분석국(BEA)",
+              "region": "foreign",
+              "announcedAt": "2026-12-23T08:30:00-05:00",
+              "publishedAt": "2026-12-20",
+              "checkedAt": "2026-12-23T07:08:02+09:00",
+              "sourceName": "Heygotrade",
+              "sourceUrl": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "TradingKey",
+                  "url": "https://tradingkey.com/kr/analysis/stocks/us-stocks/262355380-week-ahead-nov-pce-nasdaq-100-reconstitution-christmas-early-closes-tradingkey"
+                },
+                {
+                  "name": "RoboForex",
+                  "url": "https://roboforex.com/blog/analysis/pce-data-market-week-ahead-december-21-24/"
+                }
+              ],
+              "category": "일정",
+              "market": "US,KR",
+              "relatedThemes": [
+                "물가",
+                "금리"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "확인 안 됨(발표 전)",
+                "kr": "확인 안 됨(발표 전)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "us-pce-1223",
+              "factKey": "pce-nov-gdp-q3-2230kst"
+            },
+            {
+              "id": "20261223-us-conf-board-dec",
+              "impactRank": 6,
+              "title": "미 12월 콘퍼런스보드 소비자신뢰지수 92.2, 11월 102.4(수정)에서 급락. 기대지수 73.8",
+              "summary": "12/22 발표. 현재상황지수 119.9, 기대지수 73.8. 콘퍼런스보드는 증시 하락, 연준의 금리 인상 신호, 물가, 고용 둔화 인식을 원인으로 제시. 11월 기준치는 수정 102.4(원 발표 103.3), 시장 예상 101.5 제시 매체 있음.",
+              "issuer": "콘퍼런스보드",
+              "region": "foreign",
+              "announcedAt": "2026-12-22T10:00:00-05:00",
+              "publishedAt": "2026-12-22",
+              "checkedAt": "2026-12-23T07:08:02+09:00",
+              "sourceName": "PR Newswire(콘퍼런스보드 보도자료)",
+              "sourceUrl": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "StockAnalysis",
+                  "url": "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/"
+                },
+                {
+                  "name": "The Hill",
+                  "url": "https://thehill.com/business/6297087-consumer-confidence-index-declines-december/"
+                }
+              ],
+              "category": "경제지표",
+              "market": "US",
+              "relatedThemes": [
+                "소비",
+                "경기"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "확인 안 됨"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "us-conf-board-1222",
+              "factKey": "cci-922"
+            }
+          ],
+          "domesticNews": [
+            {
+              "id": "20261223-kospi-close-1222",
+              "impactRank": 3,
+              "title": "코스피 -2.21%(5,173.41) 마감, 코스닥 -1.97%(744.27). 외국인 13거래일 연속 순매도(약 1.13조원)",
+              "summary": "12/22 반도체 대형주 약세가 지수 하락 주도. 외국인 순매도액은 1조1,319억원과 1조1,357억원으로 매체별 상이. 개인 순매수, 기관 소폭 순매수. 국내 매체는 미 대중 반도체 수출규제 강화와 미 10년물 금리 5% 재돌파를 원인으로 해석.",
+              "issuer": "한국거래소(시세)",
+              "region": "domestic",
+              "announcedAt": "2026-12-22T15:30:00+09:00",
+              "publishedAt": "2026-12-22",
+              "checkedAt": "2026-12-23T07:08:02+09:00",
+              "sourceName": "서울신문",
+              "sourceUrl": "https://www.seoul.co.kr/news/economy/securities/2026/12/22/20261222500197",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612221634564611"
+                },
+                {
+                  "name": "아시아경제",
+                  "url": "https://view.asiae.co.kr/article/2026122215460969436"
+                },
+                {
+                  "name": "글로벌이코노믹",
+                  "url": "https://www.g-enews.com/article/Economy/2026/12/202612221553394698923c501012_1"
+                }
+              ],
+              "category": "지수",
+              "market": "KR",
+              "relatedThemes": [
+                "반도체",
+                "수급"
+              ],
+              "relatedStocks": [
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "코스피 -2.21%, 코스닥 -1.97%(12/22 종가)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "kr-close-1222",
+              "factKey": "kospi-5173-221"
             }
           ]
         }
