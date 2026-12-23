@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T07:08:26+09:00",
+  "updatedAt": "2026-12-24T07:10:09+09:00",
   "navigation": {
     "previous": [
       {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "slot": "07:00",
         "state": "published"
       }
     ],
     "today": [
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "slot": "07:00",
         "state": "published"
       }
@@ -19,392 +19,6 @@
     "next": []
   },
   "days": [
-    {
-      "date": "2026-12-22",
-      "displaySlots": [
-        "07:00"
-      ],
-      "sessions": [
-        {
-          "slot": "07:00",
-          "asOf": "2026-12-22T08:05:50+09:00",
-          "publishedAt": "2026-12-22T08:06:02+09:00",
-          "foreignNews": [
-            {
-              "id": "20261222-us-close-1221",
-              "impactRank": 1,
-              "title": "뉴욕증시 4거래일 연속 상승: S&P500 +0.66%(7,349.16), 나스닥 +0.52%(25,017.28), 다우 +0.45%(49,799.83)",
-              "summary": "12/21(월) 크리스마스 주간 첫 거래일 3대 지수 4거래일 연속 상승. 자동차주 강세, 반도체지수는 약세(AP 보도). Trading Economics는 다우 49,819로 다른 수치 표기.",
-              "issuer": "뉴욕증권거래소·나스닥(시세)",
-              "region": "foreign",
-              "announcedAt": "2026-12-21T16:00:00-05:00",
-              "publishedAt": "2026-12-21",
-              "checkedAt": "2026-12-22T08:05:50+09:00",
-              "sourceName": "AP(NewsTimes 게재)",
-              "sourceUrl": "https://www.newstimes.com/business/article/how-major-us-stock-indexes-fared-monday-12-21-2026-22592274.php",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "CEO Economy",
-                  "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-21"
-                },
-                {
-                  "name": "Yahoo Finance",
-                  "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
-                }
-              ],
-              "category": "지수",
-              "market": "US,KR",
-              "relatedThemes": [
-                "연말 랠리"
-              ],
-              "relatedStocks": [],
-              "reaction": {
-                "us": "S&P500 +0.66%, 나스닥 +0.52%, 다우 +0.45%(12/21 종가, 12/21 보도)",
-                "kr": "확인 안 됨(12/22 개장 전)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "us-close-1221",
-              "factKey": "sp500-7349-4day"
-            },
-            {
-              "id": "20261222-chip-export-bill-micron",
-              "impactRank": 3,
-              "title": "필라델피아 반도체지수 -0.7%: 마이크론 목표가 하향(Argus 1,500→1,200달러), 상원 대중 반도체 수출규제 법안 부각. 브로드컴 +2.4%",
-              "summary": "12/21 반도체주 약세 속 지수 상승. Argus가 마이크론 목표가를 1,500달러에서 1,200달러로 낮췄고 마이크론은 하락(장중 793.22달러, -13.15달러). 엔비디아는 상원 수출통제 법안이 주목받는 가운데 +0.2% 마감. 국내 매체도 상원의 대중 반도체 수출규제 법안 통과 우려를 언급. 법안명·표결 내용은 원문 미확인.",
-              "issuer": "Argus Research·미국 상원",
-              "region": "foreign",
-              "announcedAt": "2026-12-21",
-              "publishedAt": "2026-12-21",
-              "checkedAt": "2026-12-22T08:05:50+09:00",
-              "sourceName": "AP(Star Advertiser 게재)",
-              "sourceUrl": "https://www.staradvertiser.com/2026/12/21/breaking-news/wall-street-rises-for-4th-day-offsetting-chip-weakness/",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "전자신문",
-                  "url": "https://www.etnews.com/20261221000340"
-                }
-              ],
-              "category": "반도체",
-              "market": "US,KR",
-              "relatedThemes": [
-                "반도체",
-                "수출규제",
-                "AI"
-              ],
-              "relatedStocks": [
-                "마이크론",
-                "엔비디아",
-                "브로드컴",
-                "삼성전자",
-                "SK하이닉스"
-              ],
-              "reaction": {
-                "us": "필라델피아 반도체지수 -0.7%, 브로드컴 +2.4%, 엔비디아 +0.2%, 마이크론 하락(종가 등락률 확인 안 됨)",
-                "kr": "확인 안 됨"
-              },
-              "causalityNote": "매체 해석",
-              "status": "단일출처",
-              "eventKey": "chip-export-bill-1221",
-              "factKey": "sox-minus07-micron-pt"
-            },
-            {
-              "id": "20261222-us-pce-gdp-week",
-              "impactRank": 4,
-              "title": "이번 주 일정: 12/22 콘퍼런스보드 소비자신뢰지수·페이첵스 실적, 12/23 11월 PCE·3분기 GDP 확정치, 12/24 조기폐장·12/25 휴장",
-              "summary": "11월 PCE는 12/23 미 동부 08:30(한국 22:30) 3분기 GDP 확정치와 함께 발표. 예상치 근원 PCE 전월비 0.2%(전월 0.3%), 헤드라인 0.0%, GDP 연율 4.3%(매체 집계). 12/22 리치먼드 연은 제조업지수, KB Home 실적도 예정. 미 증시 12/24 오후 1시 조기 폐장, 12/25 휴장.",
-              "issuer": "미 상무부 경제분석국(BEA)·콘퍼런스보드",
-              "region": "foreign",
-              "announcedAt": "2026-12-20",
-              "publishedAt": "2026-12-20",
-              "checkedAt": "2026-12-22T08:05:50+09:00",
-              "sourceName": "Heygotrade",
-              "sourceUrl": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "TradingKey",
-                  "url": "https://tradingkey.com/kr/analysis/stocks/us-stocks/262355380-week-ahead-nov-pce-nasdaq-100-reconstitution-christmas-early-closes-tradingkey"
-                },
-                {
-                  "name": "이투데이",
-                  "url": "https://etoday.co.kr/news/view/2663206"
-                }
-              ],
-              "category": "일정",
-              "market": "US,KR",
-              "relatedThemes": [
-                "물가",
-                "금리"
-              ],
-              "relatedStocks": [],
-              "reaction": {
-                "us": "확인 안 됨(발표 전)",
-                "kr": "확인 안 됨(발표 전)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "us-week-1221",
-              "factKey": "pce-1223-gdp"
-            },
-            {
-              "id": "20261222-trump-fed-3pt",
-              "impactRank": 7,
-              "title": "트럼프, 연준에 3%포인트 금리 인하 재차 요구(\"10년간 20조달러 이익\" 주장). 시장은 1월 인상 확률 83.8% 반영",
-              "summary": "12/20(일) 트루스소셜 게시물로 3%p 인하 시 10년간 20조달러 효과 주장, 근거 계산은 제시 안 함. 연준은 12/9 만장일치로 기준금리를 4.00~4.25%로 인상. CME FedWatch 1월 25bp 인상 확률 83.8%(매체 인용). 일부 보도는 워시 의장을 거명했다고 전함.",
-              "issuer": "도널드 트럼프 미국 대통령",
-              "region": "foreign",
-              "announcedAt": "2026-12-20",
-              "publishedAt": "2026-12-21",
-              "checkedAt": "2026-12-22T08:05:50+09:00",
-              "sourceName": "Stocktwits",
-              "sourceUrl": "https://stocktwits.com/news-articles/markets/equity/trump-20-trillion-us-debt-savings-fed-interest-rate-cuts-truth-social/cNdfsOGRadV",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "Futu News",
-                  "url": "https://news.futunn.com/en/post/1007886741/trump-urges-fed-again-a-3-percentage-point-rate-cut"
-                },
-                {
-                  "name": "24/7 Wall St.",
-                  "url": "https://247wallst.com/investing/2026/12/21/stock-market-today-trump-demands-rate-cuts-but-fed-isnt-in-the-mood/"
-                }
-              ],
-              "category": "통화정책",
-              "market": "US,KR",
-              "relatedThemes": [
-                "금리",
-                "연준 독립성"
-              ],
-              "relatedStocks": [],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "확인 안 됨"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "trump-fed-1220",
-              "factKey": "3pt-cut-20tn"
-            },
-            {
-              "id": "20261222-gm-ndx-upgrade",
-              "impactRank": 8,
-              "title": "GM 급등: 나스닥100 편입 첫날·골드만삭스 선호주 지정·HSBC 매수 상향(목표가 105달러). 등락률 매체별 +3.8~7.4%",
-              "summary": "12/21 GM이 나스닥100 편입 첫 거래일에 상승. 골드만삭스는 GM을 글로벌 자동차 선호주로 꼽고 2027년 업계 이익 20% 증가 전망. HSBC는 매수로 상향, 목표가 105달러. 종가 91.43달러(+7.44%) 보도와 +3.82%(88.35달러) 보도가 엇갈림.",
-              "issuer": "골드만삭스·HSBC·나스닥",
-              "region": "foreign",
-              "announcedAt": "2026-12-21",
-              "publishedAt": "2026-12-21",
-              "checkedAt": "2026-12-22T08:05:50+09:00",
-              "sourceName": "Benzinga",
-              "sourceUrl": "https://www.benzinga.com/trading-ideas/movers/26/12/64357589/gm-stock-jumps-on-goldmans-auto-profit-call-and-nasdaq-100-debut-whats-going-on",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "Yahoo Finance",
-                  "url": "https://finance.yahoo.com/markets/stocks/articles/general-motors-soars-6-goldman-200720636.html"
-                },
-                {
-                  "name": "Swingfolio",
-                  "url": "https://swingfolio.com/daily/us/2026-12-21/afternoon"
-                }
-              ],
-              "category": "기업",
-              "market": "US,KR",
-              "relatedThemes": [
-                "자동차",
-                "지수 편입"
-              ],
-              "relatedStocks": [
-                "GM",
-                "현대차",
-                "기아"
-              ],
-              "reaction": {
-                "us": "GM +7.44%(12/21 종가, Swingfolio) / +3.82%(aktiencheck) 등 매체별 상이",
-                "kr": "확인 안 됨"
-              },
-              "causalityNote": "매체 해석",
-              "status": "출처불일치",
-              "eventKey": "gm-1221",
-              "factKey": "gm-ndx-gs-hsbc"
-            },
-            {
-              "id": "20261222-oil-1221",
-              "impactRank": 9,
-              "title": "국제유가: 브렌트 90달러 아래로 후퇴(장중), 중동 해상운송 리스크 부각. 정산가는 매체별 상이",
-              "summary": "12/21 브렌트는 장중 90달러 하회, WTI 2월물은 80.67달러 안팎으로 보합(Invezz). 정산가는 브렌트 90.61달러·WTI 81.94달러(The Circuitry, 날짜 표기 불명확) 등 매체마다 다름. WTI 1월물은 이날 만기.",
-              "issuer": "ICE·CME(시세)",
-              "region": "foreign",
-              "announcedAt": "2026-12-21",
-              "publishedAt": "2026-12-21",
-              "checkedAt": "2026-12-22T08:05:50+09:00",
-              "sourceName": "Invezz",
-              "sourceUrl": "https://invezz.com/in/news/2026/12/21/oil-price-today-brent-retreats-below-dollar90-as-middle-east-shipping-risks-mount/",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "The Circuitry",
-                  "url": "https://thecircuitry.to/article/brent-settles-at-9061-and-wti-at-8194-on-middle-east-attacks-mxxsllq9"
-                }
-              ],
-              "category": "원자재",
-              "market": "US,KR",
-              "relatedThemes": [
-                "유가",
-                "중동"
-              ],
-              "relatedStocks": [],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "확인 안 됨"
-              },
-              "causalityNote": "매체 해석",
-              "status": "출처불일치",
-              "eventKey": "oil-1221",
-              "factKey": "brent-below-90"
-            }
-          ],
-          "domesticNews": [
-            {
-              "id": "20261222-kr-exports-1220",
-              "impactRank": 2,
-              "title": "12월 1~20일 수출 788.6억달러(+83.5%) 역대 최대, 반도체 392.8억달러(+237.3%)·비중 49.8%",
-              "summary": "관세청 12/21 발표 잠정치. 일평균 수출 50.9억달러(+95.4%), 조업일수 하루 적음. 연초 이후 누적 수출 1조1,306.7억달러(+65.6%, 일부 매체 65.5%). 국내 매체는 이를 코스피 급등 배경으로 거론.",
-              "issuer": "관세청",
-              "region": "domestic",
-              "announcedAt": "2026-12-21",
-              "publishedAt": "2026-12-21",
-              "checkedAt": "2026-12-22T08:05:50+09:00",
-              "sourceName": "서울경제",
-              "sourceUrl": "https://m.sedaily.com/article/20129055",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "이투데이",
-                  "url": "https://www.etoday.co.kr/news/view/2663260"
-                },
-                {
-                  "name": "뉴데일리",
-                  "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150059.html"
-                },
-                {
-                  "name": "아시아경제",
-                  "url": "https://view.asiae.co.kr/article/2026122109441084799"
-                }
-              ],
-              "category": "경제지표",
-              "market": "KR",
-              "relatedThemes": [
-                "수출",
-                "반도체"
-              ],
-              "relatedStocks": [
-                "삼성전자",
-                "SK하이닉스"
-              ],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "삼성전자 +4.21%(185,600원), SK하이닉스 +1.80%(1,247,000원) (12/21 종가, 매체 보도)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "kr-exports-1220",
-              "factKey": "exports-7886-semi-2373"
-            },
-            {
-              "id": "20261222-kospi-close-1221",
-              "impactRank": 5,
-              "title": "코스피 +2.72%(5,290.34) 마감, 장중 5,305.79. 코스닥 +1.64%(759.19). 외국인 12거래일 연속 순매도",
-              "summary": "12/21 기관 대규모 순매수(1조2,962억원, 매체별 1조4,769억원), 개인 -9,076억원, 외국인 -4,137억원. 운송장비·부품 +7.51%, 증권 +4.90%, 보험 +4.72%, 제약 -1.16%. 원·달러 환율 5.7원 내린 1,332.4원 주간 마감.",
-              "issuer": "한국거래소(시세)",
-              "region": "domestic",
-              "announcedAt": "2026-12-21T15:30:00+09:00",
-              "publishedAt": "2026-12-21",
-              "checkedAt": "2026-12-22T08:05:50+09:00",
-              "sourceName": "서울신문",
-              "sourceUrl": "https://www.seoul.co.kr/news/economy/securities/2026/12/21/20261221500215",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "인포스탁데일리(인베스팅닷컴)",
-                  "url": "https://kr.investing.com/news/stock-market-news/article-2215578"
-                },
-                {
-                  "name": "아시아경제",
-                  "url": "https://view.asiae.co.kr/article/2026122116025795689"
-                }
-              ],
-              "category": "지수",
-              "market": "KR",
-              "relatedThemes": [
-                "수급",
-                "환율"
-              ],
-              "relatedStocks": [],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "코스피 +2.72%, 코스닥 +1.64%(12/21 종가)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "kr-close-1221",
-              "factKey": "kospi-5290-272"
-            },
-            {
-              "id": "20261222-hyundai-surge-1221",
-              "impactRank": 6,
-              "title": "현대차 15% 안팎 급등(31만3천~31만4천원): 로봇(아틀라스)·KB증권 목표가 80만원·미 중국차 금지법 기대",
-              "summary": "12/21 현대차그룹주 일제히 상승. 기아가 CES 2027에서 휴머노이드 아틀라스 물류 도입 전략 공개 예고, KB증권은 현대차 목표가를 80만원으로 158% 상향. 미 의회를 통과한 커넥티드차량보안법(중국산 차 2042년까지 금지, 대통령 서명 여부 미확인)도 거론. 종가 등락률은 +14.86%와 +15.23%로 매체별 상이.",
-              "issuer": "현대자동차·KB증권",
-              "region": "domestic",
-              "announcedAt": "2026-12-21",
-              "publishedAt": "2026-12-21",
-              "checkedAt": "2026-12-22T08:05:50+09:00",
-              "sourceName": "한국경제",
-              "sourceUrl": "https://www.hankyung.com/article/2026122133256",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "파이낸셜뉴스",
-                  "url": "https://www.fnnews.com/news/202612211810563162"
-                },
-                {
-                  "name": "인베스팅닷컴",
-                  "url": "https://kr.investing.com/news/stock-market-news/article-93CH-2215466"
-                },
-                {
-                  "name": "CBS News",
-                  "url": "https://www.cbsnews.com/news/congress-chinese-car-ban-connected-vehicle-security-act/"
-                }
-              ],
-              "category": "기업",
-              "market": "KR",
-              "relatedThemes": [
-                "자동차",
-                "로봇",
-                "대중 규제"
-              ],
-              "relatedStocks": [
-                "현대차",
-                "기아",
-                "현대모비스"
-              ],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "현대차 +14.86%(31만3천원) / +15.23%(31만4천원) 매체별 상이(12/21)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "출처불일치",
-              "eventKey": "hyundai-1221",
-              "factKey": "hyundai-robot-kb-target"
-            }
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-12-23",
       "displaySlots": [
@@ -669,6 +283,351 @@
               "status": "확인",
               "eventKey": "kr-close-1222",
               "factKey": "kospi-5173-221"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "displaySlots": [
+        "07:00"
+      ],
+      "sessions": [
+        {
+          "slot": "07:00",
+          "asOf": "2026-12-24T07:10:08+09:00",
+          "publishedAt": "2026-12-24T07:10:09+09:00",
+          "foreignNews": [
+            {
+              "id": "20261224-us-pce-gdp-nov",
+              "impactRank": 1,
+              "title": "미 11월 근원 PCE 전년비 3.4%(예상 3.3%), 3분기 GDP 확정치 4.3% 유지. 헤드라인 PCE 수치는 매체별 상이",
+              "summary": "12/23 미 상무부 경제분석국 발표(매체 보도). 근원 PCE 전년비 3.4%, 전월비 0.2%(예상 전월비 0.2%·전년비 3.3%). 헤드라인 PCE는 전월비 +0.1%(MASEconomics)와 전년비 3.8%(Okay News)로 보도되며 예상은 전월비 보합. 3분기 GDP 성장률 연율 4.3%로 잠정치와 같음. 원문 미확인.",
+              "issuer": "미 상무부 경제분석국(BEA)",
+              "region": "foreign",
+              "announcedAt": "2026-12-23T08:30:00-05:00",
+              "publishedAt": "2026-12-23",
+              "checkedAt": "2026-12-24T07:10:08+09:00",
+              "sourceName": "MASEconomics",
+              "sourceUrl": "https://maseconomics.com/us-pce-inflation-november-2026/",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "Okay News",
+                  "url": "https://www.okaynews.com/us-pce-inflation-november-2026-gdp-third-quarter-final/"
+                },
+                {
+                  "name": "Finance in Time",
+                  "url": "https://financeintime.com/story/us-growth-and-inflation-data-december-2026"
+                }
+              ],
+              "category": "경제지표",
+              "market": "US,KR",
+              "relatedThemes": [
+                "물가",
+                "금리",
+                "연준"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "확인 안 됨(발표는 한국 장 마감 후)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "출처불일치",
+              "eventKey": "us-pce-nov-1223",
+              "factKey": "core-pce-34-gdp-43"
+            },
+            {
+              "id": "20261224-us-china-truce-ext",
+              "impactRank": 2,
+              "title": "미·중, 부산 합의(무역 휴전) 6개월 연장: 2027년 7월 10일까지. 베선트·그리어 공동성명",
+              "summary": "12/23 베선트 재무장관이 X에 부산 합의를 2027년 7월 10일까지 6개월 연장한다고 밝힘(기존 기한 2027년 1월 10일). 미국은 대중 기술 제한을 보류하고 중국은 희토류 통제를 완화하는 구조로 관세율 유지. 트럼프·시진핑 G20 회동 약 1주 뒤 발표. 의회를 통과한 AI 칩 수출통제 법안은 서명 대기 중.",
+              "issuer": "미 재무부·무역대표부(USTR)",
+              "region": "foreign",
+              "announcedAt": "2026-12-23",
+              "publishedAt": "2026-12-23",
+              "checkedAt": "2026-12-24T07:10:08+09:00",
+              "sourceName": "CNBC",
+              "sourceUrl": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "NBC News",
+                  "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
+                },
+                {
+                  "name": "AP(Seattle Times 게재)",
+                  "url": "https://www.seattletimes.com/business/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/"
+                },
+                {
+                  "name": "The Hill",
+                  "url": "https://thehill.com/homenews/administration/6300441-us-china-trade-deal-extended/"
+                }
+              ],
+              "category": "정책",
+              "market": "US,KR",
+              "relatedThemes": [
+                "무역",
+                "관세",
+                "희토류",
+                "반도체"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "다우 50,000 돌파 마감 기사에서 휴전 연장 함께 거론(CNBC, 12/23). 칩주 상승 보도(Startup Fortune), 등락률 확인 안 됨",
+                "kr": "확인 안 됨(발표는 한국 장 마감 후)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "us-china-truce-1223",
+              "factKey": "busan-ext-20270710"
+            },
+            {
+              "id": "20261224-us-close-1223",
+              "impactRank": 3,
+              "title": "뉴욕증시 반등: 다우 +0.65%(50,106.46) 50,000선 마감, S&P500 +0.82%(7,378.44), 나스닥 +1.1%(25,028.96)",
+              "summary": "12/23 이번 주 마지막 정규 거래일. 전날 급락한 반도체주가 안정을 찾으며 상승(AP). 한 매체는 나스닥 -0.64%로 보도했으나 장중 수치로 보임. 12/24 조기 폐장, 12/25 휴장.",
+              "issuer": "뉴욕증권거래소·나스닥(시세)",
+              "region": "foreign",
+              "announcedAt": "2026-12-23T16:00:00-05:00",
+              "publishedAt": "2026-12-23",
+              "checkedAt": "2026-12-24T07:10:08+09:00",
+              "sourceName": "BNN Bloomberg(AP)",
+              "sourceUrl": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html"
+                },
+                {
+                  "name": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+                }
+              ],
+              "category": "지수",
+              "market": "US,KR",
+              "relatedThemes": [
+                "연말 랠리"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "다우 +0.65%, S&P500 +0.82%, 나스닥 +1.1%(12/23 종가)",
+                "kr": "확인 안 됨(12/24 개장 전)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "us-close-1223",
+              "factKey": "dow-50106"
+            },
+            {
+              "id": "20261224-trump-chip-bill-noncommittal",
+              "impactRank": 4,
+              "title": "트럼프, 의회 통과 AI 칩 수출통제법 서명 여부 \"두고 보자\". 무역전쟁 우려 언급. 중국·일본·EU 반대, 중국 보복 시사",
+              "summary": "12/22 트럼프는 수출통제현대화법(하원 331대0, 상원 만장일치) 서명 여부에 \"검토 중\"이라고 답함. WSJ 인용 보도로 농산물 수출 타격·무역전쟁 우려로 서명을 주저한다고 전해짐. 법안은 Overwatch·Chip Security 등 5개 법안 묶음으로 대중 첨단 AI 칩 수출 승인 권한 제한, 밀수 방지, 의회 감독 강화. 국내 매체는 중국 상무부 반발과 희토류 공급 통제 보복 가능성을 거론.",
+              "issuer": "도널드 트럼프 미국 대통령·미국 의회",
+              "region": "foreign",
+              "announcedAt": "2026-12-22",
+              "publishedAt": "2026-12-23",
+              "checkedAt": "2026-12-24T07:10:08+09:00",
+              "sourceName": "ABC News",
+              "sourceUrl": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+                },
+                {
+                  "name": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html"
+                },
+                {
+                  "name": "Roll Call",
+                  "url": "https://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature"
+                },
+                {
+                  "name": "네이트 뉴스",
+                  "url": "https://m.news.nate.com/view/20261223n25005"
+                }
+              ],
+              "category": "정책",
+              "market": "US,KR",
+              "relatedThemes": [
+                "반도체",
+                "수출규제",
+                "희토류"
+              ],
+              "relatedStocks": [
+                "엔비디아",
+                "AMD",
+                "LS에코에너지",
+                "유니온"
+              ],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "희토류 관련주 급등: LS에코에너지 +29.80%, 유니온 +29.87% 상한가(12/23, 매체가 중국 보복 우려로 해석)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "us-chip-bill-sign-1222",
+              "factKey": "trump-well-see"
+            },
+            {
+              "id": "20261224-eu-czech-nuclear",
+              "impactRank": 6,
+              "title": "EU, 체코 두코바니 원전 사업 자금 지원 승인. 국내 원전주 강세 요인으로 거론",
+              "summary": "국내 매체 보도로 EU가 체코 두코바니 원전 사업의 국가 자금 지원을 승인해 불확실성이 해소됐다고 전함. 승인 일자·원문은 확인 안 됨.",
+              "issuer": "유럽연합(EU) 집행위원회",
+              "region": "foreign",
+              "announcedAt": "2026-12-23",
+              "publishedAt": "2026-12-23",
+              "checkedAt": "2026-12-24T07:10:08+09:00",
+              "sourceName": "파이낸셜뉴스",
+              "sourceUrl": "https://www.fnnews.com/news/202612231558336065",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "한국경제TV",
+                  "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230165"
+                }
+              ],
+              "category": "원전",
+              "market": "KR",
+              "relatedThemes": [
+                "원전",
+                "체코"
+              ],
+              "relatedStocks": [
+                "두산에너빌리티",
+                "현대건설"
+              ],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "원전주 강세, 두산에너빌리티·현대건설 급등(12/23, 등락률 확인 안 됨)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "단일출처",
+              "eventKey": "eu-czech-nuclear-1223",
+              "factKey": "dukovany-aid-approved"
+            },
+            {
+              "id": "20261224-amazon-nuclear-ppa",
+              "impactRank": 7,
+              "title": "아마존, 원전 전력 1,872MW 20년 구매·SMR 12기 타당성 평가 자금 지원(국내 매체 보도)",
+              "summary": "뉴스핌 보도: 아마존이 원전 전력 1,872MW를 20년간 구매하고 SMR 12기 건설 타당성 평가에 자금을 지원. 계약 상대방·발표 일자·원문은 확인 안 됨. 중동 긴장으로 유가 상승도 에너지주 심리에 영향(매체 해석).",
+              "issuer": "아마존",
+              "region": "foreign",
+              "announcedAt": "2026-12-23",
+              "publishedAt": "2026-12-23",
+              "checkedAt": "2026-12-24T07:10:08+09:00",
+              "sourceName": "뉴스핌",
+              "sourceUrl": "https://www.newspim.com/news/view/20261223000385",
+              "sourceType": "secondary",
+              "additionalSources": [],
+              "category": "기업",
+              "market": "US,KR",
+              "relatedThemes": [
+                "원전",
+                "SMR",
+                "데이터센터 전력"
+              ],
+              "relatedStocks": [
+                "아마존",
+                "두산에너빌리티"
+              ],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "원전·에너지주 강세(12/23, 등락률 확인 안 됨)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "단일출처",
+              "eventKey": "amazon-nuclear-1223",
+              "factKey": "1872mw-20y-smr12"
+            },
+            {
+              "id": "20261224-anthropic-rebound",
+              "impactRank": 8,
+              "title": "앤트로픽 주가 약 10% 반등, 시총 2조달러 회복. 제프리스 매수·목표가 165달러(Claude Opus 5.6 근거)",
+              "summary": "12/23 앤트로픽은 상장 후 최악의 2거래일(-11.1%) 뒤 반등. 제프리스 브렌트 틸이 최선호주·매수·목표가 165달러 유지, 신모델 Claude Opus 5.6·Sonnet 5.6 성과 근거. 씨티 매수 유지, 댄 아이브스 강세 시나리오 200달러. 주가는 149.71~151.75달러로 보도 시점별 상이.",
+              "issuer": "제프리스·씨티",
+              "region": "foreign",
+              "announcedAt": "2026-12-23",
+              "publishedAt": "2026-12-23",
+              "checkedAt": "2026-12-24T07:10:08+09:00",
+              "sourceName": "Invezz",
+              "sourceUrl": "https://invezz.com/news/2026/12/23/why-anthropic-shares-are-rallying-over-9-on-wednesday/",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "StockAnalysis",
+                  "url": "https://stockanalysis.com/news/anthropic-jumps-10-percent-back-above-2-trillion/"
+                },
+                {
+                  "name": "Investing.com",
+                  "url": "https://www.investing.com/news/stock-market-news/why-is-anthropic-stock-surging-today-93CH-5102590"
+                }
+              ],
+              "category": "기업",
+              "market": "US",
+              "relatedThemes": [
+                "AI"
+              ],
+              "relatedStocks": [
+                "앤트로픽"
+              ],
+              "reaction": {
+                "us": "앤트로픽 +9~10%(12/23 장중·오후 보도, 매체별 상이)",
+                "kr": "확인 안 됨"
+              },
+              "causalityNote": "매체 해석",
+              "status": "출처불일치",
+              "eventKey": "anthropic-1223",
+              "factKey": "jefferies-165-rebound"
+            }
+          ],
+          "domesticNews": [
+            {
+              "id": "20261224-kospi-close-1223",
+              "impactRank": 5,
+              "title": "코스피 +0.97%(5,223.44) 마감, 코스닥 -0.50%(740.53). 외국인 14거래일 만에 순매수(+63억원)",
+              "summary": "12/23 기관 9,567억원 순매수, 개인 9,900억원 순매도. 반도체 대형주는 주춤, 원전·방산·희토류로 순환매(매체 해석). 원·달러 환율 0.4원 내린 1,338.9원. 한 시세 페이지는 코스피 -1.26%로 표기해 다른 보도와 다름.",
+              "issuer": "한국거래소(시세)",
+              "region": "domestic",
+              "announcedAt": "2026-12-23T15:30:00+09:00",
+              "publishedAt": "2026-12-23",
+              "checkedAt": "2026-12-24T07:10:08+09:00",
+              "sourceName": "아시아경제",
+              "sourceUrl": "https://view.asiae.co.kr/article/2026122315415114721",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "파이낸셜뉴스",
+                  "url": "https://www.fnnews.com/news/202612231558336065"
+                },
+                {
+                  "name": "한국경제TV",
+                  "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230165"
+                }
+              ],
+              "category": "지수",
+              "market": "KR",
+              "relatedThemes": [
+                "수급",
+                "원전",
+                "희토류"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "코스피 +0.97%, 코스닥 -0.50%(12/23 종가)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "kr-close-1223",
+              "factKey": "kospi-5223-097"
             }
           ]
         }
