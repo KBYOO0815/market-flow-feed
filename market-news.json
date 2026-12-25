@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T07:10:03+09:00",
+  "updatedAt": "2026-12-26T07:10:13+09:00",
   "navigation": {
     "previous": [
       {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "slot": "07:00",
         "state": "published"
       }
     ],
     "today": [
       {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "slot": "07:00",
         "state": "published"
       }
@@ -19,351 +19,6 @@
     "next": []
   },
   "days": [
-    {
-      "date": "2026-12-24",
-      "displaySlots": [
-        "07:00"
-      ],
-      "sessions": [
-        {
-          "slot": "07:00",
-          "asOf": "2026-12-24T07:10:08+09:00",
-          "publishedAt": "2026-12-24T07:10:09+09:00",
-          "foreignNews": [
-            {
-              "id": "20261224-us-pce-gdp-nov",
-              "impactRank": 1,
-              "title": "미 11월 근원 PCE 전년비 3.4%(예상 3.3%), 3분기 GDP 확정치 4.3% 유지. 헤드라인 PCE 수치는 매체별 상이",
-              "summary": "12/23 미 상무부 경제분석국 발표(매체 보도). 근원 PCE 전년비 3.4%, 전월비 0.2%(예상 전월비 0.2%·전년비 3.3%). 헤드라인 PCE는 전월비 +0.1%(MASEconomics)와 전년비 3.8%(Okay News)로 보도되며 예상은 전월비 보합. 3분기 GDP 성장률 연율 4.3%로 잠정치와 같음. 원문 미확인.",
-              "issuer": "미 상무부 경제분석국(BEA)",
-              "region": "foreign",
-              "announcedAt": "2026-12-23T08:30:00-05:00",
-              "publishedAt": "2026-12-23",
-              "checkedAt": "2026-12-24T07:10:08+09:00",
-              "sourceName": "MASEconomics",
-              "sourceUrl": "https://maseconomics.com/us-pce-inflation-november-2026/",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "Okay News",
-                  "url": "https://www.okaynews.com/us-pce-inflation-november-2026-gdp-third-quarter-final/"
-                },
-                {
-                  "name": "Finance in Time",
-                  "url": "https://financeintime.com/story/us-growth-and-inflation-data-december-2026"
-                }
-              ],
-              "category": "경제지표",
-              "market": "US,KR",
-              "relatedThemes": [
-                "물가",
-                "금리",
-                "연준"
-              ],
-              "relatedStocks": [],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "확인 안 됨(발표는 한국 장 마감 후)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "출처불일치",
-              "eventKey": "us-pce-nov-1223",
-              "factKey": "core-pce-34-gdp-43"
-            },
-            {
-              "id": "20261224-us-china-truce-ext",
-              "impactRank": 2,
-              "title": "미·중, 부산 합의(무역 휴전) 6개월 연장: 2027년 7월 10일까지. 베선트·그리어 공동성명",
-              "summary": "12/23 베선트 재무장관이 X에 부산 합의를 2027년 7월 10일까지 6개월 연장한다고 밝힘(기존 기한 2027년 1월 10일). 미국은 대중 기술 제한을 보류하고 중국은 희토류 통제를 완화하는 구조로 관세율 유지. 트럼프·시진핑 G20 회동 약 1주 뒤 발표. 의회를 통과한 AI 칩 수출통제 법안은 서명 대기 중.",
-              "issuer": "미 재무부·무역대표부(USTR)",
-              "region": "foreign",
-              "announcedAt": "2026-12-23",
-              "publishedAt": "2026-12-23",
-              "checkedAt": "2026-12-24T07:10:08+09:00",
-              "sourceName": "CNBC",
-              "sourceUrl": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "NBC News",
-                  "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
-                },
-                {
-                  "name": "AP(Seattle Times 게재)",
-                  "url": "https://www.seattletimes.com/business/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/"
-                },
-                {
-                  "name": "The Hill",
-                  "url": "https://thehill.com/homenews/administration/6300441-us-china-trade-deal-extended/"
-                }
-              ],
-              "category": "정책",
-              "market": "US,KR",
-              "relatedThemes": [
-                "무역",
-                "관세",
-                "희토류",
-                "반도체"
-              ],
-              "relatedStocks": [],
-              "reaction": {
-                "us": "다우 50,000 돌파 마감 기사에서 휴전 연장 함께 거론(CNBC, 12/23). 칩주 상승 보도(Startup Fortune), 등락률 확인 안 됨",
-                "kr": "확인 안 됨(발표는 한국 장 마감 후)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "us-china-truce-1223",
-              "factKey": "busan-ext-20270710"
-            },
-            {
-              "id": "20261224-us-close-1223",
-              "impactRank": 3,
-              "title": "뉴욕증시 반등: 다우 +0.65%(50,106.46) 50,000선 마감, S&P500 +0.82%(7,378.44), 나스닥 +1.1%(25,028.96)",
-              "summary": "12/23 이번 주 마지막 정규 거래일. 전날 급락한 반도체주가 안정을 찾으며 상승(AP). 한 매체는 나스닥 -0.64%로 보도했으나 장중 수치로 보임. 12/24 조기 폐장, 12/25 휴장.",
-              "issuer": "뉴욕증권거래소·나스닥(시세)",
-              "region": "foreign",
-              "announcedAt": "2026-12-23T16:00:00-05:00",
-              "publishedAt": "2026-12-23",
-              "checkedAt": "2026-12-24T07:10:08+09:00",
-              "sourceName": "BNN Bloomberg(AP)",
-              "sourceUrl": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "CNBC",
-                  "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html"
-                },
-                {
-                  "name": "Yahoo Finance",
-                  "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
-                }
-              ],
-              "category": "지수",
-              "market": "US,KR",
-              "relatedThemes": [
-                "연말 랠리"
-              ],
-              "relatedStocks": [],
-              "reaction": {
-                "us": "다우 +0.65%, S&P500 +0.82%, 나스닥 +1.1%(12/23 종가)",
-                "kr": "확인 안 됨(12/24 개장 전)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "us-close-1223",
-              "factKey": "dow-50106"
-            },
-            {
-              "id": "20261224-trump-chip-bill-noncommittal",
-              "impactRank": 4,
-              "title": "트럼프, 의회 통과 AI 칩 수출통제법 서명 여부 \"두고 보자\". 무역전쟁 우려 언급. 중국·일본·EU 반대, 중국 보복 시사",
-              "summary": "12/22 트럼프는 수출통제현대화법(하원 331대0, 상원 만장일치) 서명 여부에 \"검토 중\"이라고 답함. WSJ 인용 보도로 농산물 수출 타격·무역전쟁 우려로 서명을 주저한다고 전해짐. 법안은 Overwatch·Chip Security 등 5개 법안 묶음으로 대중 첨단 AI 칩 수출 승인 권한 제한, 밀수 방지, 의회 감독 강화. 국내 매체는 중국 상무부 반발과 희토류 공급 통제 보복 가능성을 거론.",
-              "issuer": "도널드 트럼프 미국 대통령·미국 의회",
-              "region": "foreign",
-              "announcedAt": "2026-12-22",
-              "publishedAt": "2026-12-23",
-              "checkedAt": "2026-12-24T07:10:08+09:00",
-              "sourceName": "ABC News",
-              "sourceUrl": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "CNBC",
-                  "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
-                },
-                {
-                  "name": "Yahoo Finance",
-                  "url": "https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html"
-                },
-                {
-                  "name": "Roll Call",
-                  "url": "https://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature"
-                },
-                {
-                  "name": "네이트 뉴스",
-                  "url": "https://m.news.nate.com/view/20261223n25005"
-                }
-              ],
-              "category": "정책",
-              "market": "US,KR",
-              "relatedThemes": [
-                "반도체",
-                "수출규제",
-                "희토류"
-              ],
-              "relatedStocks": [
-                "엔비디아",
-                "AMD",
-                "LS에코에너지",
-                "유니온"
-              ],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "희토류 관련주 급등: LS에코에너지 +29.80%, 유니온 +29.87% 상한가(12/23, 매체가 중국 보복 우려로 해석)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "us-chip-bill-sign-1222",
-              "factKey": "trump-well-see"
-            },
-            {
-              "id": "20261224-eu-czech-nuclear",
-              "impactRank": 6,
-              "title": "EU, 체코 두코바니 원전 사업 자금 지원 승인. 국내 원전주 강세 요인으로 거론",
-              "summary": "국내 매체 보도로 EU가 체코 두코바니 원전 사업의 국가 자금 지원을 승인해 불확실성이 해소됐다고 전함. 승인 일자·원문은 확인 안 됨.",
-              "issuer": "유럽연합(EU) 집행위원회",
-              "region": "foreign",
-              "announcedAt": "2026-12-23",
-              "publishedAt": "2026-12-23",
-              "checkedAt": "2026-12-24T07:10:08+09:00",
-              "sourceName": "파이낸셜뉴스",
-              "sourceUrl": "https://www.fnnews.com/news/202612231558336065",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "한국경제TV",
-                  "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230165"
-                }
-              ],
-              "category": "원전",
-              "market": "KR",
-              "relatedThemes": [
-                "원전",
-                "체코"
-              ],
-              "relatedStocks": [
-                "두산에너빌리티",
-                "현대건설"
-              ],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "원전주 강세, 두산에너빌리티·현대건설 급등(12/23, 등락률 확인 안 됨)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "단일출처",
-              "eventKey": "eu-czech-nuclear-1223",
-              "factKey": "dukovany-aid-approved"
-            },
-            {
-              "id": "20261224-amazon-nuclear-ppa",
-              "impactRank": 7,
-              "title": "아마존, 원전 전력 1,872MW 20년 구매·SMR 12기 타당성 평가 자금 지원(국내 매체 보도)",
-              "summary": "뉴스핌 보도: 아마존이 원전 전력 1,872MW를 20년간 구매하고 SMR 12기 건설 타당성 평가에 자금을 지원. 계약 상대방·발표 일자·원문은 확인 안 됨. 중동 긴장으로 유가 상승도 에너지주 심리에 영향(매체 해석).",
-              "issuer": "아마존",
-              "region": "foreign",
-              "announcedAt": "2026-12-23",
-              "publishedAt": "2026-12-23",
-              "checkedAt": "2026-12-24T07:10:08+09:00",
-              "sourceName": "뉴스핌",
-              "sourceUrl": "https://www.newspim.com/news/view/20261223000385",
-              "sourceType": "secondary",
-              "additionalSources": [],
-              "category": "기업",
-              "market": "US,KR",
-              "relatedThemes": [
-                "원전",
-                "SMR",
-                "데이터센터 전력"
-              ],
-              "relatedStocks": [
-                "아마존",
-                "두산에너빌리티"
-              ],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "원전·에너지주 강세(12/23, 등락률 확인 안 됨)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "단일출처",
-              "eventKey": "amazon-nuclear-1223",
-              "factKey": "1872mw-20y-smr12"
-            },
-            {
-              "id": "20261224-anthropic-rebound",
-              "impactRank": 8,
-              "title": "앤트로픽 주가 약 10% 반등, 시총 2조달러 회복. 제프리스 매수·목표가 165달러(Claude Opus 5.6 근거)",
-              "summary": "12/23 앤트로픽은 상장 후 최악의 2거래일(-11.1%) 뒤 반등. 제프리스 브렌트 틸이 최선호주·매수·목표가 165달러 유지, 신모델 Claude Opus 5.6·Sonnet 5.6 성과 근거. 씨티 매수 유지, 댄 아이브스 강세 시나리오 200달러. 주가는 149.71~151.75달러로 보도 시점별 상이.",
-              "issuer": "제프리스·씨티",
-              "region": "foreign",
-              "announcedAt": "2026-12-23",
-              "publishedAt": "2026-12-23",
-              "checkedAt": "2026-12-24T07:10:08+09:00",
-              "sourceName": "Invezz",
-              "sourceUrl": "https://invezz.com/news/2026/12/23/why-anthropic-shares-are-rallying-over-9-on-wednesday/",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "StockAnalysis",
-                  "url": "https://stockanalysis.com/news/anthropic-jumps-10-percent-back-above-2-trillion/"
-                },
-                {
-                  "name": "Investing.com",
-                  "url": "https://www.investing.com/news/stock-market-news/why-is-anthropic-stock-surging-today-93CH-5102590"
-                }
-              ],
-              "category": "기업",
-              "market": "US",
-              "relatedThemes": [
-                "AI"
-              ],
-              "relatedStocks": [
-                "앤트로픽"
-              ],
-              "reaction": {
-                "us": "앤트로픽 +9~10%(12/23 장중·오후 보도, 매체별 상이)",
-                "kr": "확인 안 됨"
-              },
-              "causalityNote": "매체 해석",
-              "status": "출처불일치",
-              "eventKey": "anthropic-1223",
-              "factKey": "jefferies-165-rebound"
-            }
-          ],
-          "domesticNews": [
-            {
-              "id": "20261224-kospi-close-1223",
-              "impactRank": 5,
-              "title": "코스피 +0.97%(5,223.44) 마감, 코스닥 -0.50%(740.53). 외국인 14거래일 만에 순매수(+63억원)",
-              "summary": "12/23 기관 9,567억원 순매수, 개인 9,900억원 순매도. 반도체 대형주는 주춤, 원전·방산·희토류로 순환매(매체 해석). 원·달러 환율 0.4원 내린 1,338.9원. 한 시세 페이지는 코스피 -1.26%로 표기해 다른 보도와 다름.",
-              "issuer": "한국거래소(시세)",
-              "region": "domestic",
-              "announcedAt": "2026-12-23T15:30:00+09:00",
-              "publishedAt": "2026-12-23",
-              "checkedAt": "2026-12-24T07:10:08+09:00",
-              "sourceName": "아시아경제",
-              "sourceUrl": "https://view.asiae.co.kr/article/2026122315415114721",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "파이낸셜뉴스",
-                  "url": "https://www.fnnews.com/news/202612231558336065"
-                },
-                {
-                  "name": "한국경제TV",
-                  "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230165"
-                }
-              ],
-              "category": "지수",
-              "market": "KR",
-              "relatedThemes": [
-                "수급",
-                "원전",
-                "희토류"
-              ],
-              "relatedStocks": [],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "코스피 +0.97%, 코스닥 -0.50%(12/23 종가)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "kr-close-1223",
-              "factKey": "kospi-5223-097"
-            }
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-12-25",
       "displaySlots": [
@@ -547,6 +202,159 @@
               "status": "확인",
               "eventKey": "kr-close-1224",
               "factKey": "kospi-5246-044"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "displaySlots": [
+        "07:00"
+      ],
+      "sessions": [
+        {
+          "slot": "07:00",
+          "asOf": "2026-12-26T07:10:12+09:00",
+          "publishedAt": "2026-12-26T07:10:13+09:00",
+          "foreignNews": [
+            {
+              "id": "20261226-china-chip-act-countermeasures",
+              "impactRank": 1,
+              "title": "중국 상무부 \"서명 시 단호한 대응조치\"…\"세계 공급망에 대혼란\" 경고. 외교부 \"양국 관계 심각히 훼손\"",
+              "summary": "트럼프의 수출통제현대화법 서명 방침 이후 중국 상무부는 법안이 서명되면 반드시 단호한 대응조치를 취하겠다며, 시행 시 글로벌 생산·공급망에 큰 격변과 혼란을 초래하고 책임은 미국에 있다고 밝힘(AP·외신 보도). 궈자쿤 외교부 대변인은 양국 관계를 심각하게 훼손한다고 언급. 구체적 대응 조치는 아직 발표되지 않음. 상무부 성명 일자는 매체별로 명시가 다름.",
+              "issuer": "중국 상무부·외교부",
+              "region": "foreign",
+              "announcedAt": "2026-12-25",
+              "publishedAt": "2026-12-25",
+              "checkedAt": "2026-12-26T07:10:12+09:00",
+              "sourceName": "Washington Examiner",
+              "sourceUrl": "https://www.washingtonexaminer.com/policy/economy/4844675/china-threatens-retaliate-trump-sign-chip-restriction-bill/",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "Bangkok Post",
+                  "url": "https://www.bangkokpost.com/world/3378594/china-vows-to-retaliate-against-us-chip-controls"
+                },
+                {
+                  "name": "CBC",
+                  "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479"
+                },
+                {
+                  "name": "Moneywise",
+                  "url": "https://moneywise.com/news/top-stories/trump-china-ai-chip-bill-export-restrictions-retaliation"
+                }
+              ],
+              "category": "지정학",
+              "market": "US,KR",
+              "relatedThemes": [
+                "반도체",
+                "수출규제",
+                "희토류",
+                "미중 갈등"
+              ],
+              "relatedStocks": [
+                "엔비디아",
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "reaction": {
+                "us": "확인 안 됨(12/25 미국 휴장)",
+                "kr": "휴장"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "china-chip-act-response-1225",
+              "factKey": "resolute-countermeasures-chaos"
+            },
+            {
+              "id": "20261226-trump-chip-act-discretion",
+              "impactRank": 2,
+              "title": "트럼프 \"법안 읽고 서명\"…판매 허용 칩은 대통령 재량 활용 방침. 법 시행 150일 내 칩 제조장비 국가 단위 통제",
+              "summary": "AP(12/24~25 보도): 트럼프는 그날 저녁 법안을 읽고 서명하겠다고 밝혔고, 최고 성능이 아닌 칩 판매는 허용하겠다며 법이 허용한 대통령 재량으로 판매 가능 칩을 정하겠다고 언급. 법안은 상무부가 제정 후 150일 내 미국산 핵심 칩 제조장비에 국가 단위 통제를 부과하고, 동맹국에도 유사 수준 장비 수출통제를 요구하며, 칩 추적 의무를 둠. 행정부 고위 관계자는 무역 휴전 연장과 법안은 무관하다고 언급. 국내 매체는 우려국 밖 기업이 소유·운영하는 시설의 일부 신규 장비 규제 면제 조항으로 삼성전자 시안·SK하이닉스 우시·다롄 공장 예외 가능성을 분석(법안에 기업명 명시는 없음). 서명 완료 보도는 확인 안 됨.",
+              "issuer": "도널드 트럼프 미국 대통령·미국 의회",
+              "region": "foreign",
+              "announcedAt": "2026-12-24",
+              "publishedAt": "2026-12-25",
+              "checkedAt": "2026-12-26T07:10:12+09:00",
+              "sourceName": "AP(NPR 게재)",
+              "sourceUrl": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "Al Jazeera",
+                  "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+                },
+                {
+                  "name": "ABC News",
+                  "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+                },
+                {
+                  "name": "EBN",
+                  "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1735008"
+                }
+              ],
+              "category": "정책",
+              "market": "US,KR",
+              "relatedThemes": [
+                "반도체",
+                "반도체 장비",
+                "수출규제"
+              ],
+              "relatedStocks": [
+                "엔비디아",
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "reaction": {
+                "us": "확인 안 됨(12/25 미국 휴장)",
+                "kr": "휴장"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "us-chip-act-details-1225",
+              "factKey": "tool-controls-150d-discretion"
+            }
+          ],
+          "domesticNews": [
+            {
+              "id": "20261226-krx-yearend-schedule",
+              "impactRank": 3,
+              "title": "국내 증시 12/28(월) 거래 재개, 12/30 폐장·12/31 휴장. 2027년 1월 4일 10시 개장",
+              "summary": "한국거래소는 12/31을 연말 휴장일로 지정해 올해 증권·파생상품시장을 12/30까지 운영. 2027년 1월 4일 정규시장은 10시 개장(종료 15:30 동일), 파생상품시장 09:45 개장. 12/31 미국 증시는 정상 개장. 12/28 재개는 25일 성탄절 휴장 이후 다음 영업일 기준.",
+              "issuer": "한국거래소",
+              "region": "domestic",
+              "announcedAt": "2026-12-17",
+              "publishedAt": "2026-12-17",
+              "checkedAt": "2026-12-26T07:10:12+09:00",
+              "sourceName": "SBS Biz",
+              "sourceUrl": "https://biz.sbs.co.kr/amp/article/20000353397",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "머니투데이방송(MTN)",
+                  "url": "https://news.mtn.co.kr/article/2026121710063167746"
+                },
+                {
+                  "name": "Digital Today",
+                  "url": "https://www.digitaltoday.co.kr/en/view/140655/south-korean-stock-market-to-close-dec-30-reopen-jan-4-at-10-a-m"
+                }
+              ],
+              "category": "일정",
+              "market": "KR",
+              "relatedThemes": [
+                "휴장",
+                "연말"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "휴장(12/25)"
+              },
+              "causalityNote": "공식 확인",
+              "status": "확인",
+              "eventKey": "krx-yearend-2026",
+              "factKey": "close-1230-open-0104"
             }
           ]
         }
