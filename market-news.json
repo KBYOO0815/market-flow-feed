@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T07:10:13+09:00",
+  "updatedAt": "2026-12-28T07:09:55+09:00",
   "navigation": {
     "previous": [
       {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "slot": "07:00",
         "state": "published"
       }
     ],
     "today": [
       {
-        "date": "2026-12-26",
+        "date": "2026-12-28",
         "slot": "07:00",
         "state": "published"
       }
@@ -19,194 +19,6 @@
     "next": []
   },
   "days": [
-    {
-      "date": "2026-12-25",
-      "displaySlots": [
-        "07:00"
-      ],
-      "sessions": [
-        {
-          "slot": "07:00",
-          "asOf": "2026-12-25T07:10:02+09:00",
-          "publishedAt": "2026-12-25T07:10:03+09:00",
-          "foreignNews": [
-            {
-              "id": "20261225-trump-will-sign-chip-act",
-              "impactRank": 1,
-              "title": "트럼프 \"거부권 행사 안 하고 서명하겠다\": AI 칩 수출통제현대화법 서명 의사 표명",
-              "summary": "12/24 트럼프는 NBC 전화 인터뷰에서 법안이 \"많은 문제를 일으킬 수 있다\"면서도 송부되는 대로 곧 서명하겠다고 밝힘. 앞서 \"두고 보자\"며 무역전쟁 우려를 언급했던 입장에서 선회. 법안은 하원 331대0, 상원 만장일치 통과. 서명 시점은 확인 안 됨. 일부 국내 매체(12/24 마감 시황)는 트럼프의 '거부권 행사'를 투자심리 개선 요인으로 적어 미국 보도와 다름.",
-              "issuer": "도널드 트럼프 미국 대통령",
-              "region": "foreign",
-              "announcedAt": "2026-12-24",
-              "publishedAt": "2026-12-24",
-              "checkedAt": "2026-12-25T07:10:02+09:00",
-              "sourceName": "Axios",
-              "sourceUrl": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "PBS NewsHour",
-                  "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
-                },
-                {
-                  "name": "The Hill",
-                  "url": "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/"
-                },
-                {
-                  "name": "Yahoo Finance",
-                  "url": "https://finance.yahoo.com/technology/ai/articles/trump-reportedly-backs-down-veto-203618060.html"
-                },
-                {
-                  "name": "인포스탁데일리(인베스팅닷컴)",
-                  "url": "https://kr.investing.com/news/stock-market-news/article-2218743"
-                }
-              ],
-              "category": "정책",
-              "market": "US,KR",
-              "relatedThemes": [
-                "반도체",
-                "수출규제",
-                "희토류"
-              ],
-              "relatedStocks": [
-                "엔비디아",
-                "AMD"
-              ],
-              "reaction": {
-                "us": "희토류주 반등 보도(Yahoo Finance, 12/24), 등락률 확인 안 됨",
-                "kr": "휴장(12/25)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "us-chip-act-sign-1224",
-              "factKey": "no-veto-will-sign"
-            },
-            {
-              "id": "20261225-us-close-1224",
-              "impactRank": 2,
-              "title": "뉴욕증시 크리스마스이브 단축장 상승: 다우 +0.86%(50,539.15), S&P500 +0.71%(7,430.92), 나스닥 +0.63%(25,187.15)",
-              "summary": "12/24 오후 1시(현지) 조기 폐장. 로이터는 대형 기술주 강세와 미·중 무역 휴전 연장을 상승 요인으로 제시. 주간 기준 S&P500 약 +1.8%, 다우 약 +1.95%, 나스닥 약 +1.2%. 매체 간 소수점 차이 있음. 한 매체는 다우·S&P 사상 최고치 마감으로 보도했으나 확인 안 됨.",
-              "issuer": "뉴욕증권거래소·나스닥(시세)",
-              "region": "foreign",
-              "announcedAt": "2026-12-24T13:00:00-05:00",
-              "publishedAt": "2026-12-24",
-              "checkedAt": "2026-12-25T07:10:02+09:00",
-              "sourceName": "Reuters(MarketScreener 게재)",
-              "sourceUrl": "https://www.marketscreener.com/news/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains-ce7959dbdb8df321",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "The Company Chronicle",
-                  "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
-                },
-                {
-                  "name": "StockTitan",
-                  "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
-                },
-                {
-                  "name": "Business Upturn",
-                  "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-rise-on-christmas-eve-as-dow-crosses-50-500/"
-                }
-              ],
-              "category": "지수",
-              "market": "US,KR",
-              "relatedThemes": [
-                "연말 랠리",
-                "산타 랠리"
-              ],
-              "relatedStocks": [],
-              "reaction": {
-                "us": "다우 +0.86%, S&P500 +0.71%, 나스닥 +0.63%(12/24 종가)",
-                "kr": "휴장(12/25)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "us-close-1224",
-              "factKey": "dow-50539"
-            },
-            {
-              "id": "20261225-holiday-schedule",
-              "impactRank": 4,
-              "title": "휴장 일정: 12/25 미국·한국 증시 휴장, 미국 12/28(월) 거래 재개",
-              "summary": "성탄절로 12/25 뉴욕증시와 한국 증시 모두 휴장. 뉴욕증시는 12/28(월) 재개(로이터 보도). 한국 증시 재개일은 이번 검색으로 확인 안 됨.",
-              "issuer": "뉴욕증권거래소·한국거래소",
-              "region": "foreign",
-              "announcedAt": "2026-12-24",
-              "publishedAt": "2026-12-24",
-              "checkedAt": "2026-12-25T07:10:02+09:00",
-              "sourceName": "Reuters(MarketScreener 게재)",
-              "sourceUrl": "https://www.marketscreener.com/news/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains-ce7959dbdb8df321",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "서울신문",
-                  "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/24/20261224500212"
-                }
-              ],
-              "category": "일정",
-              "market": "US,KR",
-              "relatedThemes": [
-                "휴장"
-              ],
-              "relatedStocks": [],
-              "reaction": {
-                "us": "휴장(12/25)",
-                "kr": "휴장(12/25)"
-              },
-              "causalityNote": "공식 확인",
-              "status": "확인",
-              "eventKey": "holiday-1225",
-              "factKey": "us-reopen-1228"
-            }
-          ],
-          "domesticNews": [
-            {
-              "id": "20261225-kospi-close-1224",
-              "impactRank": 3,
-              "title": "코스피 +0.44%(5,246.43) 이틀째 상승 마감, 코스닥 -0.45%(737.23). 외국인 4,067억원 순매도",
-              "summary": "12/24 성탄 연휴 전 거래일. 장 초반 5,297.60까지 오른 뒤 상승폭 축소(저점 5,230.48). 기관 1조5,442억원 순매수, 개인 1조1,824억원·외국인 4,067억원 순매도. 국내 매체는 미·중 무역 휴전 연장과 미 기술주 반등을 상승 배경으로 제시.",
-              "issuer": "한국거래소(시세)",
-              "region": "domestic",
-              "announcedAt": "2026-12-24T15:30:00+09:00",
-              "publishedAt": "2026-12-24",
-              "checkedAt": "2026-12-25T07:10:02+09:00",
-              "sourceName": "서울신문",
-              "sourceUrl": "https://www.seoul.co.kr/news/economy/securities/2026/12/24/20261224500212",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "아시아경제",
-                  "url": "https://view.asiae.co.kr/article/2026122415394430666"
-                },
-                {
-                  "name": "시사저널e",
-                  "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=426024"
-                },
-                {
-                  "name": "인포스탁데일리(인베스팅닷컴)",
-                  "url": "https://kr.investing.com/news/stock-market-news/article-2218743"
-                }
-              ],
-              "category": "지수",
-              "market": "KR",
-              "relatedThemes": [
-                "수급",
-                "무역"
-              ],
-              "relatedStocks": [],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "코스피 +0.44%, 코스닥 -0.45%(12/24 종가)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "kr-close-1224",
-              "factKey": "kospi-5246-044"
-            }
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-12-26",
       "displaySlots": [
@@ -355,6 +167,159 @@
               "status": "확인",
               "eventKey": "krx-yearend-2026",
               "factKey": "close-1230-open-0104"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "displaySlots": [
+        "07:00"
+      ],
+      "sessions": [
+        {
+          "slot": "07:00",
+          "asOf": "2026-12-28T07:09:54+09:00",
+          "publishedAt": "2026-12-28T07:09:55+09:00",
+          "foreignNews": [
+            {
+              "id": "20261228-chip-act-deadline",
+              "impactRank": 1,
+              "title": "미 칩 수출통제현대화법(S.6088) 아직 미서명: 서명·거부 결정 시한 1월 1일(일부 1월 2일) 보도. 트럼프 \"세부 내용은 대통령 몫\"",
+              "summary": "최신 보도 기준 서명 확인 안 됨. 다수 매체는 12/21 송부 기준 일요일 제외 10일로 결정 시한을 1월 1일로, 일부는 12/22 송부 기준 1월 2일로 계산. 1월 3일 현 의회 종료 전 미처리 시 폐기되며 '포켓 거부권' 가능 여부는 상원 형식적 회기 때문에 다툼이 있음. 트럼프는 12/24 서명 의사를 밝히며 \"상당 부분 세부 사항은 대통령에게 달렸다\"고 언급(The Hill). 반면 WSJ·폴리티코 인터뷰에서는 거부 쪽으로 기울었다는 보도도 있어 입장 보도가 엇갈림. 중국 외교부는 \"경제·무역 협의\"를 촉구.",
+              "issuer": "미국 의회·도널드 트럼프 미국 대통령",
+              "region": "foreign",
+              "announcedAt": "2026-12-25",
+              "publishedAt": "2026-12-27",
+              "checkedAt": "2026-12-28T07:09:54+09:00",
+              "sourceName": "The Hill",
+              "sourceUrl": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "StockAnalysis",
+                  "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"
+                },
+                {
+                  "name": "FinanceFeeds",
+                  "url": "https://financefeeds.com/trump-nvidia-chip-bill-sign-veto-january-1-deadline/"
+                },
+                {
+                  "name": "Tech Times",
+                  "url": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm"
+                }
+              ],
+              "category": "정책",
+              "market": "US,KR",
+              "relatedThemes": [
+                "반도체",
+                "수출규제",
+                "미중 갈등"
+              ],
+              "relatedStocks": [
+                "엔비디아",
+                "AMD",
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "reaction": {
+                "us": "확인 안 됨(주말)",
+                "kr": "확인 안 됨(주말)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "출처불일치",
+              "eventKey": "chip-act-deadline-0101",
+              "factKey": "unsigned-deadline-jan1"
+            },
+            {
+              "id": "20261228-us-week-fed-minutes",
+              "impactRank": 2,
+              "title": "미 증시 올해 마지막 주: 12/30 FOMC 의사록(한국 12/31 04:00), 12/31 주간 실업수당, 1/1 휴장. 1월 인상 확률 85% 반영",
+              "summary": "12/28~31 정상 거래, 1/1 신정 휴장. 12월 FOMC(12/8~9, 만장일치 12대0으로 4.00~4.25% 인상) 의사록은 12/30 오후 2시(미 동부) 공개. 12/24 기준 선물시장의 1월 인상 확률 85%(Kalkine). 주간 실업수당 청구건수는 12/31 발표. S&P500은 12/24 7,430.93 마감으로 2주 연속 상승. 연휴로 거래량 감소 예상(로이터).",
+              "issuer": "연준(FOMC)·뉴욕증권거래소",
+              "region": "foreign",
+              "announcedAt": "2026-12-24",
+              "publishedAt": "2026-12-27",
+              "checkedAt": "2026-12-28T07:09:54+09:00",
+              "sourceName": "Kitco(Reuters)",
+              "sourceUrl": "https://www.kitco.com/news/off-the-wire/2026-12-24/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "Kalkine",
+                  "url": "https://kalkine.com/news/general-news/how-will-markets-read-the-fed-minutes-on-december-30-with-january-hike-odds-near-85"
+                },
+                {
+                  "name": "GSM Global News",
+                  "url": "https://gsmglobalnews.com/article/d20261227-sub15513-fedminutes1.html"
+                },
+                {
+                  "name": "Premarket Daily",
+                  "url": "https://premarketdaily.com/2026/12/27/week-ahead-fed-minutes-test-sp-500-at-7430-as-chip-bill-awaits-trump/"
+                }
+              ],
+              "category": "일정",
+              "market": "US,KR",
+              "relatedThemes": [
+                "금리",
+                "연준"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "확인 안 됨(발표 전)",
+                "kr": "확인 안 됨(발표 전)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "us-week-1228",
+              "factKey": "fomc-minutes-1230"
+            }
+          ],
+          "domesticNews": [
+            {
+              "id": "20261228-kr-yearend-week",
+              "impactRank": 3,
+              "title": "국내 증시 올해 3거래일: 12/28 대주주 양도세 기준 사실상 마지막 매도일, 12/29 배당락, 12/30 폐장·11월 산업생산",
+              "summary": "12/31 연말 휴장, 1/4 10시 개장. 대주주 과세 기준은 종목당 50억원 유지로 개인 회피성 매도 가능성 거론. 12/31 배당기준일 종목은 12/28까지 매수해야 배당 대상. 1/1 12월 수출입, 12/31 중국 12월 PMI 발표 예정. 지난주 외국인 코스피 1조9,781억원 순매도(더페어). 배당락일을 12/29로 적은 기사와 매수 기한 12/28 설명이 함께 있음.",
+              "issuer": "한국거래소·통계청·산업통상부",
+              "region": "domestic",
+              "announcedAt": "2026-12-26",
+              "publishedAt": "2026-12-27",
+              "checkedAt": "2026-12-28T07:09:54+09:00",
+              "sourceName": "아시아경제",
+              "sourceUrl": "https://view.asiae.co.kr/article/2026122716262428093",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "디지털투데이",
+                  "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725502"
+                },
+                {
+                  "name": "서울파이낸스",
+                  "url": "https://www.seoulfn.com/news/articleView.html?idxno=646915"
+                },
+                {
+                  "name": "더페어",
+                  "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98963"
+                }
+              ],
+              "category": "일정",
+              "market": "KR",
+              "relatedThemes": [
+                "배당락",
+                "양도세",
+                "연말 수급"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "확인 안 됨(12/28 개장 전)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "kr-yearend-week-1228",
+              "factKey": "majorholder-1228-exdiv-1229"
             }
           ]
         }
