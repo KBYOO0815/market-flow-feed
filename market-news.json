@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T07:09:55+09:00",
+  "updatedAt": "2026-12-29T07:10:09+09:00",
   "navigation": {
     "previous": [
       {
-        "date": "2026-12-26",
+        "date": "2026-12-28",
         "slot": "07:00",
         "state": "published"
       }
     ],
     "today": [
       {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "slot": "07:00",
         "state": "published"
       }
@@ -19,159 +19,6 @@
     "next": []
   },
   "days": [
-    {
-      "date": "2026-12-26",
-      "displaySlots": [
-        "07:00"
-      ],
-      "sessions": [
-        {
-          "slot": "07:00",
-          "asOf": "2026-12-26T07:10:12+09:00",
-          "publishedAt": "2026-12-26T07:10:13+09:00",
-          "foreignNews": [
-            {
-              "id": "20261226-china-chip-act-countermeasures",
-              "impactRank": 1,
-              "title": "중국 상무부 \"서명 시 단호한 대응조치\"…\"세계 공급망에 대혼란\" 경고. 외교부 \"양국 관계 심각히 훼손\"",
-              "summary": "트럼프의 수출통제현대화법 서명 방침 이후 중국 상무부는 법안이 서명되면 반드시 단호한 대응조치를 취하겠다며, 시행 시 글로벌 생산·공급망에 큰 격변과 혼란을 초래하고 책임은 미국에 있다고 밝힘(AP·외신 보도). 궈자쿤 외교부 대변인은 양국 관계를 심각하게 훼손한다고 언급. 구체적 대응 조치는 아직 발표되지 않음. 상무부 성명 일자는 매체별로 명시가 다름.",
-              "issuer": "중국 상무부·외교부",
-              "region": "foreign",
-              "announcedAt": "2026-12-25",
-              "publishedAt": "2026-12-25",
-              "checkedAt": "2026-12-26T07:10:12+09:00",
-              "sourceName": "Washington Examiner",
-              "sourceUrl": "https://www.washingtonexaminer.com/policy/economy/4844675/china-threatens-retaliate-trump-sign-chip-restriction-bill/",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "Bangkok Post",
-                  "url": "https://www.bangkokpost.com/world/3378594/china-vows-to-retaliate-against-us-chip-controls"
-                },
-                {
-                  "name": "CBC",
-                  "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479"
-                },
-                {
-                  "name": "Moneywise",
-                  "url": "https://moneywise.com/news/top-stories/trump-china-ai-chip-bill-export-restrictions-retaliation"
-                }
-              ],
-              "category": "지정학",
-              "market": "US,KR",
-              "relatedThemes": [
-                "반도체",
-                "수출규제",
-                "희토류",
-                "미중 갈등"
-              ],
-              "relatedStocks": [
-                "엔비디아",
-                "삼성전자",
-                "SK하이닉스"
-              ],
-              "reaction": {
-                "us": "확인 안 됨(12/25 미국 휴장)",
-                "kr": "휴장"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "china-chip-act-response-1225",
-              "factKey": "resolute-countermeasures-chaos"
-            },
-            {
-              "id": "20261226-trump-chip-act-discretion",
-              "impactRank": 2,
-              "title": "트럼프 \"법안 읽고 서명\"…판매 허용 칩은 대통령 재량 활용 방침. 법 시행 150일 내 칩 제조장비 국가 단위 통제",
-              "summary": "AP(12/24~25 보도): 트럼프는 그날 저녁 법안을 읽고 서명하겠다고 밝혔고, 최고 성능이 아닌 칩 판매는 허용하겠다며 법이 허용한 대통령 재량으로 판매 가능 칩을 정하겠다고 언급. 법안은 상무부가 제정 후 150일 내 미국산 핵심 칩 제조장비에 국가 단위 통제를 부과하고, 동맹국에도 유사 수준 장비 수출통제를 요구하며, 칩 추적 의무를 둠. 행정부 고위 관계자는 무역 휴전 연장과 법안은 무관하다고 언급. 국내 매체는 우려국 밖 기업이 소유·운영하는 시설의 일부 신규 장비 규제 면제 조항으로 삼성전자 시안·SK하이닉스 우시·다롄 공장 예외 가능성을 분석(법안에 기업명 명시는 없음). 서명 완료 보도는 확인 안 됨.",
-              "issuer": "도널드 트럼프 미국 대통령·미국 의회",
-              "region": "foreign",
-              "announcedAt": "2026-12-24",
-              "publishedAt": "2026-12-25",
-              "checkedAt": "2026-12-26T07:10:12+09:00",
-              "sourceName": "AP(NPR 게재)",
-              "sourceUrl": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "Al Jazeera",
-                  "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
-                },
-                {
-                  "name": "ABC News",
-                  "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
-                },
-                {
-                  "name": "EBN",
-                  "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1735008"
-                }
-              ],
-              "category": "정책",
-              "market": "US,KR",
-              "relatedThemes": [
-                "반도체",
-                "반도체 장비",
-                "수출규제"
-              ],
-              "relatedStocks": [
-                "엔비디아",
-                "삼성전자",
-                "SK하이닉스"
-              ],
-              "reaction": {
-                "us": "확인 안 됨(12/25 미국 휴장)",
-                "kr": "휴장"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "us-chip-act-details-1225",
-              "factKey": "tool-controls-150d-discretion"
-            }
-          ],
-          "domesticNews": [
-            {
-              "id": "20261226-krx-yearend-schedule",
-              "impactRank": 3,
-              "title": "국내 증시 12/28(월) 거래 재개, 12/30 폐장·12/31 휴장. 2027년 1월 4일 10시 개장",
-              "summary": "한국거래소는 12/31을 연말 휴장일로 지정해 올해 증권·파생상품시장을 12/30까지 운영. 2027년 1월 4일 정규시장은 10시 개장(종료 15:30 동일), 파생상품시장 09:45 개장. 12/31 미국 증시는 정상 개장. 12/28 재개는 25일 성탄절 휴장 이후 다음 영업일 기준.",
-              "issuer": "한국거래소",
-              "region": "domestic",
-              "announcedAt": "2026-12-17",
-              "publishedAt": "2026-12-17",
-              "checkedAt": "2026-12-26T07:10:12+09:00",
-              "sourceName": "SBS Biz",
-              "sourceUrl": "https://biz.sbs.co.kr/amp/article/20000353397",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "머니투데이방송(MTN)",
-                  "url": "https://news.mtn.co.kr/article/2026121710063167746"
-                },
-                {
-                  "name": "Digital Today",
-                  "url": "https://www.digitaltoday.co.kr/en/view/140655/south-korean-stock-market-to-close-dec-30-reopen-jan-4-at-10-a-m"
-                }
-              ],
-              "category": "일정",
-              "market": "KR",
-              "relatedThemes": [
-                "휴장",
-                "연말"
-              ],
-              "relatedStocks": [],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "휴장(12/25)"
-              },
-              "causalityNote": "공식 확인",
-              "status": "확인",
-              "eventKey": "krx-yearend-2026",
-              "factKey": "close-1230-open-0104"
-            }
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-12-28",
       "displaySlots": [
@@ -320,6 +167,237 @@
               "status": "확인",
               "eventKey": "kr-yearend-week-1228",
               "factKey": "majorholder-1228-exdiv-1229"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "displaySlots": [
+        "07:00"
+      ],
+      "sessions": [
+        {
+          "slot": "07:00",
+          "asOf": "2026-12-29T07:10:08+09:00",
+          "publishedAt": "2026-12-29T07:10:09+09:00",
+          "foreignNews": [
+            {
+              "id": "20261229-chip-act-law-unsigned",
+              "impactRank": 1,
+              "title": "트럼프 \"칩 수출통제법 서명 안 하지만 거부권도 안 써\"…서명 없이 법률 발효 예정(1월 1일 또는 2일)",
+              "summary": "12/27 트럼프는 트루스소셜에 수출통제현대화법이 \"불필요하고 대중 관계에 심각한 피해\"를 준다며 서명하지 않되 법안이 진행되도록 두겠다고 밝힘. 12/24 \"서명하겠다\"에서 번복. 거부권을 행사하지 않아 법률이 됨. 발효일은 1월 1일(CBC)과 1월 2일(NYT 인용 Gizmodo)로 보도가 다름. 법은 수출 칩 위치확인 기술 의무, 최첨단 AI 칩의 중국 등 수출 금지 내용. 국내 매체는 이를 코스피 반도체주 하락 요인으로 해석.",
+              "issuer": "도널드 트럼프 미국 대통령",
+              "region": "foreign",
+              "announcedAt": "2026-12-27",
+              "publishedAt": "2026-12-27",
+              "checkedAt": "2026-12-29T07:10:08+09:00",
+              "sourceName": "Axios",
+              "sourceUrl": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "NBC News",
+                  "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+                },
+                {
+                  "name": "CBC",
+                  "url": "https://www.cbc.ca/news/world/trump-export-control-bill-signature-9.7475394"
+                },
+                {
+                  "name": "Gizmodo",
+                  "url": "https://gizmodo.com/in-u-turn-trump-says-he-will-not-sign-chip-export-control-bill-2000856846"
+                },
+                {
+                  "name": "한국경제",
+                  "url": "https://www.hankyung.com/article/2026122860626"
+                }
+              ],
+              "category": "정책",
+              "market": "US,KR",
+              "relatedThemes": [
+                "반도체",
+                "수출규제",
+                "희토류",
+                "미중 갈등"
+              ],
+              "relatedStocks": [
+                "엔비디아",
+                "마이크론",
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "reaction": {
+                "us": "엔비디아 약 -2~3%(장중, 보도 시점별 상이), 핵심광물주 상승(CRML 약 +15%) (12/28, TheStreet 등)",
+                "kr": "삼성전자 -2.72%(178,700원), SK하이닉스 -3.74%(1,134,000원) (12/28 종가, 매체가 수출통제 우려로 해석)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "출처불일치",
+              "eventKey": "chip-act-unsigned-law-1227",
+              "factKey": "no-sign-no-veto"
+            },
+            {
+              "id": "20261229-us-strike-cuba",
+              "impactRank": 2,
+              "title": "미국, 쿠바 \"정밀 타격\": 아바나 군사시설·해군 조선소에 정밀유도폭탄 32발. 쿠바 대미 단교 선언",
+              "summary": "12/28 트럼프는 쿠바의 드론·미사일 프로그램을 겨냥한 정밀 타격을 발표, 아바나항 군사시설·해군 조선소 파괴. 트럼프는 1단계가 끝이 아니며 \"끝까지 갈 수도 있다\"고 언급한 반면, CBS는 관계자 인용으로 제한적 작전이며 추가 공습 계획은 없다고 보도. 쿠바 외무장관은 미국과 외교관계 단절을 밝힘. 쿠바 미사일 프로그램 존재 여부는 확인 안 됨.",
+              "issuer": "미국 정부(백악관)",
+              "region": "foreign",
+              "announcedAt": "2026-12-28",
+              "publishedAt": "2026-12-28",
+              "checkedAt": "2026-12-29T07:10:08+09:00",
+              "sourceName": "CNBC",
+              "sourceUrl": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "NBC News",
+                  "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+                },
+                {
+                  "name": "ABC News",
+                  "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+                },
+                {
+                  "name": "Fox News",
+                  "url": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba"
+                }
+              ],
+              "category": "지정학",
+              "market": "US,KR",
+              "relatedThemes": [
+                "지정학",
+                "방산"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "뉴욕증시 하락 요인으로 거론(Yahoo Finance, 12/28)",
+                "kr": "발표는 한국 장 마감 후. 한 국내 매체는 원·달러 환율 1,340원 돌파 보도(단일출처)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "us-cuba-strike-1228",
+              "factKey": "32-bombs-havana"
+            },
+            {
+              "id": "20261229-us-close-1228",
+              "impactRank": 3,
+              "title": "뉴욕증시 소폭 하락: 다우 -0.11%, S&P500 -0.16%, 나스닥 -0.38%(Investing.com). 쿠바 공습·칩 규제 부담",
+              "summary": "12/28 올해 마지막 주 첫 거래일. 소비재·기술·유틸리티 업종 약세. Yahoo Finance 제목·도입부는 다우 -0.3%, S&P500 -0.5%, 나스닥 -0.8%로 적었으나 본문은 0.1~0.4%로 기사 내 수치가 다름. 지수 종가 수준은 확인 안 됨. 비트코인 하락으로 코인베이스·스트래티지·로빈후드 약세.",
+              "issuer": "뉴욕증권거래소·나스닥(시세)",
+              "region": "foreign",
+              "announcedAt": "2026-12-28T16:00:00-05:00",
+              "publishedAt": "2026-12-28",
+              "checkedAt": "2026-12-29T07:10:08+09:00",
+              "sourceName": "Investing.com",
+              "sourceUrl": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-011-5105189",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "Futubull",
+                  "url": "https://news.futunn.com/en/flash/1008413365/the-three-major-us-stock-indexes-closed-lower-collectively-with"
+                },
+                {
+                  "name": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+                }
+              ],
+              "category": "지수",
+              "market": "US,KR",
+              "relatedThemes": [
+                "지정학",
+                "반도체"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "다우 -0.11%, S&P500 -0.16%, 나스닥 -0.38%(12/28 종가, 매체별 상이)",
+                "kr": "확인 안 됨(12/29 개장 전)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "출처불일치",
+              "eventKey": "us-close-1228",
+              "factKey": "dow-011-ndx-038"
+            },
+            {
+              "id": "20261229-smci-authorized-shares",
+              "impactRank": 5,
+              "title": "슈퍼마이크로(SMCI) 약 -5.7%: 수권주식 확대 주주승인 추진에 희석 우려",
+              "summary": "12/28 슈퍼마이크로가 수권주식 수 증가를 위한 주주 승인을 요청하면서 지분 희석 우려로 하락(TheStreet 보도). 원 공시는 확인 안 됨.",
+              "issuer": "슈퍼마이크로컴퓨터",
+              "region": "foreign",
+              "announcedAt": "2026-12-28",
+              "publishedAt": "2026-12-28",
+              "checkedAt": "2026-12-29T07:10:08+09:00",
+              "sourceName": "TheStreet Pro",
+              "sourceUrl": "https://pro.thestreet.com/stock-market-today/2026-12-28",
+              "sourceType": "secondary",
+              "additionalSources": [],
+              "category": "기업",
+              "market": "US",
+              "relatedThemes": [
+                "AI 서버"
+              ],
+              "relatedStocks": [
+                "슈퍼마이크로"
+              ],
+              "reaction": {
+                "us": "SMCI 약 -5.7%(12/28, 장중 보도)",
+                "kr": "확인 안 됨"
+              },
+              "causalityNote": "매체 해석",
+              "status": "단일출처",
+              "eventKey": "smci-1228",
+              "factKey": "authorized-shares-dilution"
+            }
+          ],
+          "domesticNews": [
+            {
+              "id": "20261229-kospi-close-1228",
+              "impactRank": 4,
+              "title": "코스피 -2.05%(5,139.09), 5,200선 내줌. 개인 2조1,699억원 순매도(양도세 회피 마지막 매도일). 코스닥 +0.06%(737.70)",
+              "summary": "12/28 대주주 양도세 회피 마지막 매도일이자 배당 마지막 매수일. 개인 매도가 삼성전자·SK하이닉스에 집중, 기관·외국인은 순매수. 국내 매체는 미 반도체 수출통제법 발효 가능성, 직전 급등 부담, 4분기 실적 우려를 원인으로 해석. 12/29 배당락, 12/30 올해 마지막 거래일.",
+              "issuer": "한국거래소(시세)",
+              "region": "domestic",
+              "announcedAt": "2026-12-28T15:30:00+09:00",
+              "publishedAt": "2026-12-28",
+              "checkedAt": "2026-12-29T07:10:08+09:00",
+              "sourceName": "디지털타임스",
+              "sourceUrl": "https://www.dt.co.kr/article/12102748",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "한국경제",
+                  "url": "https://www.hankyung.com/article/2026122860626"
+                },
+                {
+                  "name": "MBC",
+                  "url": "https://imnews.imbc.com/news/2026/econo/article/10003637_36932.html"
+                },
+                {
+                  "name": "뉴데일리",
+                  "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/28/2026122850283.html"
+                }
+              ],
+              "category": "지수",
+              "market": "KR",
+              "relatedThemes": [
+                "반도체",
+                "연말 수급",
+                "양도세"
+              ],
+              "relatedStocks": [
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "코스피 -2.05%, 코스닥 +0.06%(12/28 종가)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "kr-close-1228",
+              "factKey": "kospi-5139-205"
             }
           ]
         }
