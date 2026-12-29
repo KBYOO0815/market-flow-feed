@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T07:10:09+09:00",
+  "updatedAt": "2026-12-30T07:10:00+09:00",
   "navigation": {
     "previous": [
       {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "slot": "07:00",
         "state": "published"
       }
     ],
     "today": [
       {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "slot": "07:00",
         "state": "published"
       }
@@ -19,159 +19,6 @@
     "next": []
   },
   "days": [
-    {
-      "date": "2026-12-28",
-      "displaySlots": [
-        "07:00"
-      ],
-      "sessions": [
-        {
-          "slot": "07:00",
-          "asOf": "2026-12-28T07:09:54+09:00",
-          "publishedAt": "2026-12-28T07:09:55+09:00",
-          "foreignNews": [
-            {
-              "id": "20261228-chip-act-deadline",
-              "impactRank": 1,
-              "title": "미 칩 수출통제현대화법(S.6088) 아직 미서명: 서명·거부 결정 시한 1월 1일(일부 1월 2일) 보도. 트럼프 \"세부 내용은 대통령 몫\"",
-              "summary": "최신 보도 기준 서명 확인 안 됨. 다수 매체는 12/21 송부 기준 일요일 제외 10일로 결정 시한을 1월 1일로, 일부는 12/22 송부 기준 1월 2일로 계산. 1월 3일 현 의회 종료 전 미처리 시 폐기되며 '포켓 거부권' 가능 여부는 상원 형식적 회기 때문에 다툼이 있음. 트럼프는 12/24 서명 의사를 밝히며 \"상당 부분 세부 사항은 대통령에게 달렸다\"고 언급(The Hill). 반면 WSJ·폴리티코 인터뷰에서는 거부 쪽으로 기울었다는 보도도 있어 입장 보도가 엇갈림. 중국 외교부는 \"경제·무역 협의\"를 촉구.",
-              "issuer": "미국 의회·도널드 트럼프 미국 대통령",
-              "region": "foreign",
-              "announcedAt": "2026-12-25",
-              "publishedAt": "2026-12-27",
-              "checkedAt": "2026-12-28T07:09:54+09:00",
-              "sourceName": "The Hill",
-              "sourceUrl": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "StockAnalysis",
-                  "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"
-                },
-                {
-                  "name": "FinanceFeeds",
-                  "url": "https://financefeeds.com/trump-nvidia-chip-bill-sign-veto-january-1-deadline/"
-                },
-                {
-                  "name": "Tech Times",
-                  "url": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm"
-                }
-              ],
-              "category": "정책",
-              "market": "US,KR",
-              "relatedThemes": [
-                "반도체",
-                "수출규제",
-                "미중 갈등"
-              ],
-              "relatedStocks": [
-                "엔비디아",
-                "AMD",
-                "삼성전자",
-                "SK하이닉스"
-              ],
-              "reaction": {
-                "us": "확인 안 됨(주말)",
-                "kr": "확인 안 됨(주말)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "출처불일치",
-              "eventKey": "chip-act-deadline-0101",
-              "factKey": "unsigned-deadline-jan1"
-            },
-            {
-              "id": "20261228-us-week-fed-minutes",
-              "impactRank": 2,
-              "title": "미 증시 올해 마지막 주: 12/30 FOMC 의사록(한국 12/31 04:00), 12/31 주간 실업수당, 1/1 휴장. 1월 인상 확률 85% 반영",
-              "summary": "12/28~31 정상 거래, 1/1 신정 휴장. 12월 FOMC(12/8~9, 만장일치 12대0으로 4.00~4.25% 인상) 의사록은 12/30 오후 2시(미 동부) 공개. 12/24 기준 선물시장의 1월 인상 확률 85%(Kalkine). 주간 실업수당 청구건수는 12/31 발표. S&P500은 12/24 7,430.93 마감으로 2주 연속 상승. 연휴로 거래량 감소 예상(로이터).",
-              "issuer": "연준(FOMC)·뉴욕증권거래소",
-              "region": "foreign",
-              "announcedAt": "2026-12-24",
-              "publishedAt": "2026-12-27",
-              "checkedAt": "2026-12-28T07:09:54+09:00",
-              "sourceName": "Kitco(Reuters)",
-              "sourceUrl": "https://www.kitco.com/news/off-the-wire/2026-12-24/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "Kalkine",
-                  "url": "https://kalkine.com/news/general-news/how-will-markets-read-the-fed-minutes-on-december-30-with-january-hike-odds-near-85"
-                },
-                {
-                  "name": "GSM Global News",
-                  "url": "https://gsmglobalnews.com/article/d20261227-sub15513-fedminutes1.html"
-                },
-                {
-                  "name": "Premarket Daily",
-                  "url": "https://premarketdaily.com/2026/12/27/week-ahead-fed-minutes-test-sp-500-at-7430-as-chip-bill-awaits-trump/"
-                }
-              ],
-              "category": "일정",
-              "market": "US,KR",
-              "relatedThemes": [
-                "금리",
-                "연준"
-              ],
-              "relatedStocks": [],
-              "reaction": {
-                "us": "확인 안 됨(발표 전)",
-                "kr": "확인 안 됨(발표 전)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "us-week-1228",
-              "factKey": "fomc-minutes-1230"
-            }
-          ],
-          "domesticNews": [
-            {
-              "id": "20261228-kr-yearend-week",
-              "impactRank": 3,
-              "title": "국내 증시 올해 3거래일: 12/28 대주주 양도세 기준 사실상 마지막 매도일, 12/29 배당락, 12/30 폐장·11월 산업생산",
-              "summary": "12/31 연말 휴장, 1/4 10시 개장. 대주주 과세 기준은 종목당 50억원 유지로 개인 회피성 매도 가능성 거론. 12/31 배당기준일 종목은 12/28까지 매수해야 배당 대상. 1/1 12월 수출입, 12/31 중국 12월 PMI 발표 예정. 지난주 외국인 코스피 1조9,781억원 순매도(더페어). 배당락일을 12/29로 적은 기사와 매수 기한 12/28 설명이 함께 있음.",
-              "issuer": "한국거래소·통계청·산업통상부",
-              "region": "domestic",
-              "announcedAt": "2026-12-26",
-              "publishedAt": "2026-12-27",
-              "checkedAt": "2026-12-28T07:09:54+09:00",
-              "sourceName": "아시아경제",
-              "sourceUrl": "https://view.asiae.co.kr/article/2026122716262428093",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "디지털투데이",
-                  "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725502"
-                },
-                {
-                  "name": "서울파이낸스",
-                  "url": "https://www.seoulfn.com/news/articleView.html?idxno=646915"
-                },
-                {
-                  "name": "더페어",
-                  "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98963"
-                }
-              ],
-              "category": "일정",
-              "market": "KR",
-              "relatedThemes": [
-                "배당락",
-                "양도세",
-                "연말 수급"
-              ],
-              "relatedStocks": [],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "확인 안 됨(12/28 개장 전)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "kr-yearend-week-1228",
-              "factKey": "majorholder-1228-exdiv-1229"
-            }
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-12-29",
       "displaySlots": [
@@ -398,6 +245,240 @@
               "status": "확인",
               "eventKey": "kr-close-1228",
               "factKey": "kospi-5139-205"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "displaySlots": [
+        "07:00"
+      ],
+      "sessions": [
+        {
+          "slot": "07:00",
+          "asOf": "2026-12-30T07:10:00+09:00",
+          "publishedAt": "2026-12-30T07:10:00+09:00",
+          "foreignNews": [
+            {
+              "id": "20261230-us-close-1229",
+              "impactRank": 1,
+              "title": "뉴욕증시 이틀째 하락: S&P500 -0.3%(7,393.40), 나스닥 -0.6%(24,936.33), 다우 -0.1%(50,455.94)",
+              "summary": "12/29 고평가 대형 기술주 약세, 알파벳 -1.6%, 넷플릭스 -2.4%(AP). S&P500 종목 약 58% 하락. 국채금리 상승, 유가 하락. 러셀2000 -0.2%(2,686.33, Investrade는 2,683으로 표기). 연간 기준 S&P500 약 +8%, 다우 약 +5%(AP).",
+              "issuer": "뉴욕증권거래소·나스닥(시세)",
+              "region": "foreign",
+              "announcedAt": "2026-12-29T16:00:00-05:00",
+              "publishedAt": "2026-12-29",
+              "checkedAt": "2026-12-30T07:10:00+09:00",
+              "sourceName": "AP(WTOP 게재)",
+              "sourceUrl": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-29-2026/",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "Seattle Times",
+                  "url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-tuesday-12-29-2026/"
+                },
+                {
+                  "name": "StockTitan",
+                  "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+                },
+                {
+                  "name": "Investrade",
+                  "url": "https://investrade.com/market-review-december-29-2026/"
+                }
+              ],
+              "category": "지수",
+              "market": "US,KR",
+              "relatedThemes": [
+                "빅테크",
+                "금리"
+              ],
+              "relatedStocks": [
+                "알파벳",
+                "넷플릭스"
+              ],
+              "reaction": {
+                "us": "S&P500 -0.3%, 나스닥 -0.6%, 다우 -0.1%(12/29 종가)",
+                "kr": "확인 안 됨(12/30 개장 전)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "us-close-1229",
+              "factKey": "sp500-7393"
+            },
+            {
+              "id": "20261230-cuba-strike-aftermath",
+              "impactRank": 3,
+              "title": "쿠바 공습 후속: 러·중·브라질·멕시코 규탄, 트럼프 \"끝나지 않았다\". 유가 일시 급등 후 하락, 증시 반응 제한적",
+              "summary": "아바나 군사시설 공습으로 1명 부상 보도. 러시아·중국·브라질·멕시코가 규탄. 트럼프는 쿠바와 \"끝나지 않았다\"며 요구 불수용 시 추가 공격 가능성 시사. 미 연방항공청(FAA)은 12/28 오후 2시(미 동부)까지 쿠바 영공의 미 상업항공편 운항 금지. 유가는 일시 급등 후 하락해 브렌트 12/28 정산 90.15달러(-0.7%), WTI 79.89달러(-1.3%)(로이터); Investrade는 브렌트 89.37달러로 다르게 표기. 쿠바는 3월 이후 원유 수입 없음(Kpler). CNBC는 시장 반응이 제한적이라고 보도.",
+              "issuer": "미국 정부·쿠바 정부",
+              "region": "foreign",
+              "announcedAt": "2026-12-28",
+              "publishedAt": "2026-12-29",
+              "checkedAt": "2026-12-30T07:10:00+09:00",
+              "sourceName": "CNBC",
+              "sourceUrl": "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "The Star(Reuters)",
+                  "url": "https://www.thestar.com.my/business/2026/12/29/oil-prices-settle-lower-shaking-off-us-strike-on-cuba"
+                },
+                {
+                  "name": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/energy/articles/oil-falls-us-push-direct-022348252.html"
+                },
+                {
+                  "name": "뉴데일리",
+                  "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950279.html"
+                }
+              ],
+              "category": "지정학",
+              "market": "US,KR",
+              "relatedThemes": [
+                "지정학",
+                "유가",
+                "항공"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "다우 보합·S&P500 -0.1%(12/29 장중 보도), 여행주 하락(등락률 확인 안 됨)",
+                "kr": "코스피 쿠바 공습 악재에도 +1.93% 반등(12/29, 매체 해석)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "cuba-strike-aftermath-1229",
+              "factKey": "condemn-not-finished"
+            },
+            {
+              "id": "20261230-ust10y-1229",
+              "impactRank": 4,
+              "title": "미 국채 10년물 금리 12/29 장 초반 5.10%(+6bp). 한 매체 \"9거래일 연속 상승 진행\"",
+              "summary": "모닝노트 기준 12/28 10년물 5.04% 보합 마감, 2년물 4.87%(+1bp). 12/29 장 초반 10년물 5.10%. Investrade는 10년물이 9거래일 연속 상승 중이며 1월 연준 인상 기대가 반영돼 있다고 함(단일 매체). 12/29 종가는 확인 안 됨. AP는 이날 국채금리 상승을 기술주 약세와 함께 언급.",
+              "issuer": "미국 재무부 국채시장(시세)",
+              "region": "foreign",
+              "announcedAt": "2026-12-29",
+              "publishedAt": "2026-12-29",
+              "checkedAt": "2026-12-30T07:10:00+09:00",
+              "sourceName": "NEXUS Retail Morning Note",
+              "sourceUrl": "https://nexusresearchreports.substack.com/p/nexus-retail-morning-note-60f",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "Investrade",
+                  "url": "https://investrade.com/market-review-december-29-2026/"
+                }
+              ],
+              "category": "금리",
+              "market": "US,KR",
+              "relatedThemes": [
+                "금리",
+                "연준"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "국채금리 상승 속 기술주 하락(AP, 12/29)",
+                "kr": "확인 안 됨"
+              },
+              "causalityNote": "매체 해석",
+              "status": "단일출처",
+              "eventKey": "ust10y-1229",
+              "factKey": "10y-510-early"
+            },
+            {
+              "id": "20261230-china-solar-capacity",
+              "impactRank": 5,
+              "title": "중국 공업정보화부, 태양광·리튬배터리 생산능력 조정 주문. 국내 태양광주 급등(HD현대에너지솔루션 +26%대, 한화솔루션 +20%)",
+              "summary": "국내 매체 보도로 중국 공업정보화부가 과도한 가격 경쟁을 바로잡기 위해 태양광·리튬배터리 생산능력 조정을 주문해 공급 과잉 완화 기대가 커짐. 주문 일자·원문은 확인 안 됨. 국내 정부의 태양광보급추진단 신설·2030년까지 변전소 113곳 추가 구축, 미·중 갈등 반사 수혜 기대도 원인으로 거론(매체별 해석 다름). 12/29 오후 2시 기준 태양광 업종 +20.55%(한국경제).",
+              "issuer": "중국 공업정보화부",
+              "region": "foreign",
+              "announcedAt": "2026-12-29",
+              "publishedAt": "2026-12-29",
+              "checkedAt": "2026-12-30T07:10:00+09:00",
+              "sourceName": "데일리안",
+              "sourceUrl": "https://www.dailian.co.kr/news/view/1733393/%EC%A4%91%EA%B5%AD-%EC%83%9D%EC%82%B0-%EC%A1%B0%EC%A0%95-%EB%B0%98%EC%8B%9C%EC%9D%B4%EC%9D%B5-%EA%B8%B0%EB%8C%80%EA%B0%90%ED%83%9C%EC%96%91%EA%B4%91-2026",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "한국경제",
+                  "url": "https://www.hankyung.com/article/202612298497i"
+                },
+                {
+                  "name": "뉴스핌",
+                  "url": "https://www.newspim.com/news/view/20261229000817"
+                },
+                {
+                  "name": "서플",
+                  "url": "https://supple.kr/news/cmy89oppcmmnvz2y99nv6ptlu"
+                }
+              ],
+              "category": "산업",
+              "market": "KR",
+              "relatedThemes": [
+                "태양광",
+                "2차전지",
+                "중국 구조조정"
+              ],
+              "relatedStocks": [
+                "HD현대에너지솔루션",
+                "한화솔루션"
+              ],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "태양광 업종 +20.55%(12/29 14:00, 한국경제), HD현대에너지솔루션 +26~27%, 한화솔루션 +20%(12/29 마감 보도)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "china-solar-capacity-1229",
+              "factKey": "miit-solar-battery-adjust"
+            }
+          ],
+          "domesticNews": [
+            {
+              "id": "20261230-kospi-close-1229",
+              "impactRank": 2,
+              "title": "코스피 배당락일에 +1.93%(5,238.44) 반등, 코스닥 +3.27%(761.80). 개인 순매수 전환",
+              "summary": "12/29 배당락일에도 전날 -2.05% 이후 반등. 개인 순매수 5,248억원(다른 기사 5,429억원), 외국인 순매도 4,195억원(다른 기사 4,092억원), 기관 순매도 918억원으로 매체별 수치 다름. 반도체 대형주 매수, 방산·태양광 강세. 12/30 올해 마지막 거래일, 12/31 휴장.",
+              "issuer": "한국거래소(시세)",
+              "region": "domestic",
+              "announcedAt": "2026-12-29T15:30:00+09:00",
+              "publishedAt": "2026-12-29",
+              "checkedAt": "2026-12-30T07:10:00+09:00",
+              "sourceName": "디지털타임스",
+              "sourceUrl": "https://www.dt.co.kr/article/12103020",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "뉴데일리",
+                  "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950279.html"
+                },
+                {
+                  "name": "이뉴스투데이",
+                  "url": "https://www.enewstoday.co.kr/news/articleView.html?idxno=2509739"
+                },
+                {
+                  "name": "프리진경제",
+                  "url": "https://www.freezine.co.kr/news/articleView.html?idxno=19267"
+                }
+              ],
+              "category": "지수",
+              "market": "KR",
+              "relatedThemes": [
+                "배당락",
+                "반도체",
+                "태양광",
+                "방산"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "코스피 +1.93%, 코스닥 +3.27%(12/29 종가)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "kr-close-1229",
+              "factKey": "kospi-5238-193"
             }
           ]
         }
