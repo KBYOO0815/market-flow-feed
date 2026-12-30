@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T07:10:00+09:00",
+  "updatedAt": "2026-12-31T07:09:54+09:00",
   "navigation": {
     "previous": [
       {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "slot": "07:00",
         "state": "published"
       }
     ],
     "today": [
       {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "slot": "07:00",
         "state": "published"
       }
@@ -19,237 +19,6 @@
     "next": []
   },
   "days": [
-    {
-      "date": "2026-12-29",
-      "displaySlots": [
-        "07:00"
-      ],
-      "sessions": [
-        {
-          "slot": "07:00",
-          "asOf": "2026-12-29T07:10:08+09:00",
-          "publishedAt": "2026-12-29T07:10:09+09:00",
-          "foreignNews": [
-            {
-              "id": "20261229-chip-act-law-unsigned",
-              "impactRank": 1,
-              "title": "트럼프 \"칩 수출통제법 서명 안 하지만 거부권도 안 써\"…서명 없이 법률 발효 예정(1월 1일 또는 2일)",
-              "summary": "12/27 트럼프는 트루스소셜에 수출통제현대화법이 \"불필요하고 대중 관계에 심각한 피해\"를 준다며 서명하지 않되 법안이 진행되도록 두겠다고 밝힘. 12/24 \"서명하겠다\"에서 번복. 거부권을 행사하지 않아 법률이 됨. 발효일은 1월 1일(CBC)과 1월 2일(NYT 인용 Gizmodo)로 보도가 다름. 법은 수출 칩 위치확인 기술 의무, 최첨단 AI 칩의 중국 등 수출 금지 내용. 국내 매체는 이를 코스피 반도체주 하락 요인으로 해석.",
-              "issuer": "도널드 트럼프 미국 대통령",
-              "region": "foreign",
-              "announcedAt": "2026-12-27",
-              "publishedAt": "2026-12-27",
-              "checkedAt": "2026-12-29T07:10:08+09:00",
-              "sourceName": "Axios",
-              "sourceUrl": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "NBC News",
-                  "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
-                },
-                {
-                  "name": "CBC",
-                  "url": "https://www.cbc.ca/news/world/trump-export-control-bill-signature-9.7475394"
-                },
-                {
-                  "name": "Gizmodo",
-                  "url": "https://gizmodo.com/in-u-turn-trump-says-he-will-not-sign-chip-export-control-bill-2000856846"
-                },
-                {
-                  "name": "한국경제",
-                  "url": "https://www.hankyung.com/article/2026122860626"
-                }
-              ],
-              "category": "정책",
-              "market": "US,KR",
-              "relatedThemes": [
-                "반도체",
-                "수출규제",
-                "희토류",
-                "미중 갈등"
-              ],
-              "relatedStocks": [
-                "엔비디아",
-                "마이크론",
-                "삼성전자",
-                "SK하이닉스"
-              ],
-              "reaction": {
-                "us": "엔비디아 약 -2~3%(장중, 보도 시점별 상이), 핵심광물주 상승(CRML 약 +15%) (12/28, TheStreet 등)",
-                "kr": "삼성전자 -2.72%(178,700원), SK하이닉스 -3.74%(1,134,000원) (12/28 종가, 매체가 수출통제 우려로 해석)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "출처불일치",
-              "eventKey": "chip-act-unsigned-law-1227",
-              "factKey": "no-sign-no-veto"
-            },
-            {
-              "id": "20261229-us-strike-cuba",
-              "impactRank": 2,
-              "title": "미국, 쿠바 \"정밀 타격\": 아바나 군사시설·해군 조선소에 정밀유도폭탄 32발. 쿠바 대미 단교 선언",
-              "summary": "12/28 트럼프는 쿠바의 드론·미사일 프로그램을 겨냥한 정밀 타격을 발표, 아바나항 군사시설·해군 조선소 파괴. 트럼프는 1단계가 끝이 아니며 \"끝까지 갈 수도 있다\"고 언급한 반면, CBS는 관계자 인용으로 제한적 작전이며 추가 공습 계획은 없다고 보도. 쿠바 외무장관은 미국과 외교관계 단절을 밝힘. 쿠바 미사일 프로그램 존재 여부는 확인 안 됨.",
-              "issuer": "미국 정부(백악관)",
-              "region": "foreign",
-              "announcedAt": "2026-12-28",
-              "publishedAt": "2026-12-28",
-              "checkedAt": "2026-12-29T07:10:08+09:00",
-              "sourceName": "CNBC",
-              "sourceUrl": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "NBC News",
-                  "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
-                },
-                {
-                  "name": "ABC News",
-                  "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
-                },
-                {
-                  "name": "Fox News",
-                  "url": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba"
-                }
-              ],
-              "category": "지정학",
-              "market": "US,KR",
-              "relatedThemes": [
-                "지정학",
-                "방산"
-              ],
-              "relatedStocks": [],
-              "reaction": {
-                "us": "뉴욕증시 하락 요인으로 거론(Yahoo Finance, 12/28)",
-                "kr": "발표는 한국 장 마감 후. 한 국내 매체는 원·달러 환율 1,340원 돌파 보도(단일출처)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "us-cuba-strike-1228",
-              "factKey": "32-bombs-havana"
-            },
-            {
-              "id": "20261229-us-close-1228",
-              "impactRank": 3,
-              "title": "뉴욕증시 소폭 하락: 다우 -0.11%, S&P500 -0.16%, 나스닥 -0.38%(Investing.com). 쿠바 공습·칩 규제 부담",
-              "summary": "12/28 올해 마지막 주 첫 거래일. 소비재·기술·유틸리티 업종 약세. Yahoo Finance 제목·도입부는 다우 -0.3%, S&P500 -0.5%, 나스닥 -0.8%로 적었으나 본문은 0.1~0.4%로 기사 내 수치가 다름. 지수 종가 수준은 확인 안 됨. 비트코인 하락으로 코인베이스·스트래티지·로빈후드 약세.",
-              "issuer": "뉴욕증권거래소·나스닥(시세)",
-              "region": "foreign",
-              "announcedAt": "2026-12-28T16:00:00-05:00",
-              "publishedAt": "2026-12-28",
-              "checkedAt": "2026-12-29T07:10:08+09:00",
-              "sourceName": "Investing.com",
-              "sourceUrl": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-011-5105189",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "Futubull",
-                  "url": "https://news.futunn.com/en/flash/1008413365/the-three-major-us-stock-indexes-closed-lower-collectively-with"
-                },
-                {
-                  "name": "Yahoo Finance",
-                  "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
-                }
-              ],
-              "category": "지수",
-              "market": "US,KR",
-              "relatedThemes": [
-                "지정학",
-                "반도체"
-              ],
-              "relatedStocks": [],
-              "reaction": {
-                "us": "다우 -0.11%, S&P500 -0.16%, 나스닥 -0.38%(12/28 종가, 매체별 상이)",
-                "kr": "확인 안 됨(12/29 개장 전)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "출처불일치",
-              "eventKey": "us-close-1228",
-              "factKey": "dow-011-ndx-038"
-            },
-            {
-              "id": "20261229-smci-authorized-shares",
-              "impactRank": 5,
-              "title": "슈퍼마이크로(SMCI) 약 -5.7%: 수권주식 확대 주주승인 추진에 희석 우려",
-              "summary": "12/28 슈퍼마이크로가 수권주식 수 증가를 위한 주주 승인을 요청하면서 지분 희석 우려로 하락(TheStreet 보도). 원 공시는 확인 안 됨.",
-              "issuer": "슈퍼마이크로컴퓨터",
-              "region": "foreign",
-              "announcedAt": "2026-12-28",
-              "publishedAt": "2026-12-28",
-              "checkedAt": "2026-12-29T07:10:08+09:00",
-              "sourceName": "TheStreet Pro",
-              "sourceUrl": "https://pro.thestreet.com/stock-market-today/2026-12-28",
-              "sourceType": "secondary",
-              "additionalSources": [],
-              "category": "기업",
-              "market": "US",
-              "relatedThemes": [
-                "AI 서버"
-              ],
-              "relatedStocks": [
-                "슈퍼마이크로"
-              ],
-              "reaction": {
-                "us": "SMCI 약 -5.7%(12/28, 장중 보도)",
-                "kr": "확인 안 됨"
-              },
-              "causalityNote": "매체 해석",
-              "status": "단일출처",
-              "eventKey": "smci-1228",
-              "factKey": "authorized-shares-dilution"
-            }
-          ],
-          "domesticNews": [
-            {
-              "id": "20261229-kospi-close-1228",
-              "impactRank": 4,
-              "title": "코스피 -2.05%(5,139.09), 5,200선 내줌. 개인 2조1,699억원 순매도(양도세 회피 마지막 매도일). 코스닥 +0.06%(737.70)",
-              "summary": "12/28 대주주 양도세 회피 마지막 매도일이자 배당 마지막 매수일. 개인 매도가 삼성전자·SK하이닉스에 집중, 기관·외국인은 순매수. 국내 매체는 미 반도체 수출통제법 발효 가능성, 직전 급등 부담, 4분기 실적 우려를 원인으로 해석. 12/29 배당락, 12/30 올해 마지막 거래일.",
-              "issuer": "한국거래소(시세)",
-              "region": "domestic",
-              "announcedAt": "2026-12-28T15:30:00+09:00",
-              "publishedAt": "2026-12-28",
-              "checkedAt": "2026-12-29T07:10:08+09:00",
-              "sourceName": "디지털타임스",
-              "sourceUrl": "https://www.dt.co.kr/article/12102748",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "한국경제",
-                  "url": "https://www.hankyung.com/article/2026122860626"
-                },
-                {
-                  "name": "MBC",
-                  "url": "https://imnews.imbc.com/news/2026/econo/article/10003637_36932.html"
-                },
-                {
-                  "name": "뉴데일리",
-                  "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/28/2026122850283.html"
-                }
-              ],
-              "category": "지수",
-              "market": "KR",
-              "relatedThemes": [
-                "반도체",
-                "연말 수급",
-                "양도세"
-              ],
-              "relatedStocks": [
-                "삼성전자",
-                "SK하이닉스"
-              ],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "코스피 -2.05%, 코스닥 +0.06%(12/28 종가)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "kr-close-1228",
-              "factKey": "kospi-5139-205"
-            }
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-12-30",
       "displaySlots": [
@@ -479,6 +248,190 @@
               "status": "확인",
               "eventKey": "kr-close-1229",
               "factKey": "kospi-5238-193"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "displaySlots": [
+        "07:00"
+      ],
+      "sessions": [
+        {
+          "slot": "07:00",
+          "asOf": "2026-12-31T07:09:53+09:00",
+          "publishedAt": "2026-12-31T07:09:54+09:00",
+          "foreignNews": [
+            {
+              "id": "20261231-fomc-minutes-dec",
+              "impactRank": 1,
+              "title": "12월 FOMC 의사록: \"거의 모든\" 참석자가 추가 금리 인상 적절 판단. 2명은 50bp 인상 거론, 다수는 물가 둔화 정체 평가",
+              "summary": "12/30 공개된 12/8~9 회의 의사록. 거의 모든 참석자가 기본 전망상 추가 인상이 적절할 것으로 판단. 두 명은 물가가 2%로 뚜렷이 진전하지 않으면 25bp보다 큰 인상이 적절할 수 있다고 봄. 다수는 디스인플레이션이 정체됐다고 평가했고, 여러 명이 중립금리 추정치를 올림. 1월 인상 시점은 명시되지 않음. 다음 회의는 1/26~27, CME FedWatch 1월 25bp 인상 확률 85%(매체 인용).",
+              "issuer": "연준(FOMC)",
+              "region": "foreign",
+              "announcedAt": "2026-12-30T14:00:00-05:00",
+              "publishedAt": "2026-12-30",
+              "checkedAt": "2026-12-31T07:09:53+09:00",
+              "sourceName": "Nasdaq.com",
+              "sourceUrl": "https://www.nasdaq.com/articles/fed-minutes-reveal-almost-all-participants-favor-further-rate-hikes",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "Seeking Alpha",
+                  "url": "https://seekingalpha.com/news/4687707-hawkish-fed-minutes-reinforce-case-for-more-rate-hikes"
+                },
+                {
+                  "name": "TheStreet Pro",
+                  "url": "https://pro.thestreet.com/market-commentary/fed-minutes-almost-all-see-more-hikes-but-they-dont-say-when"
+                },
+                {
+                  "name": "Newsquawk",
+                  "url": "https://www.newsquawk.com/headlines/fomc-minutes-almost-all-participants-at-the-december-8-9-meeting-judged-further-rate-hikes-would-likely-be-appropriate-under-their-baseline-outlooks"
+                }
+              ],
+              "category": "통화정책",
+              "market": "US,KR",
+              "relatedThemes": [
+                "금리",
+                "연준"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "3대 지수 하락 요인으로 보도(Yahoo Finance, 12/30). 10년물 5.062%(-0.2bp, investingLive) / 5.08%(Yahoo 장중)",
+                "kr": "휴장(12/31)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "fomc-minutes-1230",
+              "factKey": "almost-all-more-hikes"
+            },
+            {
+              "id": "20261231-us-close-1230",
+              "impactRank": 2,
+              "title": "뉴욕증시 3일 연속 하락: 다우 -1%(49,962.51) 50,000선 하회, S&P500 -0.8%(7,331.44), 나스닥 -0.8%(24,729.82)",
+              "summary": "12/30 기술주 주도 하락, 엔비디아 -2.5%, 알파벳 -1.2%(AP). 러셀2000 -1.5%(2,645.17). 거래량 적음. Yahoo 장중 블로그는 나스닥 +0.2%를 적었으나 장중 수치. 유가는 2% 하락해 WTI 77달러·브렌트 85달러 하회(Yahoo, 정산가 확인 안 됨). 12/31 정상 거래, 1/1 휴장.",
+              "issuer": "뉴욕증권거래소·나스닥(시세)",
+              "region": "foreign",
+              "announcedAt": "2026-12-30T16:00:00-05:00",
+              "publishedAt": "2026-12-30",
+              "checkedAt": "2026-12-31T07:09:53+09:00",
+              "sourceName": "AP(Yahoo Finance 게재)",
+              "sourceUrl": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "BNN Bloomberg",
+                  "url": "https://bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day"
+                },
+                {
+                  "name": "WJTV",
+                  "url": "https://www.wjtv.com/news/business/ap-how-major-us-stock-indexes-fared-wednesday-12-30-2026/"
+                },
+                {
+                  "name": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+                }
+              ],
+              "category": "지수",
+              "market": "US,KR",
+              "relatedThemes": [
+                "금리",
+                "빅테크",
+                "유가"
+              ],
+              "relatedStocks": [
+                "엔비디아",
+                "알파벳"
+              ],
+              "reaction": {
+                "us": "다우 -1%, S&P500 -0.8%, 나스닥 -0.8%(12/30 종가)",
+                "kr": "휴장(12/31)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "us-close-1230",
+              "factKey": "dow-49962"
+            }
+          ],
+          "domesticNews": [
+            {
+              "id": "20261231-kospi-yearend-close",
+              "impactRank": 3,
+              "title": "코스피 폐장일 -1.16%(5,177.80), 2026년 연간 +22.9%로 G20 1위. 6월 고점 9,114.55 대비 하반기 -38.9%. 코스닥 연간 -15.8%",
+              "summary": "12/30 올해 마지막 거래일. 외국인·기관 매도로 삼성전자·SK하이닉스 2%대 하락. 지난해 말 4,214.17 대비 22.9%(매체별 22.87%) 상승, 한국거래소 집계 G20 대표지수 중 최고. 상반기 +101.1% 후 하반기 -38.9%, 11/25 하반기 저점 4,697.51. 코스닥은 폐장일 상승(종가 등락률은 매체별 상이)에도 연간 -15.8%(지난해 말 925.47). 12/31 휴장, 1/4 10시 개장.",
+              "issuer": "한국거래소",
+              "region": "domestic",
+              "announcedAt": "2026-12-30T15:30:00+09:00",
+              "publishedAt": "2026-12-30",
+              "checkedAt": "2026-12-31T07:09:53+09:00",
+              "sourceName": "세계일보",
+              "sourceUrl": "https://www.segye.com/newsView/20261230514027",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "한국경제TV",
+                  "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300160"
+                },
+                {
+                  "name": "글로벌이코노믹",
+                  "url": "https://www.g-enews.com/article/Economy/2026/12/202612301600471052923c501012_1"
+                },
+                {
+                  "name": "이슈온",
+                  "url": "https://www.issueon.co.kr/news/articleView.html?idxno=14664"
+                }
+              ],
+              "category": "지수",
+              "market": "KR",
+              "relatedThemes": [
+                "연말",
+                "반도체"
+              ],
+              "relatedStocks": [
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "코스피 -1.16%(12/30 종가), 삼성전자·SK하이닉스 2%대 하락"
+              },
+              "causalityNote": "공식 확인",
+              "status": "확인",
+              "eventKey": "kr-yearend-1230",
+              "factKey": "kospi-5177-annual-229"
+            },
+            {
+              "id": "20261231-vuno-contract",
+              "impactRank": 4,
+              "title": "뷰노 +29.91%: 단일판매·공급계약 체결 공시. 건보 정식등재 기대 해석도",
+              "summary": "12/30 뷰노가 단일판매·공급계약 체결을 공시한 가운데 주가 29.91% 상승(장중 보도). 계약 상대·금액은 확인 안 됨. 다른 기사는 공시보다 건강보험 정식등재 기대에 따른 의료 AI 테마 강세를 원인으로 꼽아 해석이 다름.",
+              "issuer": "뷰노",
+              "region": "domestic",
+              "announcedAt": "2026-12-30",
+              "publishedAt": "2026-12-30",
+              "checkedAt": "2026-12-31T07:09:53+09:00",
+              "sourceName": "전국매일신문",
+              "sourceUrl": "https://news.jkn.co.kr/post/1210458",
+              "sourceType": "secondary",
+              "additionalSources": [],
+              "category": "공시",
+              "market": "KR",
+              "relatedThemes": [
+                "의료AI"
+              ],
+              "relatedStocks": [
+                "뷰노"
+              ],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "뷰노 +29.91%(12/30 장중 보도)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "출처불일치",
+              "eventKey": "vuno-1230",
+              "factKey": "supply-contract-disclosure"
             }
           ]
         }
