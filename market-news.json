@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T07:09:54+09:00",
+  "updatedAt": "2027-01-01T07:10:08+09:00",
   "navigation": {
     "previous": [
       {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "slot": "07:00",
         "state": "published"
       }
     ],
     "today": [
       {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "slot": "07:00",
         "state": "published"
       }
@@ -19,240 +19,6 @@
     "next": []
   },
   "days": [
-    {
-      "date": "2026-12-30",
-      "displaySlots": [
-        "07:00"
-      ],
-      "sessions": [
-        {
-          "slot": "07:00",
-          "asOf": "2026-12-30T07:10:00+09:00",
-          "publishedAt": "2026-12-30T07:10:00+09:00",
-          "foreignNews": [
-            {
-              "id": "20261230-us-close-1229",
-              "impactRank": 1,
-              "title": "뉴욕증시 이틀째 하락: S&P500 -0.3%(7,393.40), 나스닥 -0.6%(24,936.33), 다우 -0.1%(50,455.94)",
-              "summary": "12/29 고평가 대형 기술주 약세, 알파벳 -1.6%, 넷플릭스 -2.4%(AP). S&P500 종목 약 58% 하락. 국채금리 상승, 유가 하락. 러셀2000 -0.2%(2,686.33, Investrade는 2,683으로 표기). 연간 기준 S&P500 약 +8%, 다우 약 +5%(AP).",
-              "issuer": "뉴욕증권거래소·나스닥(시세)",
-              "region": "foreign",
-              "announcedAt": "2026-12-29T16:00:00-05:00",
-              "publishedAt": "2026-12-29",
-              "checkedAt": "2026-12-30T07:10:00+09:00",
-              "sourceName": "AP(WTOP 게재)",
-              "sourceUrl": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-29-2026/",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "Seattle Times",
-                  "url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-tuesday-12-29-2026/"
-                },
-                {
-                  "name": "StockTitan",
-                  "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
-                },
-                {
-                  "name": "Investrade",
-                  "url": "https://investrade.com/market-review-december-29-2026/"
-                }
-              ],
-              "category": "지수",
-              "market": "US,KR",
-              "relatedThemes": [
-                "빅테크",
-                "금리"
-              ],
-              "relatedStocks": [
-                "알파벳",
-                "넷플릭스"
-              ],
-              "reaction": {
-                "us": "S&P500 -0.3%, 나스닥 -0.6%, 다우 -0.1%(12/29 종가)",
-                "kr": "확인 안 됨(12/30 개장 전)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "us-close-1229",
-              "factKey": "sp500-7393"
-            },
-            {
-              "id": "20261230-cuba-strike-aftermath",
-              "impactRank": 3,
-              "title": "쿠바 공습 후속: 러·중·브라질·멕시코 규탄, 트럼프 \"끝나지 않았다\". 유가 일시 급등 후 하락, 증시 반응 제한적",
-              "summary": "아바나 군사시설 공습으로 1명 부상 보도. 러시아·중국·브라질·멕시코가 규탄. 트럼프는 쿠바와 \"끝나지 않았다\"며 요구 불수용 시 추가 공격 가능성 시사. 미 연방항공청(FAA)은 12/28 오후 2시(미 동부)까지 쿠바 영공의 미 상업항공편 운항 금지. 유가는 일시 급등 후 하락해 브렌트 12/28 정산 90.15달러(-0.7%), WTI 79.89달러(-1.3%)(로이터); Investrade는 브렌트 89.37달러로 다르게 표기. 쿠바는 3월 이후 원유 수입 없음(Kpler). CNBC는 시장 반응이 제한적이라고 보도.",
-              "issuer": "미국 정부·쿠바 정부",
-              "region": "foreign",
-              "announcedAt": "2026-12-28",
-              "publishedAt": "2026-12-29",
-              "checkedAt": "2026-12-30T07:10:00+09:00",
-              "sourceName": "CNBC",
-              "sourceUrl": "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "The Star(Reuters)",
-                  "url": "https://www.thestar.com.my/business/2026/12/29/oil-prices-settle-lower-shaking-off-us-strike-on-cuba"
-                },
-                {
-                  "name": "Yahoo Finance",
-                  "url": "https://finance.yahoo.com/energy/articles/oil-falls-us-push-direct-022348252.html"
-                },
-                {
-                  "name": "뉴데일리",
-                  "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950279.html"
-                }
-              ],
-              "category": "지정학",
-              "market": "US,KR",
-              "relatedThemes": [
-                "지정학",
-                "유가",
-                "항공"
-              ],
-              "relatedStocks": [],
-              "reaction": {
-                "us": "다우 보합·S&P500 -0.1%(12/29 장중 보도), 여행주 하락(등락률 확인 안 됨)",
-                "kr": "코스피 쿠바 공습 악재에도 +1.93% 반등(12/29, 매체 해석)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "cuba-strike-aftermath-1229",
-              "factKey": "condemn-not-finished"
-            },
-            {
-              "id": "20261230-ust10y-1229",
-              "impactRank": 4,
-              "title": "미 국채 10년물 금리 12/29 장 초반 5.10%(+6bp). 한 매체 \"9거래일 연속 상승 진행\"",
-              "summary": "모닝노트 기준 12/28 10년물 5.04% 보합 마감, 2년물 4.87%(+1bp). 12/29 장 초반 10년물 5.10%. Investrade는 10년물이 9거래일 연속 상승 중이며 1월 연준 인상 기대가 반영돼 있다고 함(단일 매체). 12/29 종가는 확인 안 됨. AP는 이날 국채금리 상승을 기술주 약세와 함께 언급.",
-              "issuer": "미국 재무부 국채시장(시세)",
-              "region": "foreign",
-              "announcedAt": "2026-12-29",
-              "publishedAt": "2026-12-29",
-              "checkedAt": "2026-12-30T07:10:00+09:00",
-              "sourceName": "NEXUS Retail Morning Note",
-              "sourceUrl": "https://nexusresearchreports.substack.com/p/nexus-retail-morning-note-60f",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "Investrade",
-                  "url": "https://investrade.com/market-review-december-29-2026/"
-                }
-              ],
-              "category": "금리",
-              "market": "US,KR",
-              "relatedThemes": [
-                "금리",
-                "연준"
-              ],
-              "relatedStocks": [],
-              "reaction": {
-                "us": "국채금리 상승 속 기술주 하락(AP, 12/29)",
-                "kr": "확인 안 됨"
-              },
-              "causalityNote": "매체 해석",
-              "status": "단일출처",
-              "eventKey": "ust10y-1229",
-              "factKey": "10y-510-early"
-            },
-            {
-              "id": "20261230-china-solar-capacity",
-              "impactRank": 5,
-              "title": "중국 공업정보화부, 태양광·리튬배터리 생산능력 조정 주문. 국내 태양광주 급등(HD현대에너지솔루션 +26%대, 한화솔루션 +20%)",
-              "summary": "국내 매체 보도로 중국 공업정보화부가 과도한 가격 경쟁을 바로잡기 위해 태양광·리튬배터리 생산능력 조정을 주문해 공급 과잉 완화 기대가 커짐. 주문 일자·원문은 확인 안 됨. 국내 정부의 태양광보급추진단 신설·2030년까지 변전소 113곳 추가 구축, 미·중 갈등 반사 수혜 기대도 원인으로 거론(매체별 해석 다름). 12/29 오후 2시 기준 태양광 업종 +20.55%(한국경제).",
-              "issuer": "중국 공업정보화부",
-              "region": "foreign",
-              "announcedAt": "2026-12-29",
-              "publishedAt": "2026-12-29",
-              "checkedAt": "2026-12-30T07:10:00+09:00",
-              "sourceName": "데일리안",
-              "sourceUrl": "https://www.dailian.co.kr/news/view/1733393/%EC%A4%91%EA%B5%AD-%EC%83%9D%EC%82%B0-%EC%A1%B0%EC%A0%95-%EB%B0%98%EC%8B%9C%EC%9D%B4%EC%9D%B5-%EA%B8%B0%EB%8C%80%EA%B0%90%ED%83%9C%EC%96%91%EA%B4%91-2026",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "한국경제",
-                  "url": "https://www.hankyung.com/article/202612298497i"
-                },
-                {
-                  "name": "뉴스핌",
-                  "url": "https://www.newspim.com/news/view/20261229000817"
-                },
-                {
-                  "name": "서플",
-                  "url": "https://supple.kr/news/cmy89oppcmmnvz2y99nv6ptlu"
-                }
-              ],
-              "category": "산업",
-              "market": "KR",
-              "relatedThemes": [
-                "태양광",
-                "2차전지",
-                "중국 구조조정"
-              ],
-              "relatedStocks": [
-                "HD현대에너지솔루션",
-                "한화솔루션"
-              ],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "태양광 업종 +20.55%(12/29 14:00, 한국경제), HD현대에너지솔루션 +26~27%, 한화솔루션 +20%(12/29 마감 보도)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "china-solar-capacity-1229",
-              "factKey": "miit-solar-battery-adjust"
-            }
-          ],
-          "domesticNews": [
-            {
-              "id": "20261230-kospi-close-1229",
-              "impactRank": 2,
-              "title": "코스피 배당락일에 +1.93%(5,238.44) 반등, 코스닥 +3.27%(761.80). 개인 순매수 전환",
-              "summary": "12/29 배당락일에도 전날 -2.05% 이후 반등. 개인 순매수 5,248억원(다른 기사 5,429억원), 외국인 순매도 4,195억원(다른 기사 4,092억원), 기관 순매도 918억원으로 매체별 수치 다름. 반도체 대형주 매수, 방산·태양광 강세. 12/30 올해 마지막 거래일, 12/31 휴장.",
-              "issuer": "한국거래소(시세)",
-              "region": "domestic",
-              "announcedAt": "2026-12-29T15:30:00+09:00",
-              "publishedAt": "2026-12-29",
-              "checkedAt": "2026-12-30T07:10:00+09:00",
-              "sourceName": "디지털타임스",
-              "sourceUrl": "https://www.dt.co.kr/article/12103020",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "뉴데일리",
-                  "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950279.html"
-                },
-                {
-                  "name": "이뉴스투데이",
-                  "url": "https://www.enewstoday.co.kr/news/articleView.html?idxno=2509739"
-                },
-                {
-                  "name": "프리진경제",
-                  "url": "https://www.freezine.co.kr/news/articleView.html?idxno=19267"
-                }
-              ],
-              "category": "지수",
-              "market": "KR",
-              "relatedThemes": [
-                "배당락",
-                "반도체",
-                "태양광",
-                "방산"
-              ],
-              "relatedStocks": [],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "코스피 +1.93%, 코스닥 +3.27%(12/29 종가)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "kr-close-1229",
-              "factKey": "kospi-5238-193"
-            }
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-12-31",
       "displaySlots": [
@@ -432,6 +198,156 @@
               "status": "출처불일치",
               "eventKey": "vuno-1230",
               "factKey": "supply-contract-disclosure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "displaySlots": [
+        "07:00"
+      ],
+      "sessions": [
+        {
+          "slot": "07:00",
+          "asOf": "2027-01-01T07:09:45+09:00",
+          "publishedAt": "2027-01-01T07:10:08+09:00",
+          "foreignNews": [
+            {
+              "id": "20270101-us-close-1231",
+              "impactRank": 1,
+              "title": "뉴욕증시 4거래일 연속 하락으로 2026년 마감: S&P500 -0.90%(7,265.61), 나스닥 -0.96%(24,493.17), 다우 -0.88%(49,520.78). 연간 S&P500 +6.14%",
+              "summary": "12/31 올해 마지막 거래일. 연간 상승률 S&P500 +6.14%, 나스닥 +5.38%, 다우 +3.03%(StockTitan). S&P500은 12월까지 4개월 연속 월간 하락. CNBC는 4거래일 연속 하락으로 S&P500 연간 상승폭이 6%로 줄었다고 보도. 1/1 신정 휴장.",
+              "issuer": "뉴욕증권거래소·나스닥(시세)",
+              "region": "foreign",
+              "announcedAt": "2026-12-31T16:00:00-05:00",
+              "publishedAt": "2026-12-31",
+              "checkedAt": "2027-01-01T07:09:45+09:00",
+              "sourceName": "Investing.com",
+              "sourceUrl": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-088-5109227",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "StockTitan",
+                  "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+                },
+                {
+                  "name": "CNBC",
+                  "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+                },
+                {
+                  "name": "Yahoo Finance",
+                  "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+                }
+              ],
+              "category": "지수",
+              "market": "US,KR",
+              "relatedThemes": [
+                "연말",
+                "금리"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "S&P500 -0.90%, 나스닥 -0.96%, 다우 -0.88%(12/31 종가)",
+                "kr": "휴장(12/31·1/1)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "us-close-1231",
+              "factKey": "sp500-7265-annual-614"
+            },
+            {
+              "id": "20270101-chip-act-effective",
+              "impactRank": 2,
+              "title": "미 수출통제현대화법 1월 1일 발효(트럼프 서명 없이). 중국은 대응조치 미특정, 희토류 규제 유예 1월 10일 만료",
+              "summary": "트럼프가 서명하지 않고 거부권도 행사하지 않아 법이 2027년 1월 1일 발효된다는 보도(일부 앞선 보도는 1월 2일). 중국 상무부는 '단호한 대응조치'를 반복했으나 구체 조치는 발표하지 않음. 로이터 소식통 보도로 희토류 수출 전면 금지·중국산 희토류 포함 외국 장비 규제가 검토 선택지. 2025년 10월 희토류 규제의 적용 유예는 2027년 1월 10일까지이며, 무역 휴전은 7월 10일까지 연장됨. 출처 대부분 2차 매체·블로그.",
+              "issuer": "미국 의회·중국 상무부",
+              "region": "foreign",
+              "announcedAt": "2027-01-01",
+              "publishedAt": "2026-12-31",
+              "checkedAt": "2027-01-01T07:09:45+09:00",
+              "sourceName": "Whalesbook",
+              "sourceUrl": "https://www.whalesbook.com/news/English/economy/US-Export-Controls-Act-Starts-Jan-1-China-Vows-Rare-Earth-Retaliation/6b347ba374eeff4856e2613f",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "Himagnet",
+                  "url": "https://www.himagnet.com/news/chip-law-january-rare-earth-countermeasure-85764005.html"
+                },
+                {
+                  "name": "FX Broker Trust",
+                  "url": "https://www.fxbrokertrust.com/insights/china-vows-to-counter-us-chip-act-as-rare-earth-test-nears"
+                },
+                {
+                  "name": "Command Eleven Intel",
+                  "url": "https://commandelevenintel.substack.com/p/china-rare-earth-january-10-deadline"
+                }
+              ],
+              "category": "정책",
+              "market": "US,KR",
+              "relatedThemes": [
+                "반도체",
+                "수출규제",
+                "희토류"
+              ],
+              "relatedStocks": [
+                "엔비디아",
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "휴장(12/31·1/1)"
+              },
+              "causalityNote": "매체 해석",
+              "status": "출처불일치",
+              "eventKey": "chip-act-effective-0101",
+              "factKey": "effective-jan1-re-pause-jan10"
+            }
+          ],
+          "domesticNews": [
+            {
+              "id": "20270101-kr-exports-annual-schedule",
+              "impactRank": 3,
+              "title": "오늘(1/1) 산업통상부 '2026년 연간·12월 수출입 동향' 발표 예정. 국내 증시 1/4 10시 개장",
+              "summary": "산업통상부가 1월 1일 2026년 연간 및 12월 수출입 동향을 발표할 예정(뉴스1). 발표 시각은 확인 안 됨. 관세청 잠정치 기준 12/1~20 수출 789억달러(+83.5%), 반도체 393억달러(+237.3%), 연초~12/20 누적 수출 1조1,306억달러(매체별 1조1,307억달러). 국내 증시는 12/31 휴장 후 1/4 정규장 10시 개장.",
+              "issuer": "산업통상부·한국거래소",
+              "region": "domestic",
+              "announcedAt": "2027-01-01",
+              "publishedAt": "2026-12-27",
+              "checkedAt": "2027-01-01T07:09:45+09:00",
+              "sourceName": "뉴스1",
+              "sourceUrl": "https://www.news1.kr/economy/trend/6399257",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "서플",
+                  "url": "https://supple.kr/news/cmxwiqc8qxfozsz9uy8877muc"
+                },
+                {
+                  "name": "SBS Biz",
+                  "url": "https://biz.sbs.co.kr/amp/article/20000353397"
+                }
+              ],
+              "category": "일정",
+              "market": "KR",
+              "relatedThemes": [
+                "수출",
+                "반도체"
+              ],
+              "relatedStocks": [
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "reaction": {
+                "us": "확인 안 됨(발표 전)",
+                "kr": "휴장(1/4 개장)"
+              },
+              "causalityNote": "공식 확인",
+              "status": "확인",
+              "eventKey": "kr-exports-annual-0101",
+              "factKey": "release-0101-open-0104"
             }
           ]
         }
