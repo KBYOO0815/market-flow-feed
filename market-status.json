@@ -1,20 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T07:09:51+09:00",
+  "updatedAt": "2027-01-01T07:09:45+09:00",
   "navigation": {
     "previous": [
-      {
-        "date": "2026-12-30",
-        "slot": "07:00",
-        "state": "published"
-      },
-      {
-        "date": "2026-12-30",
-        "slot": "16:00",
-        "state": "published"
-      }
-    ],
-    "today": [
       {
         "date": "2026-12-31",
         "slot": "07:00",
@@ -27,405 +15,22 @@
         "reason": "해당 시장 정규장 휴장"
       }
     ],
+    "today": [
+      {
+        "date": "2027-01-01",
+        "slot": "07:00",
+        "state": "published"
+      },
+      {
+        "date": "2027-01-01",
+        "slot": "16:00",
+        "state": "skipped",
+        "reason": "해당 시장 정규장 휴장"
+      }
+    ],
     "next": []
   },
   "days": [
-    {
-      "date": "2026-12-30",
-      "editions": {
-        "07:00": {
-          "date": "2026-12-30",
-          "slot": "07:00",
-          "marketDate": "2026-12-29",
-          "asOf": "2026-12-30T07:09:38+09:00",
-          "publishedAt": "2026-12-30T07:09:39+09:00",
-          "content": [
-            {
-              "type": "text",
-              "title": "미국 마감 시황",
-              "value": "12월 29일(현지시간) 뉴욕증시 3대 지수는 미 국채금리 상승과 반도체·기술주 약세로 이틀 연속 하락 마감했다. 대중국 첨단 기술 수출 규제 우려와 AI 관련주 불확실성이 매도 요인으로 보도됐다. 수치는 기사 원문이 아닌 검색 요약으로 확인했다."
-            },
-            {
-              "type": "table",
-              "title": "주요 지수 종가",
-              "columns": [
-                "지수",
-                "종가",
-                "등락률(%)"
-              ],
-              "rows": [
-                [
-                  "다우존스30",
-                  50455.94,
-                  -0.05
-                ],
-                [
-                  "S&P500",
-                  7393.4,
-                  -0.34
-                ],
-                [
-                  "나스닥종합",
-                  24936.33,
-                  -0.61
-                ],
-                [
-                  "필라델피아 반도체",
-                  9634.8,
-                  -1.94
-                ]
-              ]
-            },
-            {
-              "type": "text",
-              "title": "금리·환율·원자재",
-              "value": "미국 10년물 국채금리는 9거래일 연속 올라 장중 5.105%를 기록했다고 보도됐다(다른 출처 5.118%). 마감 수치는 미확인. 연준 추가 인상과 국채 공급 증가 우려, 부진한 국채 입찰이 배경으로 보도됐다. WTI는 1.20% 내린 배럴당 78.93달러로 마감했다고 보도됐다. 달러지수와 원/달러 야간 종가는 미확인. 모든 수치는 검색 요약으로 확인했다."
-            },
-            {
-              "type": "text",
-              "title": "업종 및 시장 재료",
-              "value": "메모리 반도체주 약세: 마이크론 -4.54%(712.35달러), 엔비디아 -1.23%(140.11달러). 나스닥 하락률을 0.62%로 표기한 매체도 있다."
-            },
-            {
-              "type": "text",
-              "title": "관련 한국 종목",
-              "value": "SK하이닉스 미국 ADR은 3.42% 내린 117.32달러로 마감했다고 보도됐다. 삼성전자 관련 보도는 미확인."
-            },
-            {
-              "type": "text",
-              "title": "G7 정상 및 빅테크 수장 발언",
-              "value": "미확인. 이번 검색에서 G7 정상, 연준 위원, 빅테크 수장의 신규 발언은 확인되지 않았다."
-            },
-            {
-              "type": "link",
-              "label": "블록미디어 - 뉴욕증시 마감",
-              "url": "https://www.blockmedia.co.kr/archives/1184893"
-            },
-            {
-              "type": "link",
-              "label": "이코노미블록 - 필라델피아 반도체지수 -1.94%",
-              "url": "https://economybloc.com/article/132242/"
-            },
-            {
-              "type": "link",
-              "label": "파이낸셜뉴스 - 마이크론 4.5% 급락",
-              "url": "https://www.fnnews.com/news/202612300622137973"
-            },
-            {
-              "type": "link",
-              "label": "네이트 뉴스 - 엔비디아 1.23% 하락",
-              "url": "https://news.nate.com/view/20261230n03108"
-            },
-            {
-              "type": "link",
-              "label": "Yahoo Finance - How major US stock indexes fared 12/29/2026",
-              "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
-            }
-          ],
-          "display": {
-            "headline": "미국 시황",
-            "badges": [
-              "최근 미국 정규장: 2026-12-29"
-            ],
-            "observedAt": "2026-12-30T07:09:38+09:00",
-            "sections": [
-              {
-                "id": "content-0",
-                "title": "미국 마감 시황",
-                "kind": "text",
-                "text": "12월 29일(현지시간) 뉴욕증시 3대 지수는 미 국채금리 상승과 반도체·기술주 약세로 이틀 연속 하락 마감했다. 대중국 첨단 기술 수출 규제 우려와 AI 관련주 불확실성이 매도 요인으로 보도됐다. 수치는 기사 원문이 아닌 검색 요약으로 확인했다."
-              },
-              {
-                "id": "content-1",
-                "title": "주요 지수 종가",
-                "kind": "bullets",
-                "items": [
-                  "지수: 다우존스30 | 종가: 50455.94 | 등락률(%): -0.05",
-                  "지수: S&P500 | 종가: 7393.4 | 등락률(%): -0.34",
-                  "지수: 나스닥종합 | 종가: 24936.33 | 등락률(%): -0.61",
-                  "지수: 필라델피아 반도체 | 종가: 9634.8 | 등락률(%): -1.94"
-                ]
-              },
-              {
-                "id": "content-2",
-                "title": "금리·환율·원자재",
-                "kind": "text",
-                "text": "미국 10년물 국채금리는 9거래일 연속 올라 장중 5.105%를 기록했다고 보도됐다(다른 출처 5.118%). 마감 수치는 미확인. 연준 추가 인상과 국채 공급 증가 우려, 부진한 국채 입찰이 배경으로 보도됐다. WTI는 1.20% 내린 배럴당 78.93달러로 마감했다고 보도됐다. 달러지수와 원/달러 야간 종가는 미확인. 모든 수치는 검색 요약으로 확인했다."
-              },
-              {
-                "id": "content-3",
-                "title": "업종 및 시장 재료",
-                "kind": "text",
-                "text": "메모리 반도체주 약세: 마이크론 -4.54%(712.35달러), 엔비디아 -1.23%(140.11달러). 나스닥 하락률을 0.62%로 표기한 매체도 있다."
-              },
-              {
-                "id": "content-4",
-                "title": "관련 한국 종목",
-                "kind": "text",
-                "text": "SK하이닉스 미국 ADR은 3.42% 내린 117.32달러로 마감했다고 보도됐다. 삼성전자 관련 보도는 미확인."
-              },
-              {
-                "id": "content-5",
-                "title": "G7 정상 및 빅테크 수장 발언",
-                "kind": "text",
-                "text": "미확인. 이번 검색에서 G7 정상, 연준 위원, 빅테크 수장의 신규 발언은 확인되지 않았다."
-              }
-            ]
-          },
-          "sources": [
-            {
-              "name": "블록미디어 - 뉴욕증시 마감",
-              "url": "https://www.blockmedia.co.kr/archives/1184893"
-            },
-            {
-              "name": "이코노미블록 - 필라델피아 반도체지수 -1.94%",
-              "url": "https://economybloc.com/article/132242/"
-            },
-            {
-              "name": "파이낸셜뉴스 - 마이크론 4.5% 급락",
-              "url": "https://www.fnnews.com/news/202612300622137973"
-            },
-            {
-              "name": "네이트 뉴스 - 엔비디아 1.23% 하락",
-              "url": "https://news.nate.com/view/20261230n03108"
-            },
-            {
-              "name": "Yahoo Finance - How major US stock indexes fared 12/29/2026",
-              "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
-            }
-          ]
-        },
-        "16:00": {
-          "date": "2026-12-30",
-          "slot": "16:00",
-          "marketDate": "2026-12-30",
-          "asOf": "2026-12-30T16:05:47+09:00",
-          "publishedAt": "2026-12-30T16:05:49+09:00",
-          "content": [
-            {
-              "type": "text",
-              "title": "마감 요약",
-              "value": "2026년 마지막 거래일. 외국인·기관 동반 매도와 반도체 대형주 약세로 코스피 1%대 하락, 5177.80에 폐장. 코스닥은 2%대 상승. 코스피 연간 22.87% 상승, 코스닥 연간 15.81% 하락(전년 말 925.47 대비). 모든 수치는 기사 원문을 열지 못하고 검색 요약으로 확인."
-            },
-            {
-              "type": "metric",
-              "label": "코스피",
-              "value": 5177.8,
-              "changePct": -1.16,
-              "note": "-60.64p. 연간 +22.87%(MTN 제목은 23%)."
-            },
-            {
-              "type": "metric",
-              "label": "코스닥",
-              "value": 779.11,
-              "changePct": 2.27,
-              "note": "+17.31p"
-            },
-            {
-              "type": "metric",
-              "label": "원/달러",
-              "value": "미확인",
-              "changePct": null,
-              "note": "당일 마감 환율 검색으로 확인 못함."
-            },
-            {
-              "type": "table",
-              "title": "마감 수급 (억원)",
-              "columns": [
-                "시장",
-                "개인",
-                "외국인",
-                "기관"
-              ],
-              "rows": [
-                [
-                  "코스피",
-                  15358,
-                  -4718,
-                  -10735
-                ],
-                [
-                  "코스닥",
-                  -3342,
-                  939,
-                  2181
-                ]
-              ]
-            },
-            {
-              "type": "table",
-              "title": "주요 종목 종가 등락률",
-              "columns": [
-                "종목",
-                "등락률(%)"
-              ],
-              "rows": [
-                [
-                  "삼성전자",
-                  -2.76
-                ],
-                [
-                  "SK하이닉스",
-                  -2.85
-                ],
-                [
-                  "현대차",
-                  -0.16
-                ],
-                [
-                  "LG에너지솔루션",
-                  3.53
-                ],
-                [
-                  "삼성바이오로직스",
-                  8.45
-                ]
-              ]
-            },
-            {
-              "type": "text",
-              "title": "업종 및 시장 재료",
-              "value": "미국 국채금리 상승과 반도체 업황 둔화 우려(장중 분석). 삼성전자 17만6100원, SK하이닉스 112만4000원, LG에너지솔루션 36만7000원 마감. 삼성전자·SK하이닉스 연간 각각 51%, 78% 상승 보도. 수급 출처 간 차이: 코스닥 수급을 외국인 +768억원, 기관 +2134억원, 개인 -3116억원으로 전한 보도 있음(이투데이는 외국인 +939억원, 기관 +2181억원, 개인 -3342억원). 위키트리 제목은 시총 상위 중 상승 종목이 1개라고 표기해 LG에너지솔루션·삼성바이오로직스 동반 상승 보도와 차이. 원/달러 마감 환율, 거래대금 상위 종목, 업종별 마감 등락률, 장중 주요 공시는 미확인."
-            },
-            {
-              "type": "link",
-              "label": "MTN [마감시황] 2026-12-30 15:55(URL 기준)",
-              "url": "https://news.mtn.co.kr/article/2026123015552611020"
-            },
-            {
-              "type": "link",
-              "label": "이투데이 2026-12-30 (기사 시각 미확인)",
-              "url": "https://www.etoday.co.kr/news/view/2667024"
-            },
-            {
-              "type": "link",
-              "label": "메트로서울 [마감시황] 2026-12-30 (기사 시각 미확인)",
-              "url": "https://www.metroseoul.co.kr/article/20261230500828"
-            },
-            {
-              "type": "link",
-              "label": "위키트리 2026-12-30 (기사 시각 미확인)",
-              "url": "https://wikitree.co.kr/articles/1187743"
-            },
-            {
-              "type": "link",
-              "label": "한국경제 2026-12-30 (기사 시각 미확인)",
-              "url": "https://www.hankyung.com/article/2026123014066"
-            },
-            {
-              "type": "link",
-              "label": "한강타임즈 2026-12-30 (기사 시각 미확인)",
-              "url": "https://www.hg-times.com/news/articleView.html?idxno=308282"
-            }
-          ],
-          "display": {
-            "headline": "한국 시황",
-            "badges": [],
-            "observedAt": "2026-12-30T16:05:47+09:00",
-            "sections": [
-              {
-                "id": "content-0",
-                "title": "마감 요약",
-                "kind": "text",
-                "text": "2026년 마지막 거래일. 외국인·기관 동반 매도와 반도체 대형주 약세로 코스피 1%대 하락, 5177.80에 폐장. 코스닥은 2%대 상승. 코스피 연간 22.87% 상승, 코스닥 연간 15.81% 하락(전년 말 925.47 대비). 모든 수치는 기사 원문을 열지 못하고 검색 요약으로 확인."
-              },
-              {
-                "id": "content-1",
-                "title": "",
-                "kind": "metrics",
-                "items": [
-                  {
-                    "label": "코스피",
-                    "value": 5177.8,
-                    "changePct": -1.16,
-                    "note": "-60.64p. 연간 +22.87%(MTN 제목은 23%)."
-                  }
-                ]
-              },
-              {
-                "id": "content-2",
-                "title": "",
-                "kind": "metrics",
-                "items": [
-                  {
-                    "label": "코스닥",
-                    "value": 779.11,
-                    "changePct": 2.27,
-                    "note": "+17.31p"
-                  }
-                ]
-              },
-              {
-                "id": "content-3",
-                "title": "",
-                "kind": "metrics",
-                "items": [
-                  {
-                    "label": "원/달러",
-                    "value": "미확인",
-                    "changePct": null,
-                    "note": "당일 마감 환율 검색으로 확인 못함."
-                  }
-                ]
-              },
-              {
-                "id": "content-4",
-                "title": "마감 수급 (억원)",
-                "kind": "bullets",
-                "items": [
-                  "시장: 코스피 | 개인: 15358 | 외국인: -4718 | 기관: -10735",
-                  "시장: 코스닥 | 개인: -3342 | 외국인: 939 | 기관: 2181"
-                ]
-              },
-              {
-                "id": "content-5",
-                "title": "주요 종목 종가 등락률",
-                "kind": "bullets",
-                "items": [
-                  "종목: 삼성전자 | 등락률(%): -2.76",
-                  "종목: SK하이닉스 | 등락률(%): -2.85",
-                  "종목: 현대차 | 등락률(%): -0.16",
-                  "종목: LG에너지솔루션 | 등락률(%): 3.53",
-                  "종목: 삼성바이오로직스 | 등락률(%): 8.45"
-                ]
-              },
-              {
-                "id": "content-6",
-                "title": "업종 및 시장 재료",
-                "kind": "text",
-                "text": "미국 국채금리 상승과 반도체 업황 둔화 우려(장중 분석). 삼성전자 17만6100원, SK하이닉스 112만4000원, LG에너지솔루션 36만7000원 마감. 삼성전자·SK하이닉스 연간 각각 51%, 78% 상승 보도. 수급 출처 간 차이: 코스닥 수급을 외국인 +768억원, 기관 +2134억원, 개인 -3116억원으로 전한 보도 있음(이투데이는 외국인 +939억원, 기관 +2181억원, 개인 -3342억원). 위키트리 제목은 시총 상위 중 상승 종목이 1개라고 표기해 LG에너지솔루션·삼성바이오로직스 동반 상승 보도와 차이. 원/달러 마감 환율, 거래대금 상위 종목, 업종별 마감 등락률, 장중 주요 공시는 미확인."
-              }
-            ]
-          },
-          "sources": [
-            {
-              "name": "MTN [마감시황] 2026-12-30 15:55(URL 기준)",
-              "url": "https://news.mtn.co.kr/article/2026123015552611020"
-            },
-            {
-              "name": "이투데이 2026-12-30 (기사 시각 미확인)",
-              "url": "https://www.etoday.co.kr/news/view/2667024"
-            },
-            {
-              "name": "메트로서울 [마감시황] 2026-12-30 (기사 시각 미확인)",
-              "url": "https://www.metroseoul.co.kr/article/20261230500828"
-            },
-            {
-              "name": "위키트리 2026-12-30 (기사 시각 미확인)",
-              "url": "https://wikitree.co.kr/articles/1187743"
-            },
-            {
-              "name": "한국경제 2026-12-30 (기사 시각 미확인)",
-              "url": "https://www.hankyung.com/article/2026123014066"
-            },
-            {
-              "name": "한강타임즈 2026-12-30 (기사 시각 미확인)",
-              "url": "https://www.hg-times.com/news/articleView.html?idxno=308282"
-            }
-          ]
-        }
-      }
-    },
     {
       "date": "2026-12-31",
       "editions": {
@@ -588,6 +193,173 @@
             {
               "name": "Business Upturn - US stocks fall",
               "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-fall-across-the-board-as-2026-draws-to-a-close/"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "editions": {
+        "07:00": {
+          "date": "2027-01-01",
+          "slot": "07:00",
+          "marketDate": "2026-12-31",
+          "asOf": "2027-01-01T07:09:42+09:00",
+          "publishedAt": "2027-01-01T07:09:43+09:00",
+          "content": [
+            {
+              "type": "text",
+              "title": "미국 마감 시황",
+              "value": "12월 31일(현지시간) 2026년 마지막 거래일 뉴욕증시 3대 지수는 국제유가 급등, 국채금리 상승, 미국의 정제 구리 추가 관세 부과로 4거래일 연속 하락 마감했다. 연간 상승률은 S&P500 약 6.1%, 나스닥 약 5.4%, 다우 약 3.0%로 2022년 이후 가장 약한 연간 성적으로 보도됐다. 주간 기준 S&P500 -2.23%, 나스닥 -2.76%, 다우 -2.02%. 수치는 기사 원문이 아닌 검색 요약으로 확인했다."
+            },
+            {
+              "type": "table",
+              "title": "주요 지수 종가",
+              "columns": [
+                "지수",
+                "종가",
+                "등락률(%)"
+              ],
+              "rows": [
+                [
+                  "다우존스30",
+                  49520.78,
+                  -0.88
+                ],
+                [
+                  "S&P500",
+                  7265.61,
+                  -0.9
+                ],
+                [
+                  "나스닥종합",
+                  24493.17,
+                  -0.96
+                ],
+                [
+                  "필라델피아 반도체",
+                  "미확인",
+                  null
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "title": "금리·환율·원자재",
+              "value": "WTI는 이란 재공습 우려로 장중 5.6~5.9% 올라 배럴당 80.66~80.87달러로 보도됐고, 약 6% 상승으로 보도한 출처도 있다. 마감가는 미확인. 미국 10년물 국채금리는 장중 5.16~5.18%로 10월 중순 이후 최고로 보도됐고 마감 수치는 미확인. 달러지수는 107.323까지 올라 약 22개월 만의 최고로 보도됐다(종가 미확인). 원/달러 야간 종가는 미확인. 모든 수치는 검색 요약으로 확인했다."
+            },
+            {
+              "type": "text",
+              "title": "업종 및 시장 재료",
+              "value": "S&P500 종가를 7,267(-0.87%)로 적은 출처(Motley Fool)도 있어 CNBC 수치(7,265.61, -0.90%)와 차이가 있다. 반도체주는 유가·금리 상승으로 약세였다고 보도됐으나 필라델피아 반도체지수 종가와 등락률은 미확인. 12월 FOMC 의사록의 추가 인상 견해가 계속 부담으로 거론됐다. 1월 1일은 신정 휴장이다."
+            },
+            {
+              "type": "text",
+              "title": "관련 한국 종목",
+              "value": "미확인. 12월 31일 미국장 기준 한국 관련 종목 보도는 확인되지 않았다."
+            },
+            {
+              "type": "text",
+              "title": "G7 정상 및 빅테크 수장 발언",
+              "value": "미확인. 이번 검색에서 G7 정상, 연준 위원, 빅테크 수장의 신규 발언은 확인되지 않았다."
+            },
+            {
+              "type": "link",
+              "label": "CNBC - Stocks end 2026 on 4-day losing streak",
+              "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+            },
+            {
+              "type": "link",
+              "label": "Motley Fool - Stock Market Today Dec 31",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+            },
+            {
+              "type": "link",
+              "label": "MLQ - S&P 500 ends 2026 up 6.1%",
+              "url": "https://mlq.ai/news/sp-500-ends-2026-up-61-after-a-four-day-slide-as-oil-jumps-6/"
+            },
+            {
+              "type": "link",
+              "label": "더페어 - 뉴욕증시 하락 마감",
+              "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99557"
+            },
+            {
+              "type": "link",
+              "label": "뉴시안 - 유가·국채금리 급등",
+              "url": "https://www.newsian.co.kr/news/articleView.html?idxno=104268"
+            }
+          ],
+          "display": {
+            "headline": "미국 시황",
+            "badges": [
+              "최근 미국 정규장: 2026-12-31"
+            ],
+            "observedAt": "2027-01-01T07:09:42+09:00",
+            "sections": [
+              {
+                "id": "content-0",
+                "title": "미국 마감 시황",
+                "kind": "text",
+                "text": "12월 31일(현지시간) 2026년 마지막 거래일 뉴욕증시 3대 지수는 국제유가 급등, 국채금리 상승, 미국의 정제 구리 추가 관세 부과로 4거래일 연속 하락 마감했다. 연간 상승률은 S&P500 약 6.1%, 나스닥 약 5.4%, 다우 약 3.0%로 2022년 이후 가장 약한 연간 성적으로 보도됐다. 주간 기준 S&P500 -2.23%, 나스닥 -2.76%, 다우 -2.02%. 수치는 기사 원문이 아닌 검색 요약으로 확인했다."
+              },
+              {
+                "id": "content-1",
+                "title": "주요 지수 종가",
+                "kind": "bullets",
+                "items": [
+                  "지수: 다우존스30 | 종가: 49520.78 | 등락률(%): -0.88",
+                  "지수: S&P500 | 종가: 7265.61 | 등락률(%): -0.9",
+                  "지수: 나스닥종합 | 종가: 24493.17 | 등락률(%): -0.96",
+                  "지수: 필라델피아 반도체 | 종가: 미확인 | 등락률(%): 미확인"
+                ]
+              },
+              {
+                "id": "content-2",
+                "title": "금리·환율·원자재",
+                "kind": "text",
+                "text": "WTI는 이란 재공습 우려로 장중 5.6~5.9% 올라 배럴당 80.66~80.87달러로 보도됐고, 약 6% 상승으로 보도한 출처도 있다. 마감가는 미확인. 미국 10년물 국채금리는 장중 5.16~5.18%로 10월 중순 이후 최고로 보도됐고 마감 수치는 미확인. 달러지수는 107.323까지 올라 약 22개월 만의 최고로 보도됐다(종가 미확인). 원/달러 야간 종가는 미확인. 모든 수치는 검색 요약으로 확인했다."
+              },
+              {
+                "id": "content-3",
+                "title": "업종 및 시장 재료",
+                "kind": "text",
+                "text": "S&P500 종가를 7,267(-0.87%)로 적은 출처(Motley Fool)도 있어 CNBC 수치(7,265.61, -0.90%)와 차이가 있다. 반도체주는 유가·금리 상승으로 약세였다고 보도됐으나 필라델피아 반도체지수 종가와 등락률은 미확인. 12월 FOMC 의사록의 추가 인상 견해가 계속 부담으로 거론됐다. 1월 1일은 신정 휴장이다."
+              },
+              {
+                "id": "content-4",
+                "title": "관련 한국 종목",
+                "kind": "text",
+                "text": "미확인. 12월 31일 미국장 기준 한국 관련 종목 보도는 확인되지 않았다."
+              },
+              {
+                "id": "content-5",
+                "title": "G7 정상 및 빅테크 수장 발언",
+                "kind": "text",
+                "text": "미확인. 이번 검색에서 G7 정상, 연준 위원, 빅테크 수장의 신규 발언은 확인되지 않았다."
+              }
+            ]
+          },
+          "sources": [
+            {
+              "name": "CNBC - Stocks end 2026 on 4-day losing streak",
+              "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "Motley Fool - Stock Market Today Dec 31",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+            },
+            {
+              "name": "MLQ - S&P 500 ends 2026 up 6.1%",
+              "url": "https://mlq.ai/news/sp-500-ends-2026-up-61-after-a-four-day-slide-as-oil-jumps-6/"
+            },
+            {
+              "name": "더페어 - 뉴욕증시 하락 마감",
+              "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99557"
+            },
+            {
+              "name": "뉴시안 - 유가·국채금리 급등",
+              "url": "https://www.newsian.co.kr/news/articleView.html?idxno=104268"
             }
           ]
         }
