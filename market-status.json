@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T07:09:45+09:00",
+  "updatedAt": "2027-01-02T07:09:12+09:00",
   "navigation": {
     "previous": [
       {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "slot": "07:00",
         "state": "published"
       },
       {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "slot": "16:00",
         "state": "skipped",
         "reason": "해당 시장 정규장 휴장"
@@ -17,12 +17,13 @@
     ],
     "today": [
       {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "slot": "07:00",
-        "state": "published"
+        "state": "skipped",
+        "reason": "신규 미국 정규장 마감 없음"
       },
       {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "slot": "16:00",
         "state": "skipped",
         "reason": "해당 시장 정규장 휴장"
@@ -31,173 +32,6 @@
     "next": []
   },
   "days": [
-    {
-      "date": "2026-12-31",
-      "editions": {
-        "07:00": {
-          "date": "2026-12-31",
-          "slot": "07:00",
-          "marketDate": "2026-12-30",
-          "asOf": "2026-12-31T07:09:49+09:00",
-          "publishedAt": "2026-12-31T07:09:49+09:00",
-          "content": [
-            {
-              "type": "text",
-              "title": "미국 마감 시황",
-              "value": "12월 30일(현지시간) 뉴욕증시 3대 지수는 3거래일 연속 하락했고 다우는 5만선 아래로 내려갔다. 12월 FOMC 의사록에서 위원 대부분이 추가 금리 인상이 필요하다고 판단한 것으로 나타나 내년 1월 인상 관측이 커졌다고 보도됐다. 물가 요인으로 데이터센터 자재·서비스 수요, 에너지 가격, 관세가 언급됐다. 수치는 기사 원문이 아닌 검색 요약으로 확인했다."
-            },
-            {
-              "type": "table",
-              "title": "주요 지수 종가",
-              "columns": [
-                "지수",
-                "종가",
-                "등락률(%)"
-              ],
-              "rows": [
-                [
-                  "다우존스30",
-                  49962.51,
-                  -0.98
-                ],
-                [
-                  "S&P500",
-                  7331.44,
-                  -0.84
-                ],
-                [
-                  "나스닥종합",
-                  24729.82,
-                  -0.83
-                ],
-                [
-                  "필라델피아 반도체",
-                  "미확인",
-                  null
-                ]
-              ]
-            },
-            {
-              "type": "text",
-              "title": "금리·환율·원자재",
-              "value": "미국 10년물 국채금리는 5.08%를 넘었다고 보도됐으며 마감 수치는 미확인. WTI, 달러지수, 원/달러 야간 종가는 미확인. 모든 수치는 검색 요약으로 확인했다."
-            },
-            {
-              "type": "text",
-              "title": "업종 및 시장 재료",
-              "value": "등락률은 보도된 포인트 변동(다우 -493.43, S&P500 -61.96, 나스닥 -206.51)으로 계산했고 보도 기준 다우 -1.0%, S&P500·나스닥 -0.8%. S&P500 종가를 7,333.97로 적은 출처도 있다. 엔비디아 약 -2.5%, 마이크론 약 -2.1%, 인텔 약 -1.7%. 필라델피아 반도체지수는 장중 -0.26%로 보도됐고 종가는 미확인. 올해 반도체지수 상승률은 약 36%, S&P500은 약 8%로 보도됐다."
-            },
-            {
-              "type": "text",
-              "title": "관련 한국 종목",
-              "value": "대중국 반도체 수출통제 법안 발효 가시화가 보도됐다. 12월 30일 미국장 기준 한국 관련 종목 보도는 미확인."
-            },
-            {
-              "type": "text",
-              "title": "G7 정상 및 빅테크 수장 발언",
-              "value": "트럼프 대통령은 의회를 통과한 반도체 수출통제 강화 법안을 서명 없이 발효되도록 두겠다고 밝혔다고 보도됐다(발언 원문 미확인). 연준 위원 개별 발언과 빅테크 수장 발언은 미확인."
-            },
-            {
-              "type": "link",
-              "label": "이투데이 - 다우 5만선 붕괴",
-              "url": "https://www.etoday.co.kr/news/view/2667141"
-            },
-            {
-              "type": "link",
-              "label": "네이트 뉴스 - 3거래일 연속 하락",
-              "url": "https://news.nate.com/view/20261231n02893"
-            },
-            {
-              "type": "link",
-              "label": "네이트 뉴스 - 긴축 우려 사흘째 하락",
-              "url": "https://m.news.nate.com/view/20261231n02662"
-            },
-            {
-              "type": "link",
-              "label": "Yahoo Finance - How major US stock indexes fared 12/30/2026",
-              "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html"
-            },
-            {
-              "type": "link",
-              "label": "Business Upturn - US stocks fall",
-              "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-fall-across-the-board-as-2026-draws-to-a-close/"
-            }
-          ],
-          "display": {
-            "headline": "미국 시황",
-            "badges": [
-              "최근 미국 정규장: 2026-12-30"
-            ],
-            "observedAt": "2026-12-31T07:09:49+09:00",
-            "sections": [
-              {
-                "id": "content-0",
-                "title": "미국 마감 시황",
-                "kind": "text",
-                "text": "12월 30일(현지시간) 뉴욕증시 3대 지수는 3거래일 연속 하락했고 다우는 5만선 아래로 내려갔다. 12월 FOMC 의사록에서 위원 대부분이 추가 금리 인상이 필요하다고 판단한 것으로 나타나 내년 1월 인상 관측이 커졌다고 보도됐다. 물가 요인으로 데이터센터 자재·서비스 수요, 에너지 가격, 관세가 언급됐다. 수치는 기사 원문이 아닌 검색 요약으로 확인했다."
-              },
-              {
-                "id": "content-1",
-                "title": "주요 지수 종가",
-                "kind": "bullets",
-                "items": [
-                  "지수: 다우존스30 | 종가: 49962.51 | 등락률(%): -0.98",
-                  "지수: S&P500 | 종가: 7331.44 | 등락률(%): -0.84",
-                  "지수: 나스닥종합 | 종가: 24729.82 | 등락률(%): -0.83",
-                  "지수: 필라델피아 반도체 | 종가: 미확인 | 등락률(%): 미확인"
-                ]
-              },
-              {
-                "id": "content-2",
-                "title": "금리·환율·원자재",
-                "kind": "text",
-                "text": "미국 10년물 국채금리는 5.08%를 넘었다고 보도됐으며 마감 수치는 미확인. WTI, 달러지수, 원/달러 야간 종가는 미확인. 모든 수치는 검색 요약으로 확인했다."
-              },
-              {
-                "id": "content-3",
-                "title": "업종 및 시장 재료",
-                "kind": "text",
-                "text": "등락률은 보도된 포인트 변동(다우 -493.43, S&P500 -61.96, 나스닥 -206.51)으로 계산했고 보도 기준 다우 -1.0%, S&P500·나스닥 -0.8%. S&P500 종가를 7,333.97로 적은 출처도 있다. 엔비디아 약 -2.5%, 마이크론 약 -2.1%, 인텔 약 -1.7%. 필라델피아 반도체지수는 장중 -0.26%로 보도됐고 종가는 미확인. 올해 반도체지수 상승률은 약 36%, S&P500은 약 8%로 보도됐다."
-              },
-              {
-                "id": "content-4",
-                "title": "관련 한국 종목",
-                "kind": "text",
-                "text": "대중국 반도체 수출통제 법안 발효 가시화가 보도됐다. 12월 30일 미국장 기준 한국 관련 종목 보도는 미확인."
-              },
-              {
-                "id": "content-5",
-                "title": "G7 정상 및 빅테크 수장 발언",
-                "kind": "text",
-                "text": "트럼프 대통령은 의회를 통과한 반도체 수출통제 강화 법안을 서명 없이 발효되도록 두겠다고 밝혔다고 보도됐다(발언 원문 미확인). 연준 위원 개별 발언과 빅테크 수장 발언은 미확인."
-              }
-            ]
-          },
-          "sources": [
-            {
-              "name": "이투데이 - 다우 5만선 붕괴",
-              "url": "https://www.etoday.co.kr/news/view/2667141"
-            },
-            {
-              "name": "네이트 뉴스 - 3거래일 연속 하락",
-              "url": "https://news.nate.com/view/20261231n02893"
-            },
-            {
-              "name": "네이트 뉴스 - 긴축 우려 사흘째 하락",
-              "url": "https://m.news.nate.com/view/20261231n02662"
-            },
-            {
-              "name": "Yahoo Finance - How major US stock indexes fared 12/30/2026",
-              "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html"
-            },
-            {
-              "name": "Business Upturn - US stocks fall",
-              "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-fall-across-the-board-as-2026-draws-to-a-close/"
-            }
-          ]
-        }
-      }
-    },
     {
       "date": "2027-01-01",
       "editions": {
