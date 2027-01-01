@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T07:10:08+09:00",
+  "updatedAt": "2027-01-02T07:09:52+09:00",
   "navigation": {
     "previous": [
       {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "slot": "07:00",
         "state": "published"
       }
     ],
     "today": [
       {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "slot": "07:00",
         "state": "published"
       }
@@ -19,190 +19,6 @@
     "next": []
   },
   "days": [
-    {
-      "date": "2026-12-31",
-      "displaySlots": [
-        "07:00"
-      ],
-      "sessions": [
-        {
-          "slot": "07:00",
-          "asOf": "2026-12-31T07:09:53+09:00",
-          "publishedAt": "2026-12-31T07:09:54+09:00",
-          "foreignNews": [
-            {
-              "id": "20261231-fomc-minutes-dec",
-              "impactRank": 1,
-              "title": "12월 FOMC 의사록: \"거의 모든\" 참석자가 추가 금리 인상 적절 판단. 2명은 50bp 인상 거론, 다수는 물가 둔화 정체 평가",
-              "summary": "12/30 공개된 12/8~9 회의 의사록. 거의 모든 참석자가 기본 전망상 추가 인상이 적절할 것으로 판단. 두 명은 물가가 2%로 뚜렷이 진전하지 않으면 25bp보다 큰 인상이 적절할 수 있다고 봄. 다수는 디스인플레이션이 정체됐다고 평가했고, 여러 명이 중립금리 추정치를 올림. 1월 인상 시점은 명시되지 않음. 다음 회의는 1/26~27, CME FedWatch 1월 25bp 인상 확률 85%(매체 인용).",
-              "issuer": "연준(FOMC)",
-              "region": "foreign",
-              "announcedAt": "2026-12-30T14:00:00-05:00",
-              "publishedAt": "2026-12-30",
-              "checkedAt": "2026-12-31T07:09:53+09:00",
-              "sourceName": "Nasdaq.com",
-              "sourceUrl": "https://www.nasdaq.com/articles/fed-minutes-reveal-almost-all-participants-favor-further-rate-hikes",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "Seeking Alpha",
-                  "url": "https://seekingalpha.com/news/4687707-hawkish-fed-minutes-reinforce-case-for-more-rate-hikes"
-                },
-                {
-                  "name": "TheStreet Pro",
-                  "url": "https://pro.thestreet.com/market-commentary/fed-minutes-almost-all-see-more-hikes-but-they-dont-say-when"
-                },
-                {
-                  "name": "Newsquawk",
-                  "url": "https://www.newsquawk.com/headlines/fomc-minutes-almost-all-participants-at-the-december-8-9-meeting-judged-further-rate-hikes-would-likely-be-appropriate-under-their-baseline-outlooks"
-                }
-              ],
-              "category": "통화정책",
-              "market": "US,KR",
-              "relatedThemes": [
-                "금리",
-                "연준"
-              ],
-              "relatedStocks": [],
-              "reaction": {
-                "us": "3대 지수 하락 요인으로 보도(Yahoo Finance, 12/30). 10년물 5.062%(-0.2bp, investingLive) / 5.08%(Yahoo 장중)",
-                "kr": "휴장(12/31)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "fomc-minutes-1230",
-              "factKey": "almost-all-more-hikes"
-            },
-            {
-              "id": "20261231-us-close-1230",
-              "impactRank": 2,
-              "title": "뉴욕증시 3일 연속 하락: 다우 -1%(49,962.51) 50,000선 하회, S&P500 -0.8%(7,331.44), 나스닥 -0.8%(24,729.82)",
-              "summary": "12/30 기술주 주도 하락, 엔비디아 -2.5%, 알파벳 -1.2%(AP). 러셀2000 -1.5%(2,645.17). 거래량 적음. Yahoo 장중 블로그는 나스닥 +0.2%를 적었으나 장중 수치. 유가는 2% 하락해 WTI 77달러·브렌트 85달러 하회(Yahoo, 정산가 확인 안 됨). 12/31 정상 거래, 1/1 휴장.",
-              "issuer": "뉴욕증권거래소·나스닥(시세)",
-              "region": "foreign",
-              "announcedAt": "2026-12-30T16:00:00-05:00",
-              "publishedAt": "2026-12-30",
-              "checkedAt": "2026-12-31T07:09:53+09:00",
-              "sourceName": "AP(Yahoo Finance 게재)",
-              "sourceUrl": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "BNN Bloomberg",
-                  "url": "https://bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day"
-                },
-                {
-                  "name": "WJTV",
-                  "url": "https://www.wjtv.com/news/business/ap-how-major-us-stock-indexes-fared-wednesday-12-30-2026/"
-                },
-                {
-                  "name": "Yahoo Finance",
-                  "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
-                }
-              ],
-              "category": "지수",
-              "market": "US,KR",
-              "relatedThemes": [
-                "금리",
-                "빅테크",
-                "유가"
-              ],
-              "relatedStocks": [
-                "엔비디아",
-                "알파벳"
-              ],
-              "reaction": {
-                "us": "다우 -1%, S&P500 -0.8%, 나스닥 -0.8%(12/30 종가)",
-                "kr": "휴장(12/31)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "확인",
-              "eventKey": "us-close-1230",
-              "factKey": "dow-49962"
-            }
-          ],
-          "domesticNews": [
-            {
-              "id": "20261231-kospi-yearend-close",
-              "impactRank": 3,
-              "title": "코스피 폐장일 -1.16%(5,177.80), 2026년 연간 +22.9%로 G20 1위. 6월 고점 9,114.55 대비 하반기 -38.9%. 코스닥 연간 -15.8%",
-              "summary": "12/30 올해 마지막 거래일. 외국인·기관 매도로 삼성전자·SK하이닉스 2%대 하락. 지난해 말 4,214.17 대비 22.9%(매체별 22.87%) 상승, 한국거래소 집계 G20 대표지수 중 최고. 상반기 +101.1% 후 하반기 -38.9%, 11/25 하반기 저점 4,697.51. 코스닥은 폐장일 상승(종가 등락률은 매체별 상이)에도 연간 -15.8%(지난해 말 925.47). 12/31 휴장, 1/4 10시 개장.",
-              "issuer": "한국거래소",
-              "region": "domestic",
-              "announcedAt": "2026-12-30T15:30:00+09:00",
-              "publishedAt": "2026-12-30",
-              "checkedAt": "2026-12-31T07:09:53+09:00",
-              "sourceName": "세계일보",
-              "sourceUrl": "https://www.segye.com/newsView/20261230514027",
-              "sourceType": "secondary",
-              "additionalSources": [
-                {
-                  "name": "한국경제TV",
-                  "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300160"
-                },
-                {
-                  "name": "글로벌이코노믹",
-                  "url": "https://www.g-enews.com/article/Economy/2026/12/202612301600471052923c501012_1"
-                },
-                {
-                  "name": "이슈온",
-                  "url": "https://www.issueon.co.kr/news/articleView.html?idxno=14664"
-                }
-              ],
-              "category": "지수",
-              "market": "KR",
-              "relatedThemes": [
-                "연말",
-                "반도체"
-              ],
-              "relatedStocks": [
-                "삼성전자",
-                "SK하이닉스"
-              ],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "코스피 -1.16%(12/30 종가), 삼성전자·SK하이닉스 2%대 하락"
-              },
-              "causalityNote": "공식 확인",
-              "status": "확인",
-              "eventKey": "kr-yearend-1230",
-              "factKey": "kospi-5177-annual-229"
-            },
-            {
-              "id": "20261231-vuno-contract",
-              "impactRank": 4,
-              "title": "뷰노 +29.91%: 단일판매·공급계약 체결 공시. 건보 정식등재 기대 해석도",
-              "summary": "12/30 뷰노가 단일판매·공급계약 체결을 공시한 가운데 주가 29.91% 상승(장중 보도). 계약 상대·금액은 확인 안 됨. 다른 기사는 공시보다 건강보험 정식등재 기대에 따른 의료 AI 테마 강세를 원인으로 꼽아 해석이 다름.",
-              "issuer": "뷰노",
-              "region": "domestic",
-              "announcedAt": "2026-12-30",
-              "publishedAt": "2026-12-30",
-              "checkedAt": "2026-12-31T07:09:53+09:00",
-              "sourceName": "전국매일신문",
-              "sourceUrl": "https://news.jkn.co.kr/post/1210458",
-              "sourceType": "secondary",
-              "additionalSources": [],
-              "category": "공시",
-              "market": "KR",
-              "relatedThemes": [
-                "의료AI"
-              ],
-              "relatedStocks": [
-                "뷰노"
-              ],
-              "reaction": {
-                "us": "확인 안 됨",
-                "kr": "뷰노 +29.91%(12/30 장중 보도)"
-              },
-              "causalityNote": "매체 해석",
-              "status": "출처불일치",
-              "eventKey": "vuno-1230",
-              "factKey": "supply-contract-disclosure"
-            }
-          ]
-        }
-      ]
-    },
     {
       "date": "2027-01-01",
       "displaySlots": [
@@ -348,6 +164,113 @@
               "status": "확인",
               "eventKey": "kr-exports-annual-0101",
               "factKey": "release-0101-open-0104"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "displaySlots": [
+        "07:00"
+      ],
+      "sessions": [
+        {
+          "slot": "07:00",
+          "asOf": "2027-01-02T07:09:51+09:00",
+          "publishedAt": "2027-01-02T07:09:52+09:00",
+          "foreignNews": [
+            {
+              "id": "20270102-trump-iran-nothing-imminent",
+              "impactRank": 2,
+              "title": "트럼프 \"이란 공습 임박한 것 없다\"…\"이란은 나쁜 행동 중\", 결정은 미정. 이란은 역내 대화 추진",
+              "summary": "트럼프는 12/31(현지) 마러라고에서 기자들에게 이란에 대해 \"임박한 것은 없지만 이란이 나쁜 행동을 하고 있다\"고 말함. 악시오스에는 결정을 내리지 않았다고 밝힘. 이란 남부 호르모즈간주 폭발 보도에 미 관리들은 미국 공습이 아니라고 부인. 이란은 역내 국가들과 외교 대화를 추진하고 공격 시 단호히 대응하겠다고 경고. 앞서 12/31 이란 공습 검토 보도로 유가가 급등했음(Reuters 약 +5%, Bloomberg +4.2%로 매체별 상이).",
+              "issuer": "도널드 트럼프 미국 대통령",
+              "region": "foreign",
+              "announcedAt": "2026-12-31",
+              "publishedAt": "2027-01-01",
+              "checkedAt": "2027-01-02T07:09:51+09:00",
+              "sourceName": "Bloomberg",
+              "sourceUrl": "https://www.bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "The Japan Times",
+                  "url": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/trump-iran-strikes-talks/"
+                },
+                {
+                  "name": "UPI",
+                  "url": "https://www.upi.com/Top_News/US/2027/01/01/iran-israel-military-strikes/2821798826771"
+                },
+                {
+                  "name": "The National",
+                  "url": "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/"
+                }
+              ],
+              "category": "지정학",
+              "market": "US,KR",
+              "relatedThemes": [
+                "중동",
+                "유가",
+                "이란"
+              ],
+              "relatedStocks": [],
+              "reaction": {
+                "us": "확인 안 됨(1/1 미국 휴장)",
+                "kr": "휴장"
+              },
+              "causalityNote": "매체 해석",
+              "status": "확인",
+              "eventKey": "trump-iran-1231",
+              "factKey": "nothing-imminent"
+            }
+          ],
+          "domesticNews": [
+            {
+              "id": "20270102-kr-exports-2026-annual",
+              "impactRank": 1,
+              "title": "2026년 연간 수출 1조1,931억달러(+68.2%) 역대 최대, 반도체 5,342억달러(+208.1%). 12월 수출 1,413억달러(+103.3%) 월간 최대",
+              "summary": "산업통상부 1/1 발표 '2026년 12월 및 연간 수출입 동향'. 연간 무역수지 4,048억달러 흑자, 반도체 비중 약 45%. 12월 반도체 수출 744.5억달러(+258.5%)로 단일 품목 월간 700억달러 첫 돌파. 세계 수출 4위 전망(네덜란드 추월 전망, 미확정). 매체별 소수점 차이(반도체 증가율 208%·208.1%, 12월 반도체 744.5억·745억달러). 12월 수치는 잠정치.",
+              "issuer": "산업통상부",
+              "region": "domestic",
+              "announcedAt": "2027-01-01",
+              "publishedAt": "2027-01-01",
+              "checkedAt": "2027-01-02T07:09:51+09:00",
+              "sourceName": "뉴시스",
+              "sourceUrl": "https://www.newsis.com/view/NISX20270101_0003932140",
+              "sourceType": "secondary",
+              "additionalSources": [
+                {
+                  "name": "이투데이",
+                  "url": "https://www.etoday.co.kr/news/view/2667569"
+                },
+                {
+                  "name": "뉴스클레임",
+                  "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089618"
+                },
+                {
+                  "name": "FAM타임스",
+                  "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=708149"
+                }
+              ],
+              "category": "경제지표",
+              "market": "KR",
+              "relatedThemes": [
+                "수출",
+                "반도체"
+              ],
+              "relatedStocks": [
+                "삼성전자",
+                "SK하이닉스"
+              ],
+              "reaction": {
+                "us": "확인 안 됨",
+                "kr": "휴장(1/4 개장)"
+              },
+              "causalityNote": "공식 확인",
+              "status": "확인",
+              "eventKey": "kr-exports-annual-2026",
+              "factKey": "annual-11931-semi-5342"
             }
           ]
         }
